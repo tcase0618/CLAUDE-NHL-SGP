@@ -1,920 +1,449 @@
 {
- "audited_at": "2026-11-29T00:04:05.226124+00:00",
+ "audited_at": "2026-11-29T02:04:21.216167+00:00",
  "source": "slot-0100Z.json",
  "model_version": "v20261106-224110",
  "counts": {
-  "WON": 3,
-  "LOST": 15,
-  "PENDING": 0,
+  "WON": 0,
+  "LOST": 0,
+  "PENDING": 9,
   "VOID-REPRICE": 0
  },
  "by_size": {
-  "3": {
-   "n": 6,
-   "won": 2,
-   "expected_wins": 3.03124,
-   "hit_rate": 0.3333333333333333,
-   "mean_p": 0.5052066666666667,
-   "brier": 0.23804067173333332,
-   "logloss": 0.6690571041732963
-  },
-  "5": {
-   "n": 6,
-   "won": 1,
-   "expected_wins": 1.76552,
-   "hit_rate": 0.16666666666666666,
-   "mean_p": 0.2942533333333333,
-   "brier": 0.16051288853333334,
-   "logloss": 0.4965320359989647
-  },
-  "8": {
-   "n": 6,
-   "won": 0,
-   "expected_wins": 0.39646000000000003,
-   "hit_rate": 0.0,
-   "mean_p": 0.06607666666666667,
-   "brier": 0.004829791133333333,
-   "logloss": 0.06862418642538956
-  }
+  "3": null,
+  "5": null,
+  "8": null
  },
  "by_size_independence": {
-  "3": {
-   "n": 6,
-   "won": 2,
-   "expected_wins": 2.9655249384490636,
-   "hit_rate": 0.3333333333333333,
-   "mean_p": 0.49425415640817727,
-   "brier": 0.2283324767562702,
-   "logloss": 0.6495948730785193
-  },
-  "5": {
-   "n": 6,
-   "won": 1,
-   "expected_wins": 1.3474043788465706,
-   "hit_rate": 0.16666666666666666,
-   "mean_p": 0.22456739647442844,
-   "brier": 0.12261098664638052,
-   "logloss": 0.4064025184844025
-  },
-  "8": {
-   "n": 6,
-   "won": 0,
-   "expected_wins": 0.2751543656662218,
-   "hit_rate": 0.0,
-   "mean_p": 0.045859060944370304,
-   "brier": 0.0023956174314241395,
-   "logloss": 0.047104299024164985
-  }
+  "3": null,
+  "5": null,
+  "8": null
  },
  "legs": {
-  "n": 95,
-  "won": 62,
-  "expected": 68.19278
+  "n": 10,
+  "won": 10,
+  "expected": 7.49778
  },
  "parlays": [
   {
-   "game_id": 2026020413,
-   "game": "PIT@BUF",
-   "state": "OFF",
+   "game_id": 2026020424,
+   "game": "UTA@DAL",
+   "state": "LIVE",
    "size": 3,
    "pick": "A",
    "family": "3E Game script",
-   "pJoint": 0.49676,
-   "pLower": 0.4556645450485358,
-   "pIndep": 0.49908099943295997,
-   "breakEven": 119,
-   "status": "LOST",
+   "pJoint": 0.51778,
+   "pLower": 0.47668454504853586,
+   "pIndep": 0.5182760340576,
+   "breakEven": 110,
+   "status": "PENDING",
    "legs": [
     {
-     "text": "C. Timmins 1+ blocked shot",
-     "p": 0.8286,
+     "text": "E. Lindell 1+ blocked shot",
+     "p": 0.85562,
+     "result": "PENDING",
+     "value": 0
+    },
+    {
+     "text": "M. Weegar 1+ blocked shot",
+     "p": 0.84882,
      "result": "WON",
      "value": 2
     },
     {
-     "text": "M. Samuelsson 1+ blocked shot",
-     "p": 0.8149,
-     "result": "WON",
-     "value": 1
-    },
-    {
-     "text": "BUF +1.5 puck line",
-     "p": 0.73698,
-     "result": "LOST",
-     "value": -3
+     "text": "UTA +1.5 puck line",
+     "p": 0.71862,
+     "result": "PENDING",
+     "value": null
     }
    ]
   },
   {
-   "game_id": 2026020413,
-   "game": "PIT@BUF",
-   "state": "OFF",
+   "game_id": 2026020424,
+   "game": "UTA@DAL",
+   "state": "LIVE",
    "size": 3,
    "pick": "B",
    "family": "3D Cross-team scenario",
-   "pJoint": 0.5157,
-   "pLower": 0.4746045450485359,
-   "pIndep": 0.51572785997376,
-   "breakEven": 111,
-   "status": "LOST",
+   "pJoint": 0.6055,
+   "pLower": 0.5782336098849943,
+   "pIndep": 0.60521405738976,
+   "breakEven": -137,
+   "status": "PENDING",
    "legs": [
     {
-     "text": "C. Timmins 1+ blocked shot",
-     "p": 0.8286,
+     "text": "E. Lindell 1+ blocked shot",
+     "p": 0.85562,
+     "result": "PENDING",
+     "value": 0
+    },
+    {
+     "text": "M. Weegar 1+ blocked shot",
+     "p": 0.84882,
      "result": "WON",
      "value": 2
     },
     {
-     "text": "M. Samuelsson 1+ blocked shot",
-     "p": 0.8149,
+     "text": "T. Harley 1+ blocked shot",
+     "p": 0.83058,
      "result": "WON",
      "value": 1
-    },
-    {
-     "text": "T. van Riemsdyk 1+ blocked shot",
-     "p": 0.75998,
-     "result": "LOST",
-     "value": 0
     }
    ]
   },
   {
-   "game_id": 2026020413,
-   "game": "PIT@BUF",
-   "state": "OFF",
+   "game_id": 2026020424,
+   "game": "UTA@DAL",
+   "state": "LIVE",
    "size": 3,
    "pick": "C",
-   "family": "3A Shot-volume structure",
-   "pJoint": 0.42532,
-   "pLower": 0.3979297219347661,
-   "pIndep": 0.422015266756776,
-   "breakEven": 151,
-   "status": "LOST",
+   "family": "3B Team offensive scenario",
+   "pJoint": 0.38146,
+   "pLower": 0.3557465681170497,
+   "pIndep": 0.32312073110937595,
+   "breakEven": 181,
+   "status": "PENDING",
    "legs": [
     {
-     "text": "T. Thompson 2+ SOG",
-     "p": 0.7861,
-     "result": "LOST",
+     "text": "J. Robertson 2+ SOG",
+     "p": 0.77384,
+     "result": "PENDING",
      "value": 1
     },
     {
-     "text": "R. Rakell 2+ SOG",
-     "p": 0.74468,
-     "result": "LOST",
+     "text": "J. Robertson 1+ point",
+     "p": 0.67578,
+     "result": "PENDING",
      "value": 0
     },
     {
-     "text": "J. Quinn 2+ SOG",
-     "p": 0.72144,
-     "result": "WON",
-     "value": 4
+     "text": "M. Rantanen 1+ point",
+     "p": 0.62258,
+     "result": "PENDING",
+     "value": 0
     }
    ]
   },
   {
-   "game_id": 2026020413,
-   "game": "PIT@BUF",
-   "state": "OFF",
+   "game_id": 2026020424,
+   "game": "UTA@DAL",
+   "state": "LIVE",
    "size": 5,
    "pick": "A",
-   "family": "5D High-tempo matchup",
-   "pJoint": 0.19938,
-   "pLower": 0.1760920977281403,
-   "pIndep": 0.19643581235772195,
-   "breakEven": 468,
-   "status": "LOST",
+   "family": "5A Five-on-five offensive environment",
+   "pJoint": 0.19332,
+   "pLower": 0.1700320977281403,
+   "pIndep": 0.12548619531572636,
+   "breakEven": 488,
+   "status": "PENDING",
    "legs": [
     {
-     "text": "T. Thompson 2+ SOG",
-     "p": 0.7861,
-     "result": "LOST",
+     "text": "J. Robertson 2+ SOG",
+     "p": 0.77384,
+     "result": "PENDING",
      "value": 1
     },
     {
-     "text": "R. Rakell 2+ SOG",
-     "p": 0.74468,
-     "result": "LOST",
+     "text": "J. Robertson 1+ point",
+     "p": 0.67578,
+     "result": "PENDING",
      "value": 0
     },
     {
-     "text": "J. Quinn 2+ SOG",
-     "p": 0.72144,
-     "result": "WON",
-     "value": 4
+     "text": "M. Rantanen 1+ point",
+     "p": 0.62258,
+     "result": "PENDING",
+     "value": 0
     },
     {
-     "text": "R. Dahlin 2+ SOG",
-     "p": 0.68506,
-     "result": "LOST",
+     "text": "W. Johnston 2+ SOG",
+     "p": 0.67512,
+     "result": "PENDING",
      "value": 1
     },
     {
-     "text": "E. Malkin 2+ SOG",
-     "p": 0.67622,
-     "result": "WON",
-     "value": 3
+     "text": "W. Johnston 1+ point",
+     "p": 0.57086,
+     "result": "PENDING",
+     "value": 0
     }
    ]
   },
   {
-   "game_id": 2026020413,
-   "game": "PIT@BUF",
-   "state": "OFF",
+   "game_id": 2026020424,
+   "game": "UTA@DAL",
+   "state": "LIVE",
    "size": 5,
    "pick": "B",
    "family": "5F Game script",
-   "pJoint": 0.31228,
-   "pLower": 0.2694776673702255,
-   "pIndep": 0.24850762863042747,
-   "breakEven": 271,
-   "status": "LOST",
+   "pJoint": 0.3443,
+   "pLower": 0.318871997284063,
+   "pIndep": 0.2766077542045723,
+   "breakEven": 214,
+   "status": "PENDING",
    "legs": [
     {
-     "text": "C. Timmins 1+ blocked shot",
-     "p": 0.8286,
+     "text": "E. Lindell 1+ blocked shot",
+     "p": 0.85562,
+     "result": "PENDING",
+     "value": 0
+    },
+    {
+     "text": "M. Weegar 1+ blocked shot",
+     "p": 0.84882,
      "result": "WON",
      "value": 2
     },
     {
-     "text": "M. Samuelsson 1+ blocked shot",
-     "p": 0.8149,
+     "text": "T. Harley 1+ blocked shot",
+     "p": 0.83058,
      "result": "WON",
      "value": 1
     },
     {
-     "text": "T. Thompson 2+ SOG",
-     "p": 0.7861,
-     "result": "LOST",
-     "value": 1
-    },
-    {
-     "text": "BUF +1.5 puck line",
-     "p": 0.73698,
-     "result": "LOST",
-     "value": -3
-    },
-    {
-     "text": "BUF team total over 2.5",
-     "p": 0.62906,
-     "result": "WON",
-     "value": 3
-    }
-   ]
-  },
-  {
-   "game_id": 2026020413,
-   "game": "PIT@BUF",
-   "state": "OFF",
-   "size": 5,
-   "pick": "C",
-   "family": "5D High-tempo matchup",
-   "pJoint": 0.16666,
-   "pLower": 0.14665309306170374,
-   "pIndep": 0.16287110783167352,
-   "breakEven": 582,
-   "status": "LOST",
-   "legs": [
-    {
-     "text": "R. Rakell 2+ SOG",
-     "p": 0.74468,
-     "result": "LOST",
-     "value": 0
-    },
-    {
-     "text": "J. Quinn 2+ SOG",
-     "p": 0.72144,
-     "result": "WON",
-     "value": 4
-    },
-    {
-     "text": "R. Dahlin 2+ SOG",
-     "p": 0.68506,
-     "result": "LOST",
-     "value": 1
-    },
-    {
-     "text": "E. Malkin 2+ SOG",
-     "p": 0.67622,
-     "result": "WON",
-     "value": 3
-    },
-    {
-     "text": "E. Karlsson 2+ SOG",
-     "p": 0.65414,
-     "result": "LOST",
-     "value": 1
-    }
-   ]
-  },
-  {
-   "game_id": 2026020413,
-   "game": "PIT@BUF",
-   "state": "OFF",
-   "size": 8,
-   "pick": "A",
-   "family": "8G Game script",
-   "pJoint": 0.09638,
-   "pLower": 0.08305910383622854,
-   "pIndep": 0.03551872517163277,
-   "breakEven": 1104,
-   "status": "LOST",
-   "legs": [
-    {
-     "text": "BUF +1.5 puck line",
-     "p": 0.73698,
-     "result": "LOST",
-     "value": -3
-    },
-    {
-     "text": "BUF team total over 2.5",
-     "p": 0.62906,
-     "result": "WON",
-     "value": 3
-    },
-    {
-     "text": "T. Thompson 1+ point",
-     "p": 0.63004,
-     "result": "WON",
-     "value": 1
-    },
-    {
-     "text": "T. van Riemsdyk 1+ blocked shot",
-     "p": 0.75998,
-     "result": "LOST",
-     "value": 0
-    },
-    {
-     "text": "R. Dahlin 1+ point",
-     "p": 0.55366,
-     "result": "WON",
-     "value": 2
-    },
-    {
-     "text": "R. Dahlin 2+ SOG",
-     "p": 0.68506,
-     "result": "LOST",
-     "value": 1
-    },
-    {
-     "text": "K. Korczak 1+ blocked shot",
-     "p": 0.73288,
-     "result": "WON",
-     "value": 1
-    },
-    {
-     "text": "J. Quinn 1+ point",
-     "p": 0.55286,
-     "result": "WON",
-     "value": 1
-    }
-   ]
-  },
-  {
-   "game_id": 2026020413,
-   "game": "PIT@BUF",
-   "state": "OFF",
-   "size": 8,
-   "pick": "B",
-   "family": "8D Multi-line production",
-   "pJoint": 0.05972,
-   "pLower": 0.04814195177535315,
-   "pIndep": 0.05765968306898096,
-   "breakEven": 1977,
-   "status": "LOST",
-   "legs": [
-    {
-     "text": "T. van Riemsdyk 1+ blocked shot",
-     "p": 0.75998,
-     "result": "LOST",
-     "value": 0
-    },
-    {
-     "text": "K. Korczak 1+ blocked shot",
-     "p": 0.73288,
-     "result": "WON",
-     "value": 1
-    },
-    {
-     "text": "O. Power 1+ blocked shot",
-     "p": 0.71484,
-     "result": "WON",
-     "value": 1
-    },
-    {
-     "text": "K. Letang 1+ blocked shot",
-     "p": 0.7091,
-     "result": "LOST",
-     "value": 0
-    },
-    {
-     "text": "S. Girard 1+ blocked shot",
-     "p": 0.67624,
-     "result": "WON",
-     "value": 2
-    },
-    {
-     "text": "E. Malkin 2+ SOG",
-     "p": 0.67622,
-     "result": "WON",
-     "value": 3
-    },
-    {
-     "text": "S. Stastney 1+ blocked shot",
-     "p": 0.6661,
-     "result": "VOID",
+     "text": "UTA +1.5 puck line",
+     "p": 0.71862,
+     "result": "PENDING",
      "value": null
     },
     {
-     "text": "E. Karlsson 2+ SOG",
-     "p": 0.65414,
-     "result": "LOST",
+     "text": "UTA team total over 2.5",
+     "p": 0.63518,
+     "result": "PENDING",
+     "value": null
+    }
+   ]
+  },
+  {
+   "game_id": 2026020424,
+   "game": "UTA@DAL",
+   "state": "LIVE",
+   "size": 5,
+   "pick": "C",
+   "family": "5D High-tempo matchup",
+   "pJoint": 0.13718,
+   "pLower": 0.11717309306170375,
+   "pIndep": 0.1337810762119632,
+   "breakEven": 753,
+   "status": "PENDING",
+   "legs": [
+    {
+     "text": "J. Robertson 2+ SOG",
+     "p": 0.77384,
+     "result": "PENDING",
+     "value": 1
+    },
+    {
+     "text": "W. Johnston 2+ SOG",
+     "p": 0.67512,
+     "result": "PENDING",
+     "value": 1
+    },
+    {
+     "text": "D. Guenther 2+ SOG",
+     "p": 0.67218,
+     "result": "PENDING",
+     "value": 0
+    },
+    {
+     "text": "C. Keller 2+ SOG",
+     "p": 0.6445,
+     "result": "WON",
+     "value": 2
+    },
+    {
+     "text": "M. Rantanen 2+ SOG",
+     "p": 0.60752,
+     "result": "PENDING",
+     "value": 0
+    }
+   ]
+  },
+  {
+   "game_id": 2026020424,
+   "game": "UTA@DAL",
+   "state": "LIVE",
+   "size": 8,
+   "pick": "A",
+   "family": "8A Shot-dominant game",
+   "pJoint": 0.02028,
+   "pLower": 0.00868315719088618,
+   "pIndep": 0.01784679296441627,
+   "breakEven": 11417,
+   "status": "PENDING",
+   "legs": [
+    {
+     "text": "W. Johnston 2+ SOG",
+     "p": 0.67512,
+     "result": "PENDING",
+     "value": 1
+    },
+    {
+     "text": "D. Guenther 2+ SOG",
+     "p": 0.67218,
+     "result": "PENDING",
+     "value": 0
+    },
+    {
+     "text": "C. Keller 2+ SOG",
+     "p": 0.6445,
+     "result": "WON",
+     "value": 2
+    },
+    {
+     "text": "M. Rantanen 2+ SOG",
+     "p": 0.60752,
+     "result": "PENDING",
+     "value": 0
+    },
+    {
+     "text": "R. Hintz 2+ SOG",
+     "p": 0.59624,
+     "result": "PENDING",
+     "value": 0
+    },
+    {
+     "text": "M. Heiskanen 2+ SOG",
+     "p": 0.56138,
+     "result": "PENDING",
+     "value": 1
+    },
+    {
+     "text": "M. Sergachev 2+ SOG",
+     "p": 0.56346,
+     "result": "WON",
+     "value": 2
+    },
+    {
+     "text": "J. Robertson 3+ SOG",
+     "p": 0.55676,
+     "result": "PENDING",
      "value": 1
     }
    ]
   },
   {
-   "game_id": 2026020413,
-   "game": "PIT@BUF",
-   "state": "OFF",
+   "game_id": 2026020424,
+   "game": "UTA@DAL",
+   "state": "LIVE",
+   "size": 8,
+   "pick": "B",
+   "family": "8G Game script",
+   "pJoint": 0.139,
+   "pLower": 0.0950495759026227,
+   "pIndep": 0.06940036623845894,
+   "breakEven": 952,
+   "status": "PENDING",
+   "legs": [
+    {
+     "text": "T. Harley 1+ blocked shot",
+     "p": 0.83058,
+     "result": "WON",
+     "value": 1
+    },
+    {
+     "text": "DAL +1.5 puck line",
+     "p": 0.6901,
+     "result": "PENDING",
+     "value": null
+    },
+    {
+     "text": "DAL team total over 2.5",
+     "p": 0.61566,
+     "result": "PENDING",
+     "value": null
+    },
+    {
+     "text": "J. Robertson 1+ point",
+     "p": 0.67578,
+     "result": "PENDING",
+     "value": 0
+    },
+    {
+     "text": "M. Sergachev 1+ blocked shot",
+     "p": 0.78902,
+     "result": "PENDING",
+     "value": 0
+    },
+    {
+     "text": "A. Peeke 1+ blocked shot",
+     "p": 0.77876,
+     "result": "PENDING",
+     "value": 0
+    },
+    {
+     "text": "M. Rantanen 1+ point",
+     "p": 0.62258,
+     "result": "PENDING",
+     "value": 0
+    },
+    {
+     "text": "M. Heiskanen 1+ blocked shot",
+     "p": 0.75766,
+     "result": "PENDING",
+     "value": 0
+    }
+   ]
+  },
+  {
+   "game_id": 2026020424,
+   "game": "UTA@DAL",
+   "state": "LIVE",
    "size": 8,
    "pick": "C",
    "family": "8G Game script",
-   "pJoint": 0.07706,
-   "pLower": 0.06373910383622855,
-   "pIndep": 0.032216304464317766,
-   "breakEven": 1469,
-   "status": "LOST",
+   "pJoint": 0.11558,
+   "pLower": 0.10225910383622855,
+   "pIndep": 0.0594929515499484,
+   "breakEven": 878,
+   "status": "PENDING",
    "legs": [
     {
-     "text": "PIT +1.5 puck line",
-     "p": 0.67594,
-     "result": "WON",
-     "value": 3
-    },
-    {
-     "text": "PIT team total over 2.5",
-     "p": 0.58152,
-     "result": "WON",
-     "value": 6
-    },
-    {
-     "text": "E. Karlsson 1+ point",
-     "p": 0.58804,
-     "result": "WON",
-     "value": 1
-    },
-    {
-     "text": "E. Malkin 1+ point",
-     "p": 0.58784,
-     "result": "WON",
-     "value": 2
-    },
-    {
-     "text": "K. Korczak 1+ blocked shot",
-     "p": 0.73288,
-     "result": "WON",
-     "value": 1
-    },
-    {
-     "text": "O. Power 1+ blocked shot",
-     "p": 0.71484,
-     "result": "WON",
-     "value": 1
-    },
-    {
-     "text": "E. Karlsson 2+ SOG",
-     "p": 0.65414,
-     "result": "LOST",
-     "value": 1
-    },
-    {
-     "text": "K. Letang 1+ blocked shot",
-     "p": 0.7091,
-     "result": "LOST",
-     "value": 0
-    }
-   ]
-  },
-  {
-   "game_id": 2026020414,
-   "game": "SEA@EDM",
-   "state": "OFF",
-   "size": 3,
-   "pick": "A",
-   "family": "3E Game script",
-   "pJoint": 0.53738,
-   "pLower": 0.5101136098849942,
-   "pIndep": 0.47667136799552,
-   "breakEven": -104,
-   "status": "LOST",
-   "legs": [
-    {
-     "text": "L. Draisaitl 2+ SOG",
-     "p": 0.81682,
-     "result": "WON",
-     "value": 4
-    },
-    {
-     "text": "EDM +1.5 puck line",
-     "p": 0.78312,
-     "result": "LOST",
-     "value": -2
-    },
-    {
-     "text": "L. Draisaitl 1+ point",
-     "p": 0.73364,
-     "result": "WON",
-     "value": 1
-    }
-   ]
-  },
-  {
-   "game_id": 2026020414,
-   "game": "SEA@EDM",
-   "state": "OFF",
-   "size": 3,
-   "pick": "B",
-   "family": "3D Cross-team scenario",
-   "pJoint": 0.54146,
-   "pLower": 0.5141936098849943,
-   "pIndep": 0.5382871567134719,
-   "breakEven": -106,
-   "status": "WON",
-   "legs": [
-    {
-     "text": "L. Draisaitl 2+ SOG",
-     "p": 0.81682,
-     "result": "WON",
-     "value": 4
-    },
-    {
-     "text": "C. Murphy 1+ blocked shot",
-     "p": 0.81616,
-     "result": "WON",
-     "value": 1
-    },
-    {
-     "text": "A. Larsson 1+ blocked shot",
-     "p": 0.80224,
-     "result": "WON",
-     "value": 1
-    }
-   ]
-  },
-  {
-   "game_id": 2026020414,
-   "game": "SEA@EDM",
-   "state": "OFF",
-   "size": 3,
-   "pick": "C",
-   "family": "3D Cross-team scenario",
-   "pJoint": 0.51462,
-   "pLower": 0.4735245450485358,
-   "pIndep": 0.5137422875765759,
-   "breakEven": 111,
-   "status": "WON",
-   "legs": [
-    {
-     "text": "C. Murphy 1+ blocked shot",
-     "p": 0.81616,
-     "result": "WON",
-     "value": 1
-    },
-    {
-     "text": "A. Larsson 1+ blocked shot",
-     "p": 0.80224,
-     "result": "WON",
-     "value": 1
-    },
-    {
-     "text": "C. McDavid 2+ SOG",
-     "p": 0.79032,
-     "result": "WON",
-     "value": 2
-    }
-   ]
-  },
-  {
-   "game_id": 2026020414,
-   "game": "SEA@EDM",
-   "state": "OFF",
-   "size": 5,
-   "pick": "A",
-   "family": "5F Game script",
-   "pJoint": 0.38432,
-   "pLower": 0.358891997284063,
-   "pIndep": 0.2204825528409934,
-   "breakEven": 179,
-   "status": "LOST",
-   "legs": [
-    {
-     "text": "EDM +1.5 puck line",
-     "p": 0.78312,
-     "result": "LOST",
-     "value": -2
-    },
-    {
-     "text": "C. McDavid 1+ point",
-     "p": 0.73006,
-     "result": "WON",
-     "value": 1
-    },
-    {
-     "text": "EDM team total over 2.5",
-     "p": 0.65202,
-     "result": "LOST",
-     "value": 2
-    },
-    {
-     "text": "L. Draisaitl 1+ point",
-     "p": 0.73364,
-     "result": "WON",
-     "value": 1
-    },
-    {
-     "text": "C. McDavid 2+ SOG",
-     "p": 0.79032,
-     "result": "WON",
-     "value": 2
-    }
-   ]
-  },
-  {
-   "game_id": 2026020414,
-   "game": "SEA@EDM",
-   "state": "OFF",
-   "size": 5,
-   "pick": "B",
-   "family": "5F Game script",
-   "pJoint": 0.40198,
-   "pLower": 0.376551997284063,
-   "pIndep": 0.23101646359219724,
-   "breakEven": 166,
-   "status": "LOST",
-   "legs": [
-    {
-     "text": "EDM +1.5 puck line",
-     "p": 0.78312,
-     "result": "LOST",
-     "value": -2
-    },
-    {
-     "text": "C. McDavid 1+ point",
-     "p": 0.73006,
-     "result": "WON",
-     "value": 1
-    },
-    {
-     "text": "EDM team total over 2.5",
-     "p": 0.65202,
-     "result": "LOST",
-     "value": 2
-    },
-    {
-     "text": "L. Draisaitl 1+ point",
-     "p": 0.73364,
-     "result": "WON",
-     "value": 1
-    },
-    {
-     "text": "L. Draisaitl 2+ SOG",
-     "p": 0.81682,
-     "result": "WON",
-     "value": 4
-    }
-   ]
-  },
-  {
-   "game_id": 2026020414,
-   "game": "SEA@EDM",
-   "state": "OFF",
-   "size": 5,
-   "pick": "C",
-   "family": "5E Balanced cross-team structure",
-   "pJoint": 0.3009,
-   "pLower": 0.2580976673702255,
-   "pIndep": 0.2880908135935571,
-   "breakEven": 287,
-   "status": "WON",
-   "legs": [
-    {
-     "text": "C. Murphy 1+ blocked shot",
-     "p": 0.81616,
-     "result": "WON",
-     "value": 1
-    },
-    {
-     "text": "A. Larsson 1+ blocked shot",
-     "p": 0.80224,
-     "result": "WON",
-     "value": 1
-    },
-    {
-     "text": "C. McDavid 2+ SOG",
-     "p": 0.79032,
-     "result": "WON",
-     "value": 2
-    },
-    {
-     "text": "R. Evans 1+ blocked shot",
-     "p": 0.75942,
-     "result": "WON",
-     "value": 4
-    },
-    {
-     "text": "C. McDavid 1+ point",
-     "p": 0.73006,
-     "result": "WON",
-     "value": 1
-    }
-   ]
-  },
-  {
-   "game_id": 2026020414,
-   "game": "SEA@EDM",
-   "state": "OFF",
-   "size": 8,
-   "pick": "A",
-   "family": "8D Multi-line production",
-   "pJoint": 0.06918,
-   "pLower": 0.05585910383622855,
-   "pIndep": 0.06347624822609844,
-   "breakEven": 1690,
-   "status": "LOST",
-   "legs": [
-    {
-     "text": "R. Evans 1+ blocked shot",
-     "p": 0.75942,
-     "result": "WON",
-     "value": 4
-    },
-    {
-     "text": "B. Montour 1+ blocked shot",
-     "p": 0.74564,
-     "result": "LOST",
+     "text": "M. Sergachev 1+ blocked shot",
+     "p": 0.78902,
+     "result": "PENDING",
      "value": 0
     },
     {
-     "text": "E. Bouchard 2+ SOG",
-     "p": 0.71932,
-     "result": "WON",
-     "value": 2
+     "text": "UTA +1.5 puck line",
+     "p": 0.71862,
+     "result": "PENDING",
+     "value": null
     },
     {
-     "text": "R. Lindgren 1+ blocked shot",
-     "p": 0.7169,
-     "result": "WON",
-     "value": 1
+     "text": "UTA team total over 2.5",
+     "p": 0.63518,
+     "result": "PENDING",
+     "value": null
     },
     {
-     "text": "E. Bouchard 1+ blocked shot",
-     "p": 0.71194,
-     "result": "LOST",
+     "text": "A. Peeke 1+ blocked shot",
+     "p": 0.77876,
+     "result": "PENDING",
      "value": 0
     },
     {
-     "text": "E. Bouchard 1+ point",
-     "p": 0.66514,
-     "result": "WON",
-     "value": 1
-    },
-    {
-     "text": "V. Dunn 1+ blocked shot",
-     "p": 0.68398,
-     "result": "LOST",
+     "text": "C. Keller 1+ point",
+     "p": 0.62226,
+     "result": "PENDING",
      "value": 0
     },
     {
-     "text": "M. Ekholm 1+ blocked shot",
-     "p": 0.68276,
-     "result": "WON",
-     "value": 1
-    }
-   ]
-  },
-  {
-   "game_id": 2026020414,
-   "game": "SEA@EDM",
-   "state": "OFF",
-   "size": 8,
-   "pick": "B",
-   "family": "8D Multi-line production",
-   "pJoint": 0.06908,
-   "pLower": 0.05575910383622855,
-   "pIndep": 0.06547943245106878,
-   "breakEven": 1693,
-   "status": "LOST",
-   "legs": [
-    {
-     "text": "R. Evans 1+ blocked shot",
-     "p": 0.75942,
-     "result": "WON",
-     "value": 4
-    },
-    {
-     "text": "B. Montour 1+ blocked shot",
-     "p": 0.74564,
-     "result": "LOST",
+     "text": "M. Heiskanen 1+ blocked shot",
+     "p": 0.75766,
+     "result": "PENDING",
      "value": 0
     },
     {
-     "text": "E. Bouchard 2+ SOG",
-     "p": 0.71932,
-     "result": "WON",
-     "value": 2
-    },
-    {
-     "text": "R. Lindgren 1+ blocked shot",
-     "p": 0.7169,
+     "text": "M. Sergachev 1+ point",
+     "p": 0.60712,
      "result": "WON",
      "value": 1
     },
     {
-     "text": "E. Bouchard 1+ blocked shot",
-     "p": 0.71194,
-     "result": "LOST",
+     "text": "T. Myers 1+ blocked shot",
+     "p": 0.74574,
+     "result": "PENDING",
      "value": 0
-    },
-    {
-     "text": "R. Shea 1+ blocked shot",
-     "p": 0.70042,
-     "result": "WON",
-     "value": 2
-    },
-    {
-     "text": "E. Bouchard 1+ point",
-     "p": 0.66514,
-     "result": "WON",
-     "value": 1
-    },
-    {
-     "text": "M. Ekholm 1+ blocked shot",
-     "p": 0.68276,
-     "result": "WON",
-     "value": 1
-    }
-   ]
-  },
-  {
-   "game_id": 2026020414,
-   "game": "SEA@EDM",
-   "state": "OFF",
-   "size": 8,
-   "pick": "C",
-   "family": "8F Cross-team high-event scenario",
-   "pJoint": 0.02504,
-   "pLower": 0.01344315719088618,
-   "pIndep": 0.02080397228412306,
-   "breakEven": 7339,
-   "status": "LOST",
-   "legs": [
-    {
-     "text": "E. Bouchard 2+ SOG",
-     "p": 0.71932,
-     "result": "WON",
-     "value": 2
-    },
-    {
-     "text": "E. Bouchard 1+ point",
-     "p": 0.66514,
-     "result": "WON",
-     "value": 1
-    },
-    {
-     "text": "L. Draisaitl 3+ SOG",
-     "p": 0.62342,
-     "result": "WON",
-     "value": 4
-    },
-    {
-     "text": "B. McMann 2+ SOG",
-     "p": 0.6279,
-     "result": "LOST",
-     "value": 1
-    },
-    {
-     "text": "R. Nugent-Hopkins 2+ SOG",
-     "p": 0.59038,
-     "result": "LOST",
-     "value": 1
-    },
-    {
-     "text": "C. McDavid 3+ SOG",
-     "p": 0.5794,
-     "result": "LOST",
-     "value": 2
-    },
-    {
-     "text": "B. Montour 2+ SOG",
-     "p": 0.5846,
-     "result": "WON",
-     "value": 3
-    },
-    {
-     "text": "V. Dunn 2+ SOG",
-     "p": 0.56036,
-     "result": "WON",
-     "value": 5
     }
    ]
   }

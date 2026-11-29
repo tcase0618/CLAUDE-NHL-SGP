@@ -1,5 +1,5 @@
 # Parlay audit — slot-2100Z.json
-Audited 2026-11-29T00:05:24.321767+00:00 against official NHL data · model v20261106-224110
+Audited 2026-11-29T02:03:57.276343+00:00 against official NHL data · model v20261106-224110
 
 **Parlays:** 1 won · 8 lost · 0 pending · 0 void/reprice (of 9)
 
@@ -13,7 +13,7 @@ Audited 2026-11-29T00:05:24.321767+00:00 against official NHL data · model v202
 
 _Small samples: a single night cannot validate or refute the model — compare against the 24,535-combination historical validation._
 
-## MTL @ VGK — MTL 2 @ VGK 6 · FINAL (REG)
+## MTL @ VGK — MTL 2 @ VGK 6 · OFF (REG)
 **3-leg A · 3E Game script** — model 49.9% · break-even +118 → **LOST**
 - ❌ A. Carrier 1+ blocked shot (model 85%) — actual: 0
 - ⚪ K. Guhle 1+ blocked shot (model 83%) — actual: n/a
