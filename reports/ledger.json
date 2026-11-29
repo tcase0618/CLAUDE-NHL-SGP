@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-28T23:35:36.809021+00:00",
+ "updated_at": "2026-11-29T00:05:07.365335+00:00",
  "nights": [
   "2026-11-07",
   "2026-11-08",
@@ -22,77 +22,77 @@
   "2026-11-28"
  ],
  "all": {
-  "n": 1122,
-  "won": 320,
-  "lost": 802,
-  "win_pct": 0.28520499108734404,
-  "expected": 318.2329352583522,
-  "brier_joint": 0.1729513770015578,
-  "brier_indep": 0.176144025606735,
-  "fair_pnl_2": 58.01465829492345
+  "n": 1131,
+  "won": 321,
+  "lost": 810,
+  "win_pct": 0.2838196286472148,
+  "expected": 320.7684352583522,
+  "brier_joint": 0.17304035203337564,
+  "brier_indep": 0.17627957086216622,
+  "fair_pnl_2": 52.65688332652901
  },
  "by_size": {
   "3": {
-   "n": 372,
+   "n": 375,
    "won": 182,
-   "lost": 190,
-   "win_pct": 0.489247311827957,
-   "expected": 183.79210771205945,
-   "brier_joint": 0.24514647682032525,
-   "brier_indep": 0.24625008660861564,
-   "fair_pnl_2": -7.293093969638663
+   "lost": 193,
+   "win_pct": 0.48533333333333334,
+   "expected": 185.27126771205945,
+   "brier_joint": 0.24517675739402933,
+   "brier_indep": 0.2462581467207259,
+   "fair_pnl_2": -13.293093969638663
   },
   "5": {
-   "n": 374,
+   "n": 377,
    "won": 109,
-   "lost": 265,
-   "win_pct": 0.2914438502673797,
-   "expected": 101.09096,
-   "brier_joint": 0.20375293057112298,
-   "brier_indep": 0.2129024022556523,
-   "fair_pnl_2": 83.64807876146929
+   "lost": 268,
+   "win_pct": 0.2891246684350133,
+   "expected": 101.79666,
+   "brier_joint": 0.20261459565517242,
+   "brier_indep": 0.21160209400650293,
+   "fair_pnl_2": 77.64807876146929
   },
   "8": {
-   "n": 376,
-   "won": 29,
-   "lost": 347,
-   "win_pct": 0.07712765957446809,
-   "expected": 33.34986754629277,
-   "brier_joint": 0.0708865946409225,
-   "brier_indep": 0.07022092039557896,
-   "fair_pnl_2": -18.34032649690718
+   "n": 379,
+   "won": 30,
+   "lost": 349,
+   "win_pct": 0.079155672823219,
+   "expected": 33.70050754629277,
+   "brier_joint": 0.07224710175458275,
+   "brier_indep": 0.07190343056566272,
+   "fair_pnl_2": -11.698101465301619
   }
  },
  "voids": 29,
  "legs": {
-  "n": 2689,
-  "won": 1904,
-  "expected": 1885.4929037916693
+  "n": 2709,
+  "won": 1919,
+  "expected": 1899.6400037916694
  },
  "bands": [
   {
    "band": "0\u201310%",
-   "n": 232,
-   "pred": 0.05996613090680849,
-   "actual": 0.06896551724137931
+   "n": 233,
+   "pred": 0.060018894293474546,
+   "actual": 0.06866952789699571
   },
   {
    "band": "10\u201325%",
-   "n": 296,
-   "pred": 0.15682177424295,
-   "actual": 0.1554054054054054
+   "n": 300,
+   "pred": 0.15688168391971066,
+   "actual": 0.15666666666666668
   },
   {
    "band": "25\u201340%",
-   "n": 262,
-   "pred": 0.3289756039501219,
-   "actual": 0.3473282442748092
+   "n": 264,
+   "pred": 0.3292697281626209,
+   "actual": 0.3446969696969697
   },
   {
    "band": "40\u201360%",
-   "n": 315,
-   "pred": 0.510599299927389,
-   "actual": 0.5079365079365079
+   "n": 317,
+   "pred": 0.5107923011896768,
+   "actual": 0.5047318611987381
   },
   {
    "band": "60\u2013100%",
@@ -55331,6 +55331,438 @@
      "p": 0.56036,
      "result": "WON",
      "value": 5
+    }
+   ]
+  },
+  {
+   "game_id": 2026020415,
+   "game": "MTL@VGK",
+   "date": "2026-11-28",
+   "source": "reports/slots/2026-11-28/slot-2100Z.json",
+   "size": 3,
+   "pick": "A",
+   "family": "3E Game script",
+   "pJoint": 0.49884,
+   "pIndep": 0.497154794010504,
+   "pLower": 0.45774454504853584,
+   "breakEven": 118,
+   "status": "LOST",
+   "legs": [
+    {
+     "text": "A. Carrier 1+ blocked shot",
+     "p": 0.84626,
+     "result": "LOST",
+     "value": 0
+    },
+    {
+     "text": "K. Guhle 1+ blocked shot",
+     "p": 0.8289,
+     "result": "VOID",
+     "value": null
+    },
+    {
+     "text": "VGK +1.5 puck line",
+     "p": 0.69626,
+     "result": "WON",
+     "value": 4
+    }
+   ]
+  },
+  {
+   "game_id": 2026020415,
+   "game": "MTL@VGK",
+   "date": "2026-11-28",
+   "source": "reports/slots/2026-11-28/slot-2100Z.json",
+   "size": 3,
+   "pick": "B",
+   "family": "3D Cross-team scenario",
+   "pJoint": 0.58354,
+   "pIndep": 0.583042330822784,
+   "pLower": 0.5562736098849942,
+   "breakEven": -125,
+   "status": "LOST",
+   "legs": [
+    {
+     "text": "A. Carrier 1+ blocked shot",
+     "p": 0.84626,
+     "result": "LOST",
+     "value": 0
+    },
+    {
+     "text": "B. McNabb 1+ blocked shot",
+     "p": 0.82882,
+     "result": "WON",
+     "value": 2
+    },
+    {
+     "text": "K. Guhle 1+ blocked shot",
+     "p": 0.8289,
+     "result": "VOID",
+     "value": null
+    }
+   ]
+  },
+  {
+   "game_id": 2026020415,
+   "game": "MTL@VGK",
+   "date": "2026-11-28",
+   "source": "reports/slots/2026-11-28/slot-2100Z.json",
+   "size": 3,
+   "pick": "C",
+   "family": "3A Shot-volume structure",
+   "pJoint": 0.39678,
+   "pIndep": 0.3932830445472,
+   "pLower": 0.36938972193476616,
+   "breakEven": 171,
+   "status": "LOST",
+   "legs": [
+    {
+     "text": "J. Eichel 2+ SOG",
+     "p": 0.75484,
+     "result": "WON",
+     "value": 4
+    },
+    {
+     "text": "C. Caufield 2+ SOG",
+     "p": 0.72576,
+     "result": "LOST",
+     "value": 1
+    },
+    {
+     "text": "D. Larkin 2+ SOG",
+     "p": 0.71618,
+     "result": "WON",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "game_id": 2026020415,
+   "game": "MTL@VGK",
+   "date": "2026-11-28",
+   "source": "reports/slots/2026-11-28/slot-2100Z.json",
+   "size": 5,
+   "pick": "A",
+   "family": "5A Five-on-five offensive environment",
+   "pJoint": 0.18532,
+   "pIndep": 0.14380392287056762,
+   "pLower": 0.16531309306170375,
+   "breakEven": 505,
+   "status": "LOST",
+   "legs": [
+    {
+     "text": "J. Eichel 2+ SOG",
+     "p": 0.75484,
+     "result": "WON",
+     "value": 4
+    },
+    {
+     "text": "J. Eichel 1+ point",
+     "p": 0.64956,
+     "result": "WON",
+     "value": 3
+    },
+    {
+     "text": "M. Marner 1+ point",
+     "p": 0.6723,
+     "result": "WON",
+     "value": 2
+    },
+    {
+     "text": "M. Marner 2+ SOG",
+     "p": 0.67724,
+     "result": "LOST",
+     "value": 0
+    },
+    {
+     "text": "T. Hertl 2+ SOG",
+     "p": 0.65138,
+     "result": "WON",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "game_id": 2026020415,
+   "game": "MTL@VGK",
+   "date": "2026-11-28",
+   "source": "reports/slots/2026-11-28/slot-2100Z.json",
+   "size": 5,
+   "pick": "B",
+   "family": "5A Five-on-five offensive environment",
+   "pJoint": 0.18156,
+   "pIndep": 0.1168231770231659,
+   "pLower": 0.16155309306170373,
+   "breakEven": 519,
+   "status": "LOST",
+   "legs": [
+    {
+     "text": "C. Caufield 2+ SOG",
+     "p": 0.72576,
+     "result": "LOST",
+     "value": 1
+    },
+    {
+     "text": "D. Larkin 2+ SOG",
+     "p": 0.71618,
+     "result": "WON",
+     "value": 2
+    },
+    {
+     "text": "D. Larkin 1+ point",
+     "p": 0.62164,
+     "result": "WON",
+     "value": 1
+    },
+    {
+     "text": "N. Suzuki 1+ point",
+     "p": 0.62678,
+     "result": "WON",
+     "value": 1
+    },
+    {
+     "text": "C. Caufield 1+ point",
+     "p": 0.56726,
+     "result": "WON",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "game_id": 2026020415,
+   "game": "MTL@VGK",
+   "date": "2026-11-28",
+   "source": "reports/slots/2026-11-28/slot-2100Z.json",
+   "size": 5,
+   "pick": "C",
+   "family": "5F Game script",
+   "pJoint": 0.33882,
+   "pIndep": 0.33788130151709145,
+   "pLower": 0.31339199728406303,
+   "breakEven": 219,
+   "status": "LOST",
+   "legs": [
+    {
+     "text": "A. Carrier 1+ blocked shot",
+     "p": 0.84626,
+     "result": "LOST",
+     "value": 0
+    },
+    {
+     "text": "K. Guhle 1+ blocked shot",
+     "p": 0.8289,
+     "result": "VOID",
+     "value": null
+    },
+    {
+     "text": "N. Dobson 1+ blocked shot",
+     "p": 0.82692,
+     "result": "WON",
+     "value": 4
+    },
+    {
+     "text": "B. McNabb 1+ blocked shot",
+     "p": 0.82882,
+     "result": "WON",
+     "value": 2
+    },
+    {
+     "text": "VGK +1.5 puck line",
+     "p": 0.69626,
+     "result": "WON",
+     "value": 4
+    }
+   ]
+  },
+  {
+   "game_id": 2026020415,
+   "game": "MTL@VGK",
+   "date": "2026-11-28",
+   "source": "reports/slots/2026-11-28/slot-2100Z.json",
+   "size": 8,
+   "pick": "A",
+   "family": "8F Cross-team high-event scenario",
+   "pJoint": 0.07226,
+   "pIndep": 0.04496743940646901,
+   "pLower": 0.05893910383622855,
+   "breakEven": 1597,
+   "status": "LOST",
+   "legs": [
+    {
+     "text": "J. Eichel 2+ SOG",
+     "p": 0.75484,
+     "result": "WON",
+     "value": 4
+    },
+    {
+     "text": "J. Eichel 1+ point",
+     "p": 0.64956,
+     "result": "WON",
+     "value": 3
+    },
+    {
+     "text": "M. Marner 1+ point",
+     "p": 0.6723,
+     "result": "WON",
+     "value": 2
+    },
+    {
+     "text": "C. Caufield 2+ SOG",
+     "p": 0.72576,
+     "result": "LOST",
+     "value": 1
+    },
+    {
+     "text": "D. Larkin 2+ SOG",
+     "p": 0.71618,
+     "result": "WON",
+     "value": 2
+    },
+    {
+     "text": "M. Marner 2+ SOG",
+     "p": 0.67724,
+     "result": "LOST",
+     "value": 0
+    },
+    {
+     "text": "D. Larkin 1+ point",
+     "p": 0.62164,
+     "result": "WON",
+     "value": 1
+    },
+    {
+     "text": "N. Suzuki 1+ point",
+     "p": 0.62678,
+     "result": "WON",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "game_id": 2026020415,
+   "game": "MTL@VGK",
+   "date": "2026-11-28",
+   "source": "reports/slots/2026-11-28/slot-2100Z.json",
+   "size": 8,
+   "pick": "B",
+   "family": "8G Game script",
+   "pJoint": 0.1582,
+   "pIndep": 0.08201990580411626,
+   "pLower": 0.11424957590262269,
+   "breakEven": 775,
+   "status": "WON",
+   "legs": [
+    {
+     "text": "B. McNabb 1+ blocked shot",
+     "p": 0.82882,
+     "result": "WON",
+     "value": 2
+    },
+    {
+     "text": "N. Dobson 1+ blocked shot",
+     "p": 0.82692,
+     "result": "WON",
+     "value": 4
+    },
+    {
+     "text": "VGK +1.5 puck line",
+     "p": 0.69626,
+     "result": "WON",
+     "value": 4
+    },
+    {
+     "text": "VGK team total over 2.5",
+     "p": 0.62704,
+     "result": "WON",
+     "value": 6
+    },
+    {
+     "text": "M. Marner 1+ point",
+     "p": 0.6723,
+     "result": "WON",
+     "value": 2
+    },
+    {
+     "text": "J. Eichel 1+ point",
+     "p": 0.64956,
+     "result": "WON",
+     "value": 3
+    },
+    {
+     "text": "L. Hutson 1+ blocked shot",
+     "p": 0.79032,
+     "result": "WON",
+     "value": 3
+    },
+    {
+     "text": "R. Andersson 1+ blocked shot",
+     "p": 0.79138,
+     "result": "WON",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "game_id": 2026020415,
+   "game": "MTL@VGK",
+   "date": "2026-11-28",
+   "source": "reports/slots/2026-11-28/slot-2100Z.json",
+   "size": 8,
+   "pick": "C",
+   "family": "8G Game script",
+   "pJoint": 0.12018,
+   "pIndep": 0.06020458206666247,
+   "pLower": 0.10685910383622854,
+   "breakEven": 836,
+   "status": "LOST",
+   "legs": [
+    {
+     "text": "N. Dobson 1+ blocked shot",
+     "p": 0.82692,
+     "result": "WON",
+     "value": 4
+    },
+    {
+     "text": "R. Andersson 1+ blocked shot",
+     "p": 0.79138,
+     "result": "WON",
+     "value": 2
+    },
+    {
+     "text": "MTL +1.5 puck line",
+     "p": 0.7081,
+     "result": "LOST",
+     "value": -4
+    },
+    {
+     "text": "MTL team total over 2.5",
+     "p": 0.63494,
+     "result": "LOST",
+     "value": 2
+    },
+    {
+     "text": "L. Hutson 1+ blocked shot",
+     "p": 0.79032,
+     "result": "WON",
+     "value": 3
+    },
+    {
+     "text": "N. Suzuki 1+ point",
+     "p": 0.62678,
+     "result": "WON",
+     "value": 1
+    },
+    {
+     "text": "P. Wotherspoon 1+ blocked shot",
+     "p": 0.73412,
+     "result": "WON",
+     "value": 1
+    },
+    {
+     "text": "C. Caufield 1+ point",
+     "p": 0.56726,
+     "result": "WON",
+     "value": 1
     }
    ]
   }

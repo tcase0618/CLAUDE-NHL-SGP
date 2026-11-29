@@ -1,33 +1,81 @@
 {
- "audited_at": "2026-11-28T23:34:28.486098+00:00",
+ "audited_at": "2026-11-29T00:04:05.869394+00:00",
  "source": "slot-2100Z.json",
  "model_version": "v20261106-224110",
  "counts": {
-  "WON": 0,
-  "LOST": 0,
-  "PENDING": 9,
+  "WON": 1,
+  "LOST": 8,
+  "PENDING": 0,
   "VOID-REPRICE": 0
  },
  "by_size": {
-  "3": null,
-  "5": null,
-  "8": null
+  "3": {
+   "n": 3,
+   "won": 0,
+   "expected_wins": 1.47916,
+   "hit_rate": 0.0,
+   "mean_p": 0.49305333333333334,
+   "brier": 0.24893154853333332,
+   "logloss": 0.6907560114489187
+  },
+  "5": {
+   "n": 3,
+   "won": 0,
+   "expected_wins": 0.7057,
+   "hit_rate": 0.0,
+   "mean_p": 0.23523333333333332,
+   "brier": 0.06070217613333334,
+   "logloss": 0.27301474403032877
+  },
+  "8": {
+   "n": 3,
+   "won": 1,
+   "expected_wins": 0.35064,
+   "hit_rate": 0.3333333333333333,
+   "mean_p": 0.11688,
+   "brier": 0.24276399333333332,
+   "logloss": 0.6823123064668803
+  }
  },
  "by_size_independence": {
-  "3": null,
-  "5": null,
-  "8": null
+  "3": {
+   "n": 3,
+   "won": 0,
+   "expected_wins": 1.473480169380488,
+   "hit_rate": 0.0,
+   "mean_p": 0.49116005646016264,
+   "brier": 0.2472576006224021,
+   "logloss": 0.6873121234426933
+  },
+  "5": {
+   "n": 3,
+   "won": 0,
+   "expected_wins": 0.598508401410825,
+   "hit_rate": 0.0,
+   "mean_p": 0.199502800470275,
+   "brier": 0.049496998945877925,
+   "logloss": 0.23059871639394722
+  },
+  "8": {
+   "n": 3,
+   "won": 1,
+   "expected_wins": 0.18719192727724773,
+   "hit_rate": 0.3333333333333333,
+   "mean_p": 0.06239730909241591,
+   "brier": 0.28277803854949324,
+   "logloss": 0.8696320731970056
+  }
  },
  "legs": {
-  "n": 28,
-  "won": 28,
-  "expected": 20.00436
+  "n": 45,
+  "won": 35,
+  "expected": 32.2823
  },
  "parlays": [
   {
    "game_id": 2026020415,
    "game": "MTL@VGK",
-   "state": "LIVE",
+   "state": "FINAL",
    "size": 3,
    "pick": "A",
    "family": "3E Game script",
@@ -35,32 +83,32 @@
    "pLower": 0.45774454504853584,
    "pIndep": 0.497154794010504,
    "breakEven": 118,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "A. Carrier 1+ blocked shot",
      "p": 0.84626,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     },
     {
      "text": "K. Guhle 1+ blocked shot",
      "p": 0.8289,
-     "result": "PENDING",
+     "result": "VOID",
      "value": null
     },
     {
      "text": "VGK +1.5 puck line",
      "p": 0.69626,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 4
     }
    ]
   },
   {
    "game_id": 2026020415,
    "game": "MTL@VGK",
-   "state": "LIVE",
+   "state": "FINAL",
    "size": 3,
    "pick": "B",
    "family": "3D Cross-team scenario",
@@ -68,12 +116,12 @@
    "pLower": 0.5562736098849942,
    "pIndep": 0.583042330822784,
    "breakEven": -125,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "A. Carrier 1+ blocked shot",
      "p": 0.84626,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     },
     {
@@ -85,7 +133,7 @@
     {
      "text": "K. Guhle 1+ blocked shot",
      "p": 0.8289,
-     "result": "PENDING",
+     "result": "VOID",
      "value": null
     }
    ]
@@ -93,7 +141,7 @@
   {
    "game_id": 2026020415,
    "game": "MTL@VGK",
-   "state": "LIVE",
+   "state": "FINAL",
    "size": 3,
    "pick": "C",
    "family": "3A Shot-volume structure",
@@ -101,7 +149,7 @@
    "pLower": 0.36938972193476616,
    "pIndep": 0.3932830445472,
    "breakEven": 171,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "J. Eichel 2+ SOG",
@@ -112,21 +160,21 @@
     {
      "text": "C. Caufield 2+ SOG",
      "p": 0.72576,
-     "result": "PENDING",
-     "value": 0
+     "result": "LOST",
+     "value": 1
     },
     {
      "text": "D. Larkin 2+ SOG",
      "p": 0.71618,
-     "result": "PENDING",
-     "value": 1
+     "result": "WON",
+     "value": 2
     }
    ]
   },
   {
    "game_id": 2026020415,
    "game": "MTL@VGK",
-   "state": "LIVE",
+   "state": "FINAL",
    "size": 5,
    "pick": "A",
    "family": "5A Five-on-five offensive environment",
@@ -134,7 +182,7 @@
    "pLower": 0.16531309306170375,
    "pIndep": 0.14380392287056762,
    "breakEven": 505,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "J. Eichel 2+ SOG",
@@ -146,7 +194,7 @@
      "text": "J. Eichel 1+ point",
      "p": 0.64956,
      "result": "WON",
-     "value": 2
+     "value": 3
     },
     {
      "text": "M. Marner 1+ point",
@@ -157,7 +205,7 @@
     {
      "text": "M. Marner 2+ SOG",
      "p": 0.67724,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     },
     {
@@ -171,7 +219,7 @@
   {
    "game_id": 2026020415,
    "game": "MTL@VGK",
-   "state": "LIVE",
+   "state": "FINAL",
    "size": 5,
    "pick": "B",
    "family": "5A Five-on-five offensive environment",
@@ -179,19 +227,19 @@
    "pLower": 0.16155309306170373,
    "pIndep": 0.1168231770231659,
    "breakEven": 519,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "C. Caufield 2+ SOG",
      "p": 0.72576,
-     "result": "PENDING",
-     "value": 0
+     "result": "LOST",
+     "value": 1
     },
     {
      "text": "D. Larkin 2+ SOG",
      "p": 0.71618,
-     "result": "PENDING",
-     "value": 1
+     "result": "WON",
+     "value": 2
     },
     {
      "text": "D. Larkin 1+ point",
@@ -216,7 +264,7 @@
   {
    "game_id": 2026020415,
    "game": "MTL@VGK",
-   "state": "LIVE",
+   "state": "FINAL",
    "size": 5,
    "pick": "C",
    "family": "5F Game script",
@@ -224,18 +272,18 @@
    "pLower": 0.31339199728406303,
    "pIndep": 0.33788130151709145,
    "breakEven": 219,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "A. Carrier 1+ blocked shot",
      "p": 0.84626,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     },
     {
      "text": "K. Guhle 1+ blocked shot",
      "p": 0.8289,
-     "result": "PENDING",
+     "result": "VOID",
      "value": null
     },
     {
@@ -253,15 +301,15 @@
     {
      "text": "VGK +1.5 puck line",
      "p": 0.69626,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 4
     }
    ]
   },
   {
    "game_id": 2026020415,
    "game": "MTL@VGK",
-   "state": "LIVE",
+   "state": "FINAL",
    "size": 8,
    "pick": "A",
    "family": "8F Cross-team high-event scenario",
@@ -269,7 +317,7 @@
    "pLower": 0.05893910383622855,
    "pIndep": 0.04496743940646901,
    "breakEven": 1597,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "J. Eichel 2+ SOG",
@@ -281,7 +329,7 @@
      "text": "J. Eichel 1+ point",
      "p": 0.64956,
      "result": "WON",
-     "value": 2
+     "value": 3
     },
     {
      "text": "M. Marner 1+ point",
@@ -292,19 +340,19 @@
     {
      "text": "C. Caufield 2+ SOG",
      "p": 0.72576,
-     "result": "PENDING",
-     "value": 0
+     "result": "LOST",
+     "value": 1
     },
     {
      "text": "D. Larkin 2+ SOG",
      "p": 0.71618,
-     "result": "PENDING",
-     "value": 1
+     "result": "WON",
+     "value": 2
     },
     {
      "text": "M. Marner 2+ SOG",
      "p": 0.67724,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     },
     {
@@ -324,7 +372,7 @@
   {
    "game_id": 2026020415,
    "game": "MTL@VGK",
-   "state": "LIVE",
+   "state": "FINAL",
    "size": 8,
    "pick": "B",
    "family": "8G Game script",
@@ -332,7 +380,7 @@
    "pLower": 0.11424957590262269,
    "pIndep": 0.08201990580411626,
    "breakEven": 775,
-   "status": "PENDING",
+   "status": "WON",
    "legs": [
     {
      "text": "B. McNabb 1+ blocked shot",
@@ -349,14 +397,14 @@
     {
      "text": "VGK +1.5 puck line",
      "p": 0.69626,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 4
     },
     {
      "text": "VGK team total over 2.5",
      "p": 0.62704,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 6
     },
     {
      "text": "M. Marner 1+ point",
@@ -368,7 +416,7 @@
      "text": "J. Eichel 1+ point",
      "p": 0.64956,
      "result": "WON",
-     "value": 2
+     "value": 3
     },
     {
      "text": "L. Hutson 1+ blocked shot",
@@ -387,7 +435,7 @@
   {
    "game_id": 2026020415,
    "game": "MTL@VGK",
-   "state": "LIVE",
+   "state": "FINAL",
    "size": 8,
    "pick": "C",
    "family": "8G Game script",
@@ -395,7 +443,7 @@
    "pLower": 0.10685910383622854,
    "pIndep": 0.06020458206666247,
    "breakEven": 836,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "N. Dobson 1+ blocked shot",
@@ -412,14 +460,14 @@
     {
      "text": "MTL +1.5 puck line",
      "p": 0.7081,
-     "result": "PENDING",
-     "value": null
+     "result": "LOST",
+     "value": -4
     },
     {
      "text": "MTL team total over 2.5",
      "p": 0.63494,
-     "result": "PENDING",
-     "value": null
+     "result": "LOST",
+     "value": 2
     },
     {
      "text": "L. Hutson 1+ blocked shot",

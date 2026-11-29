@@ -1,920 +1,449 @@
 {
- "audited_at": "2026-11-22T10:48:07.898804+00:00",
+ "audited_at": "2026-11-29T00:04:06.218175+00:00",
  "source": "slot-2300Z.json",
  "model_version": "v20261106-224110",
  "counts": {
-  "WON": 4,
-  "LOST": 14,
-  "PENDING": 0,
+  "WON": 0,
+  "LOST": 0,
+  "PENDING": 9,
   "VOID-REPRICE": 0
  },
  "by_size": {
-  "3": {
-   "n": 6,
-   "won": 3,
-   "expected_wins": 2.83514,
-   "hit_rate": 0.5,
-   "mean_p": 0.47252333333333335,
-   "brier": 0.32336249806666667,
-   "logloss": 0.8421290103395099
-  },
-  "5": {
-   "n": 6,
-   "won": 1,
-   "expected_wins": 1.6460599999999999,
-   "hit_rate": 0.16666666666666666,
-   "mean_p": 0.27434333333333333,
-   "brier": 0.16149299006666665,
-   "logloss": 0.508928864888905
-  },
-  "8": {
-   "n": 6,
-   "won": 0,
-   "expected_wins": 0.55994,
-   "hit_rate": 0.0,
-   "mean_p": 0.09332333333333333,
-   "brier": 0.009153504333333335,
-   "logloss": 0.09823694585840854
-  }
+  "3": null,
+  "5": null,
+  "8": null
  },
  "by_size_independence": {
-  "3": {
-   "n": 6,
-   "won": 3,
-   "expected_wins": 2.8227113358394003,
-   "hit_rate": 0.5,
-   "mean_p": 0.47045188930656673,
-   "brier": 0.3255498451258633,
-   "logloss": 0.8466491683650273
-  },
-  "5": {
-   "n": 6,
-   "won": 1,
-   "expected_wins": 0.9240988979189445,
-   "hit_rate": 0.16666666666666666,
-   "mean_p": 0.15401648298649076,
-   "brier": 0.15384819708229622,
-   "logloss": 0.5020976306763113
-  },
-  "8": {
-   "n": 6,
-   "won": 0,
-   "expected_wins": 0.2633514898939451,
-   "hit_rate": 0.0,
-   "mean_p": 0.04389191498232418,
-   "brier": 0.0021938625399297255,
-   "logloss": 0.04503202445631329
-  }
+  "3": null,
+  "5": null,
+  "8": null
  },
  "legs": {
-  "n": 92,
-  "won": 64,
-  "expected": 64.25622
+  "n": 5,
+  "won": 5,
+  "expected": 3.5659199999999998
  },
  "parlays": [
   {
-   "game_id": 2026020361,
-   "game": "BUF@FLA",
-   "state": "OFF",
+   "game_id": 2026020416,
+   "game": "TBL@FLA",
+   "state": "LIVE",
    "size": 3,
    "pick": "A",
    "family": "3E Game script",
-   "pJoint": 0.533,
-   "pLower": 0.5057336098849943,
-   "pIndep": 0.5262240000528,
-   "breakEven": -102,
-   "status": "LOST",
+   "pJoint": 0.48576,
+   "pLower": 0.44466454504853586,
+   "pIndep": 0.48168046576748014,
+   "breakEven": 125,
+   "status": "PENDING",
    "legs": [
     {
      "text": "B. Tkachuk 2+ SOG",
-     "p": 0.8484,
-     "result": "LOST",
+     "p": 0.81642,
+     "result": "PENDING",
      "value": 1
     },
     {
-     "text": "C. Timmins 1+ blocked shot",
-     "p": 0.84706,
+     "text": "S. Jones 1+ blocked shot",
+     "p": 0.7665,
      "result": "WON",
-     "value": 4
+     "value": 1
     },
     {
      "text": "FLA +1.5 puck line",
-     "p": 0.73032,
-     "result": "WON",
-     "value": 1
+     "p": 0.75418,
+     "result": "PENDING",
+     "value": null
     }
    ]
   },
   {
-   "game_id": 2026020361,
-   "game": "BUF@FLA",
-   "state": "OFF",
+   "game_id": 2026020416,
+   "game": "TBL@FLA",
+   "state": "LIVE",
    "size": 3,
    "pick": "B",
    "family": "3D Cross-team scenario",
-   "pJoint": 0.60982,
-   "pLower": 0.5825536098849943,
-   "pIndep": 0.6081822497520001,
-   "breakEven": -140,
-   "status": "LOST",
+   "pJoint": 0.5050614446114402,
+   "pLower": 0.46396598965997604,
+   "pIndep": 0.4830982016834687,
+   "breakEven": 116,
+   "status": "PENDING",
    "legs": [
     {
      "text": "B. Tkachuk 2+ SOG",
-     "p": 0.8484,
-     "result": "LOST",
+     "p": 0.81642,
+     "result": "PENDING",
      "value": 1
     },
     {
-     "text": "M. Samuelsson 1+ blocked shot",
-     "p": 0.84692,
-     "result": "LOST",
-     "value": 0
+     "text": "A. Vasilevskiy 23+ saves",
+     "p": 0.7532828672949173,
+     "result": "PENDING",
+     "value": 6
     },
     {
-     "text": "C. Timmins 1+ blocked shot",
-     "p": 0.84706,
+     "text": "S. Jones 1+ blocked shot",
+     "p": 0.7665,
      "result": "WON",
-     "value": 4
+     "value": 1
     }
    ]
   },
   {
-   "game_id": 2026020361,
-   "game": "BUF@FLA",
-   "state": "OFF",
+   "game_id": 2026020416,
+   "game": "TBL@FLA",
+   "state": "LIVE",
    "size": 3,
    "pick": "C",
-   "family": "3E Game script",
-   "pJoint": 0.474,
-   "pLower": 0.4329045450485358,
-   "pIndep": 0.482179616127,
-   "breakEven": 131,
-   "status": "LOST",
+   "family": "3B Team offensive scenario",
+   "pJoint": 0.40046,
+   "pLower": 0.3730697219347661,
+   "pIndep": 0.37419165087360007,
+   "breakEven": 168,
+   "status": "PENDING",
    "legs": [
     {
-     "text": "M. Samuelsson 1+ blocked shot",
-     "p": 0.84692,
-     "result": "LOST",
+     "text": "B. Hagel 2+ SOG",
+     "p": 0.75302,
+     "result": "PENDING",
+     "value": null
+    },
+    {
+     "text": "N. Kucherov 2+ SOG",
+     "p": 0.73772,
+     "result": "PENDING",
      "value": 0
     },
     {
-     "text": "T. Thompson 2+ SOG",
-     "p": 0.78508,
-     "result": "LOST",
-     "value": 1
-    },
-    {
-     "text": "FLA +1.5 puck line",
-     "p": 0.73032,
-     "result": "WON",
-     "value": 1
+     "text": "N. Kucherov 1+ point",
+     "p": 0.68464,
+     "result": "PENDING",
+     "value": 0
     }
    ]
   },
   {
-   "game_id": 2026020361,
-   "game": "BUF@FLA",
-   "state": "OFF",
+   "game_id": 2026020416,
+   "game": "TBL@FLA",
+   "state": "LIVE",
    "size": 5,
    "pick": "A",
-   "family": "5F Game script",
-   "pJoint": 0.35932,
-   "pLower": 0.333891997284063,
-   "pIndep": 0.2822341592788787,
-   "breakEven": 199,
-   "status": "LOST",
+   "family": "5B Top-6 usage cluster",
+   "pJoint": 0.2133,
+   "pLower": 0.1900120977281403,
+   "pIndep": 0.1985312270611595,
+   "breakEven": 426,
+   "status": "PENDING",
    "legs": [
     {
-     "text": "B. Tkachuk 2+ SOG",
-     "p": 0.8484,
-     "result": "LOST",
-     "value": 1
+     "text": "B. Hagel 2+ SOG",
+     "p": 0.75302,
+     "result": "PENDING",
+     "value": null
     },
     {
-     "text": "M. Samuelsson 1+ blocked shot",
-     "p": 0.84692,
-     "result": "LOST",
+     "text": "J. Moser 1+ blocked shot",
+     "p": 0.74214,
+     "result": "PENDING",
      "value": 0
     },
     {
-     "text": "C. Timmins 1+ blocked shot",
-     "p": 0.84706,
-     "result": "WON",
-     "value": 4
+     "text": "N. Kucherov 2+ SOG",
+     "p": 0.73772,
+     "result": "PENDING",
+     "value": 0
     },
     {
+     "text": "J. Carlson 1+ blocked shot",
+     "p": 0.73454,
+     "result": "PENDING",
+     "value": 0
+    },
+    {
+     "text": "N. Kucherov 1+ point",
+     "p": 0.68464,
+     "result": "PENDING",
+     "value": 0
+    }
+   ]
+  },
+  {
+   "game_id": 2026020416,
+   "game": "TBL@FLA",
+   "state": "LIVE",
+   "size": 5,
+   "pick": "B",
+   "family": "5F Game script",
+   "pJoint": 0.3196,
+   "pLower": 0.2767976673702255,
+   "pIndep": 0.20698542900656586,
+   "breakEven": 261,
+   "status": "PENDING",
+   "legs": [
+    {
      "text": "FLA +1.5 puck line",
-     "p": 0.73032,
-     "result": "WON",
-     "value": 1
+     "p": 0.75418,
+     "result": "PENDING",
+     "value": null
     },
     {
      "text": "FLA team total over 2.5",
-     "p": 0.64114,
-     "result": "WON",
-     "value": 4
-    }
-   ]
-  },
-  {
-   "game_id": 2026020361,
-   "game": "BUF@FLA",
-   "state": "OFF",
-   "size": 5,
-   "pick": "B",
-   "family": "5F Game script",
-   "pJoint": 0.27962,
-   "pLower": 0.23681766737022547,
-   "pIndep": 0.1251034919515264,
-   "breakEven": 322,
-   "status": "LOST",
-   "legs": [
+     "p": 0.72034,
+     "result": "PENDING",
+     "value": null
+    },
     {
-     "text": "T. Thompson 2+ SOG",
-     "p": 0.78508,
-     "result": "LOST",
+     "text": "B. Tkachuk 2+ SOG",
+     "p": 0.81642,
+     "result": "PENDING",
      "value": 1
-    },
-    {
-     "text": "BUF +1.5 puck line",
-     "p": 0.68096,
-     "result": "WON",
-     "value": -1
-    },
-    {
-     "text": "BUF team total over 2.5",
-     "p": 0.59852,
-     "result": "WON",
-     "value": 3
-    },
-    {
-     "text": "R. Dahlin 1+ point",
-     "p": 0.64514,
-     "result": "LOST",
-     "value": 0
-    },
-    {
-     "text": "T. Thompson 1+ point",
-     "p": 0.6107,
-     "result": "WON",
-     "value": 2
-    }
-   ]
-  },
-  {
-   "game_id": 2026020361,
-   "game": "BUF@FLA",
-   "state": "OFF",
-   "size": 5,
-   "pick": "C",
-   "family": "5F Game script",
-   "pJoint": 0.25866,
-   "pLower": 0.2353720977281403,
-   "pIndep": 0.15368592562193018,
-   "breakEven": 325,
-   "status": "LOST",
-   "legs": [
-    {
-     "text": "T. Thompson 2+ SOG",
-     "p": 0.78508,
-     "result": "LOST",
-     "value": 1
-    },
-    {
-     "text": "BUF +1.5 puck line",
-     "p": 0.68096,
-     "result": "WON",
-     "value": -1
-    },
-    {
-     "text": "BUF team total over 2.5",
-     "p": 0.59852,
-     "result": "WON",
-     "value": 3
-    },
-    {
-     "text": "R. Dahlin 1+ point",
-     "p": 0.64514,
-     "result": "LOST",
-     "value": 0
-    },
-    {
-     "text": "O. Power 1+ blocked shot",
-     "p": 0.7452,
-     "result": "LOST",
-     "value": 0
-    }
-   ]
-  },
-  {
-   "game_id": 2026020361,
-   "game": "BUF@FLA",
-   "state": "OFF",
-   "size": 8,
-   "pick": "A",
-   "family": "8G Game script",
-   "pJoint": 0.1004,
-   "pLower": 0.08707910383622855,
-   "pIndep": 0.04777047153820285,
-   "breakEven": 1048,
-   "status": "LOST",
-   "legs": [
-    {
-     "text": "BUF +1.5 puck line",
-     "p": 0.68096,
-     "result": "WON",
-     "value": -1
-    },
-    {
-     "text": "BUF team total over 2.5",
-     "p": 0.59852,
-     "result": "WON",
-     "value": 3
-    },
-    {
-     "text": "R. Dahlin 1+ point",
-     "p": 0.64514,
-     "result": "LOST",
-     "value": 0
-    },
-    {
-     "text": "T. Thompson 1+ point",
-     "p": 0.6107,
-     "result": "WON",
-     "value": 2
-    },
-    {
-     "text": "S. Jones 1+ blocked shot",
-     "p": 0.74448,
-     "result": "LOST",
-     "value": 0
-    },
-    {
-     "text": "O. Power 1+ blocked shot",
-     "p": 0.7452,
-     "result": "LOST",
-     "value": 0
-    },
-    {
-     "text": "S. Reinhart 2+ SOG",
-     "p": 0.74622,
-     "result": "LOST",
-     "value": 1
-    },
-    {
-     "text": "A. Ekblad 1+ blocked shot",
-     "p": 0.728,
-     "result": "LOST",
-     "value": 0
-    }
-   ]
-  },
-  {
-   "game_id": 2026020361,
-   "game": "BUF@FLA",
-   "state": "OFF",
-   "size": 8,
-   "pick": "B",
-   "family": "8D Multi-line production",
-   "pJoint": 0.07832,
-   "pLower": 0.06499910383622855,
-   "pIndep": 0.0756860154588387,
-   "breakEven": 1438,
-   "status": "LOST",
-   "legs": [
-    {
-     "text": "O. Power 1+ blocked shot",
-     "p": 0.7452,
-     "result": "LOST",
-     "value": 0
-    },
-    {
-     "text": "S. Jones 1+ blocked shot",
-     "p": 0.74448,
-     "result": "LOST",
-     "value": 0
-    },
-    {
-     "text": "S. Reinhart 2+ SOG",
-     "p": 0.74622,
-     "result": "LOST",
-     "value": 1
-    },
-    {
-     "text": "R. Dahlin 1+ blocked shot",
-     "p": 0.73036,
-     "result": "WON",
-     "value": 1
-    },
-    {
-     "text": "M. Tkachuk 2+ SOG",
-     "p": 0.72158,
-     "result": "WON",
-     "value": 7
-    },
-    {
-     "text": "A. Ekblad 1+ blocked shot",
-     "p": 0.728,
-     "result": "LOST",
-     "value": 0
-    },
-    {
-     "text": "S. Bennett 2+ SOG",
-     "p": 0.7006,
-     "result": "WON",
-     "value": 4
-    },
-    {
-     "text": "G. Forsling 1+ blocked shot",
-     "p": 0.68892,
-     "result": "WON",
-     "value": 1
-    }
-   ]
-  },
-  {
-   "game_id": 2026020361,
-   "game": "BUF@FLA",
-   "state": "OFF",
-   "size": 8,
-   "pick": "C",
-   "family": "8F Cross-team high-event scenario",
-   "pJoint": 0.055,
-   "pLower": 0.04342195177535315,
-   "pIndep": 0.039110153238726075,
-   "breakEven": 2203,
-   "status": "LOST",
-   "legs": [
-    {
-     "text": "S. Reinhart 2+ SOG",
-     "p": 0.74622,
-     "result": "LOST",
-     "value": 1
-    },
-    {
-     "text": "M. Tkachuk 2+ SOG",
-     "p": 0.72158,
-     "result": "WON",
-     "value": 7
     },
     {
      "text": "M. Tkachuk 1+ point",
-     "p": 0.6201,
-     "result": "LOST",
+     "p": 0.6276,
+     "result": "PENDING",
      "value": 0
     },
     {
-     "text": "S. Reinhart 1+ point",
-     "p": 0.61666,
+     "text": "M. Tkachuk 2+ SOG",
+     "p": 0.71104,
+     "result": "PENDING",
+     "value": 0
+    }
+   ]
+  },
+  {
+   "game_id": 2026020416,
+   "game": "TBL@FLA",
+   "state": "LIVE",
+   "size": 5,
+   "pick": "C",
+   "family": "5A Five-on-five offensive environment",
+   "pJoint": 0.21104,
+   "pLower": 0.1877520977281403,
+   "pIndep": 0.16102789564447514,
+   "breakEven": 433,
+   "status": "PENDING",
+   "legs": [
+    {
+     "text": "B. Hagel 2+ SOG",
+     "p": 0.75302,
+     "result": "PENDING",
+     "value": null
+    },
+    {
+     "text": "N. Kucherov 2+ SOG",
+     "p": 0.73772,
+     "result": "PENDING",
+     "value": 0
+    },
+    {
+     "text": "N. Kucherov 1+ point",
+     "p": 0.68464,
+     "result": "PENDING",
+     "value": 0
+    },
+    {
+     "text": "J. Guentzel 1+ point",
+     "p": 0.65662,
      "result": "WON",
      "value": 1
+    },
+    {
+     "text": "J. Guentzel 2+ SOG",
+     "p": 0.6763,
+     "result": "PENDING",
+     "value": 0
+    }
+   ]
+  },
+  {
+   "game_id": 2026020416,
+   "game": "TBL@FLA",
+   "state": "LIVE",
+   "size": 8,
+   "pick": "A",
+   "family": "8E Goaltender workload game",
+   "pJoint": 0.10339492529396163,
+   "pLower": 0.09007402913019018,
+   "pIndep": 0.08999572464895628,
+   "breakEven": 1010,
+   "status": "PENDING",
+   "legs": [
+    {
+     "text": "A. Vasilevskiy 23+ saves",
+     "p": 0.7532828672949173,
+     "result": "PENDING",
+     "value": 6
+    },
+    {
+     "text": "S. Reinhart 2+ SOG",
+     "p": 0.72492,
+     "result": "PENDING",
+     "value": 0
+    },
+    {
+     "text": "S. Jones 1+ blocked shot",
+     "p": 0.7665,
+     "result": "WON",
+     "value": 1
+    },
+    {
+     "text": "M. Tkachuk 2+ SOG",
+     "p": 0.71104,
+     "result": "PENDING",
+     "value": 0
+    },
+    {
+     "text": "A. Ekblad 1+ blocked shot",
+     "p": 0.74802,
+     "result": "PENDING",
+     "value": 0
+    },
+    {
+     "text": "J. Moser 1+ blocked shot",
+     "p": 0.74214,
+     "result": "PENDING",
+     "value": 0
+    },
+    {
+     "text": "G. Forsling 1+ blocked shot",
+     "p": 0.72644,
+     "result": "PENDING",
+     "value": 0
+    },
+    {
+     "text": "R. Gudas 1+ blocked shot",
+     "p": 0.73092,
+     "result": "PENDING",
+     "value": null
+    }
+   ]
+  },
+  {
+   "game_id": 2026020416,
+   "game": "TBL@FLA",
+   "state": "LIVE",
+   "size": 8,
+   "pick": "B",
+   "family": "8A Shot-dominant game",
+   "pJoint": 0.06025108301653258,
+   "pLower": 0.04867303479188573,
+   "pIndep": 0.04294801711020032,
+   "breakEven": 1955,
+   "status": "PENDING",
+   "legs": [
+    {
+     "text": "A. Vasilevskiy 23+ saves",
+     "p": 0.7532828672949173,
+     "result": "PENDING",
+     "value": 6
+    },
+    {
+     "text": "S. Reinhart 2+ SOG",
+     "p": 0.72492,
+     "result": "PENDING",
+     "value": 0
+    },
+    {
+     "text": "M. Tkachuk 2+ SOG",
+     "p": 0.71104,
+     "result": "PENDING",
+     "value": 0
     },
     {
      "text": "S. Bennett 2+ SOG",
-     "p": 0.7006,
-     "result": "WON",
-     "value": 4
-    },
-    {
-     "text": "J. Quinn 2+ SOG",
-     "p": 0.67986,
-     "result": "WON",
-     "value": 2
-    },
-    {
-     "text": "R. Dahlin 2+ SOG",
-     "p": 0.6434,
-     "result": "WON",
-     "value": 3
-    },
-    {
-     "text": "T. Thompson 1+ point",
-     "p": 0.6107,
-     "result": "WON",
-     "value": 2
-    }
-   ]
-  },
-  {
-   "game_id": 2026020362,
-   "game": "PIT@NSH",
-   "state": "OFF",
-   "size": 3,
-   "pick": "A",
-   "family": "3E Game script",
-   "pJoint": 0.4133,
-   "pLower": 0.38590972193476614,
-   "pIndep": 0.404953107449008,
-   "breakEven": 159,
-   "status": "WON",
-   "legs": [
-    {
-     "text": "F. Forsberg 2+ SOG",
-     "p": 0.75942,
-     "result": "WON",
-     "value": 3
-    },
-    {
-     "text": "T. van Riemsdyk 1+ blocked shot",
-     "p": 0.74096,
-     "result": "WON",
-     "value": 2
-    },
-    {
-     "text": "NSH +1.5 puck line",
-     "p": 0.7161,
-     "result": "WON",
-     "value": 1
-    }
-   ]
-  },
-  {
-   "game_id": 2026020362,
-   "game": "PIT@NSH",
-   "state": "OFF",
-   "size": 3,
-   "pick": "B",
-   "family": "3D Cross-team scenario",
-   "pJoint": 0.42824,
-   "pLower": 0.40084972193476615,
-   "pIndep": 0.426372658312032,
-   "breakEven": 149,
-   "status": "WON",
-   "legs": [
-    {
-     "text": "F. Forsberg 2+ SOG",
-     "p": 0.75942,
-     "result": "WON",
-     "value": 3
-    },
-    {
-     "text": "R. Josi 1+ blocked shot",
-     "p": 0.7553,
-     "result": "WON",
-     "value": 1
-    },
-    {
-     "text": "T. van Riemsdyk 1+ blocked shot",
-     "p": 0.74096,
-     "result": "WON",
-     "value": 2
-    }
-   ]
-  },
-  {
-   "game_id": 2026020362,
-   "game": "PIT@NSH",
-   "state": "OFF",
-   "size": 3,
-   "pick": "C",
-   "family": "3A Shot-volume structure",
-   "pJoint": 0.37678,
-   "pLower": 0.35106656811704967,
-   "pIndep": 0.37479970414656005,
-   "breakEven": 185,
-   "status": "WON",
-   "legs": [
-    {
-     "text": "R. Rakell 2+ SOG",
-     "p": 0.74082,
-     "result": "WON",
-     "value": 5
-    },
-    {
-     "text": "R. Josi 2+ SOG",
-     "p": 0.72138,
-     "result": "WON",
-     "value": 2
-    },
-    {
-     "text": "S. Stamkos 2+ SOG",
-     "p": 0.70012,
-     "result": "WON",
-     "value": 3
-    }
-   ]
-  },
-  {
-   "game_id": 2026020362,
-   "game": "PIT@NSH",
-   "state": "OFF",
-   "size": 5,
-   "pick": "A",
-   "family": "5F Game script",
-   "pJoint": 0.25292,
-   "pLower": 0.22963209772814028,
-   "pIndep": 0.12053026434639504,
-   "breakEven": 335,
-   "status": "LOST",
-   "legs": [
-    {
-     "text": "PIT +1.5 puck line",
-     "p": 0.69536,
-     "result": "WON",
-     "value": -1
-    },
-    {
-     "text": "PIT team total over 2.5",
-     "p": 0.60504,
-     "result": "WON",
-     "value": 3
-    },
-    {
-     "text": "E. Malkin 1+ point",
-     "p": 0.63482,
-     "result": "VOID",
-     "value": null
-    },
-    {
-     "text": "R. Rakell 2+ SOG",
-     "p": 0.74082,
-     "result": "WON",
-     "value": 5
-    },
-    {
-     "text": "E. Karlsson 1+ point",
-     "p": 0.60236,
-     "result": "LOST",
-     "value": 0
-    }
-   ]
-  },
-  {
-   "game_id": 2026020362,
-   "game": "PIT@NSH",
-   "state": "OFF",
-   "size": 5,
-   "pick": "B",
-   "family": "5F Game script",
-   "pJoint": 0.24954,
-   "pLower": 0.2262520977281403,
-   "pIndep": 0.12265375767782052,
-   "breakEven": 342,
-   "status": "LOST",
-   "legs": [
-    {
-     "text": "PIT +1.5 puck line",
-     "p": 0.69536,
-     "result": "WON",
-     "value": -1
-    },
-    {
-     "text": "PIT team total over 2.5",
-     "p": 0.60504,
-     "result": "WON",
-     "value": 3
-    },
-    {
-     "text": "E. Malkin 1+ point",
-     "p": 0.63482,
-     "result": "VOID",
-     "value": null
-    },
-    {
-     "text": "E. Karlsson 1+ point",
-     "p": 0.60236,
-     "result": "LOST",
+     "p": 0.67296,
+     "result": "PENDING",
      "value": 0
     },
     {
-     "text": "R. Josi 1+ blocked shot",
-     "p": 0.7553,
-     "result": "WON",
-     "value": 1
-    }
-   ]
-  },
-  {
-   "game_id": 2026020362,
-   "game": "PIT@NSH",
-   "state": "OFF",
-   "size": 5,
-   "pick": "C",
-   "family": "5F Game script",
-   "pJoint": 0.246,
-   "pLower": 0.2227120977281403,
-   "pIndep": 0.11989129904239373,
-   "breakEven": 349,
-   "status": "WON",
-   "legs": [
-    {
-     "text": "NSH +1.5 puck line",
-     "p": 0.7161,
-     "result": "WON",
-     "value": 1
-    },
-    {
-     "text": "NSH team total over 2.5",
-     "p": 0.62348,
-     "result": "WON",
-     "value": 4
-    },
-    {
-     "text": "F. Forsberg 1+ point",
-     "p": 0.61146,
-     "result": "WON",
-     "value": 1
-    },
-    {
-     "text": "R. O'Reilly 1+ point",
-     "p": 0.60906,
-     "result": "WON",
-     "value": 1
-    },
-    {
-     "text": "R. Josi 2+ SOG",
-     "p": 0.72138,
-     "result": "WON",
-     "value": 2
-    }
-   ]
-  },
-  {
-   "game_id": 2026020362,
-   "game": "PIT@NSH",
-   "state": "OFF",
-   "size": 8,
-   "pick": "A",
-   "family": "8G Game script",
-   "pJoint": 0.12024,
-   "pLower": 0.10691910383622855,
-   "pIndep": 0.03136512709542728,
-   "breakEven": 835,
-   "status": "LOST",
-   "legs": [
-    {
-     "text": "NSH +1.5 puck line",
-     "p": 0.7161,
-     "result": "WON",
-     "value": 1
-    },
-    {
-     "text": "NSH team total over 2.5",
-     "p": 0.62348,
-     "result": "WON",
-     "value": 4
-    },
-    {
-     "text": "F. Forsberg 2+ SOG",
-     "p": 0.75942,
-     "result": "WON",
-     "value": 3
-    },
-    {
-     "text": "F. Forsberg 1+ point",
-     "p": 0.61146,
-     "result": "WON",
-     "value": 1
-    },
-    {
-     "text": "R. O'Reilly 1+ point",
-     "p": 0.60906,
-     "result": "WON",
-     "value": 1
-    },
-    {
-     "text": "R. Josi 2+ SOG",
-     "p": 0.72138,
-     "result": "WON",
-     "value": 2
-    },
-    {
-     "text": "R. Josi 1+ point",
-     "p": 0.58216,
-     "result": "LOST",
+     "text": "J. Guentzel 2+ SOG",
+     "p": 0.6763,
+     "result": "PENDING",
      "value": 0
     },
     {
-     "text": "S. Stamkos 1+ point",
-     "p": 0.58996,
-     "result": "WON",
-     "value": 1
-    }
-   ]
-  },
-  {
-   "game_id": 2026020362,
-   "game": "PIT@NSH",
-   "state": "OFF",
-   "size": 8,
-   "pick": "B",
-   "family": "8G Game script",
-   "pJoint": 0.10526,
-   "pLower": 0.09193910383622855,
-   "pIndep": 0.04543040530084978,
-   "breakEven": 988,
-   "status": "LOST",
-   "legs": [
-    {
-     "text": "PIT +1.5 puck line",
-     "p": 0.69536,
-     "result": "WON",
-     "value": -1
-    },
-    {
-     "text": "PIT team total over 2.5",
-     "p": 0.60504,
-     "result": "WON",
-     "value": 3
-    },
-    {
-     "text": "E. Malkin 1+ point",
-     "p": 0.63482,
-     "result": "VOID",
-     "value": null
-    },
-    {
-     "text": "R. Rakell 2+ SOG",
-     "p": 0.74082,
-     "result": "WON",
-     "value": 5
-    },
-    {
-     "text": "E. Karlsson 1+ point",
-     "p": 0.60236,
-     "result": "LOST",
+     "text": "C. Verhaeghe 2+ SOG",
+     "p": 0.63618,
+     "result": "PENDING",
      "value": 0
     },
     {
-     "text": "R. Josi 1+ blocked shot",
-     "p": 0.7553,
-     "result": "WON",
+     "text": "B. Tkachuk 3+ SOG",
+     "p": 0.6188,
+     "result": "PENDING",
      "value": 1
     },
     {
-     "text": "T. van Riemsdyk 1+ blocked shot",
-     "p": 0.74096,
+     "text": "B. Marchand 2+ SOG",
+     "p": 0.6098,
      "result": "WON",
      "value": 2
-    },
-    {
-     "text": "E. Malkin 2+ SOG",
-     "p": 0.66508,
-     "result": "VOID",
-     "value": null
     }
    ]
   },
   {
-   "game_id": 2026020362,
-   "game": "PIT@NSH",
-   "state": "OFF",
+   "game_id": 2026020416,
+   "game": "TBL@FLA",
+   "state": "LIVE",
    "size": 8,
    "pick": "C",
-   "family": "8G Game script",
-   "pJoint": 0.10072,
-   "pLower": 0.08739910383622855,
-   "pIndep": 0.023989317261900397,
-   "breakEven": 1044,
-   "status": "LOST",
+   "family": "8E Goaltender workload game",
+   "pJoint": 0.0812262399434179,
+   "pLower": 0.06790534377964645,
+   "pIndep": 0.06672687626952796,
+   "breakEven": 1373,
+   "status": "PENDING",
    "legs": [
     {
-     "text": "NSH team total over 2.5",
-     "p": 0.62348,
-     "result": "WON",
-     "value": 4
-    },
-    {
-     "text": "F. Forsberg 1+ point",
-     "p": 0.61146,
-     "result": "WON",
-     "value": 1
-    },
-    {
-     "text": "Game total over 5.5",
-     "p": 0.58096,
-     "result": "WON",
-     "value": 7
-    },
-    {
-     "text": "R. O'Reilly 1+ point",
-     "p": 0.60906,
-     "result": "WON",
-     "value": 1
-    },
-    {
-     "text": "S. Stamkos 1+ point",
-     "p": 0.58996,
-     "result": "WON",
-     "value": 1
-    },
-    {
-     "text": "S. Stamkos 2+ SOG",
-     "p": 0.70012,
-     "result": "WON",
-     "value": 3
-    },
-    {
-     "text": "R. Josi 1+ point",
-     "p": 0.58216,
-     "result": "LOST",
+     "text": "A. Ekblad 1+ blocked shot",
+     "p": 0.74802,
+     "result": "PENDING",
      "value": 0
     },
     {
-     "text": "S. Girard 1+ blocked shot",
-     "p": 0.72524,
-     "result": "WON",
-     "value": 1
+     "text": "J. Moser 1+ blocked shot",
+     "p": 0.74214,
+     "result": "PENDING",
+     "value": 0
+    },
+    {
+     "text": "J. Carlson 1+ blocked shot",
+     "p": 0.73454,
+     "result": "PENDING",
+     "value": 0
+    },
+    {
+     "text": "R. Gudas 1+ blocked shot",
+     "p": 0.73092,
+     "result": "PENDING",
+     "value": null
+    },
+    {
+     "text": "S. Reinhart 2+ SOG",
+     "p": 0.72492,
+     "result": "PENDING",
+     "value": 0
+    },
+    {
+     "text": "A. Vasilevskiy 25+ saves",
+     "p": 0.6371079870230187,
+     "result": "PENDING",
+     "value": 6
+    },
+    {
+     "text": "S. Bennett 2+ SOG",
+     "p": 0.67296,
+     "result": "PENDING",
+     "value": 0
+    },
+    {
+     "text": "G. Forsling 1+ blocked shot",
+     "p": 0.72644,
+     "result": "PENDING",
+     "value": 0
     }
    ]
   }
