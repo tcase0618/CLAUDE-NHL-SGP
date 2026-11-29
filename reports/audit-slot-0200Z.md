@@ -1,5 +1,5 @@
 # Parlay audit — slot-0200Z.json
-Audited 2026-11-29T10:50:10.851311+00:00 against official NHL data · model v20261106-224110
+Audited 2026-11-29T21:05:39.393203+00:00 against official NHL data · model v20261106-224110
 
 **Parlays:** 6 won · 12 lost · 0 pending · 0 void/reprice (of 18)
 
@@ -93,13 +93,13 @@ _Small samples: a single night cannot validate or refute the model — compare a
 
 **3-leg C · 3B Team offensive scenario** — model 40.6% · break-even +164 → **WON**
 - ✅ A. Panarin 2+ SOG (model 74%) — actual: 4
-- ✅ A. Panarin 1+ point (model 71%) — actual: 3
-- ✅ A. Laferriere 2+ SOG (model 73%) — actual: 3
+- ✅ A. Panarin 1+ point (model 71%) — actual: 4
+- ✅ A. Laferriere 2+ SOG (model 73%) — actual: 4
 
 **5-leg A · 5A Five-on-five offensive environment** — model 18.8% · break-even +497 → **WON**
 - ✅ A. Panarin 2+ SOG (model 74%) — actual: 4
-- ✅ A. Panarin 1+ point (model 71%) — actual: 3
-- ✅ A. Laferriere 2+ SOG (model 73%) — actual: 3
+- ✅ A. Panarin 1+ point (model 71%) — actual: 4
+- ✅ A. Laferriere 2+ SOG (model 73%) — actual: 4
 - ✅ A. Kempe 2+ SOG (model 69%) — actual: 5
 - ✅ A. Kempe 1+ point (model 54%) — actual: 1
 
@@ -112,8 +112,8 @@ _Small samples: a single night cannot validate or refute the model — compare a
 
 **5-leg C · 5A Five-on-five offensive environment** — model 18.3% · break-even +515 → **WON**
 - ✅ A. Panarin 2+ SOG (model 74%) — actual: 4
-- ✅ A. Panarin 1+ point (model 71%) — actual: 3
-- ✅ A. Laferriere 2+ SOG (model 73%) — actual: 3
+- ✅ A. Panarin 1+ point (model 71%) — actual: 4
+- ✅ A. Laferriere 2+ SOG (model 73%) — actual: 4
 - ✅ A. Kempe 2+ SOG (model 69%) — actual: 5
 - ✅ Q. Byfield 2+ SOG (model 63%) — actual: 2
 

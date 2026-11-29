@@ -1,497 +1,449 @@
 {
- "audited_at": "2026-11-23T10:48:48.887495+00:00",
+ "audited_at": "2026-11-29T21:05:41.111106+00:00",
  "source": "slot-2200Z.json",
  "model_version": "v20261106-224110",
  "counts": {
-  "WON": 1,
-  "LOST": 8,
-  "PENDING": 0,
+  "WON": 0,
+  "LOST": 0,
+  "PENDING": 9,
   "VOID-REPRICE": 0
  },
  "by_size": {
-  "3": {
-   "n": 3,
-   "won": 1,
-   "expected_wins": 1.56946,
-   "hit_rate": 0.3333333333333333,
-   "mean_p": 0.5231533333333334,
-   "brier": 0.23032001666666665,
-   "logloss": 0.653529533562117
-  },
-  "5": {
-   "n": 3,
-   "won": 0,
-   "expected_wins": 0.7353,
-   "hit_rate": 0.0,
-   "mean_p": 0.24509999999999998,
-   "brier": 0.06650376919999999,
-   "logloss": 0.2870999432674793
-  },
-  "8": {
-   "n": 3,
-   "won": 0,
-   "expected_wins": 0.2431,
-   "hit_rate": 0.0,
-   "mean_p": 0.08103333333333333,
-   "brier": 0.0068057158666666685,
-   "logloss": 0.08464806212362831
-  }
+  "3": null,
+  "5": null,
+  "8": null
  },
  "by_size_independence": {
-  "3": {
-   "n": 3,
-   "won": 1,
-   "expected_wins": 1.5628211935173282,
-   "hit_rate": 0.3333333333333333,
-   "mean_p": 0.5209403978391094,
-   "brier": 0.22926143155410936,
-   "logloss": 0.6513763941379945
-  },
-  "5": {
-   "n": 3,
-   "won": 0,
-   "expected_wins": 0.5082712402661057,
-   "hit_rate": 0.0,
-   "mean_p": 0.16942374675536856,
-   "brier": 0.031658183588931736,
-   "logloss": 0.18780747550527657
-  },
-  "8": {
-   "n": 3,
-   "won": 0,
-   "expected_wins": 0.2109641579464833,
-   "hit_rate": 0.0,
-   "mean_p": 0.0703213859821611,
-   "brier": 0.004953840974421367,
-   "logloss": 0.07292139321908138
-  }
+  "3": null,
+  "5": null,
+  "8": null
  },
  "legs": {
-  "n": 48,
-  "won": 29,
-  "expected": 34.8448
+  "n": 0,
+  "won": 0,
+  "expected": 0
  },
  "parlays": [
   {
-   "game_id": 2026020374,
-   "game": "BUF@TBL",
-   "state": "OFF",
+   "game_id": 2026020429,
+   "game": "VAN@BOS",
+   "state": "FUT",
    "size": 3,
    "pick": "A",
    "family": "3E Game script",
-   "pJoint": 0.56492,
-   "pLower": 0.5376536098849942,
-   "pIndep": 0.5631950888789761,
-   "breakEven": -116,
-   "status": "LOST",
+   "pJoint": 0.5459,
+   "pLower": 0.5186336098849943,
+   "pIndep": 0.5407144283474721,
+   "breakEven": -108,
+   "status": "PENDING",
    "legs": [
     {
-     "text": "C. Timmins 1+ blocked shot",
-     "p": 0.8559,
-     "result": "WON",
-     "value": 4
+     "text": "D. Pastrnak 2+ SOG",
+     "p": 0.83458,
+     "result": "PENDING",
+     "value": null
     },
     {
-     "text": "M. Samuelsson 1+ blocked shot",
-     "p": 0.85386,
-     "result": "WON",
-     "value": 2
+     "text": "F. Hronek 1+ blocked shot",
+     "p": 0.82114,
+     "result": "PENDING",
+     "value": null
     },
     {
-     "text": "TBL +1.5 puck line",
-     "p": 0.76172,
-     "result": "LOST",
-     "value": -4
+     "text": "BOS +1.5 puck line",
+     "p": 0.8002,
+     "result": "PENDING",
+     "value": null
     }
    ]
   },
   {
-   "game_id": 2026020374,
-   "game": "BUF@TBL",
-   "state": "OFF",
+   "game_id": 2026020429,
+   "game": "VAN@BOS",
+   "state": "FUT",
    "size": 3,
    "pick": "B",
    "family": "3D Cross-team scenario",
-   "pJoint": 0.5711,
-   "pLower": 0.5438336098849943,
-   "pIndep": 0.569350791124272,
-   "breakEven": -119,
-   "status": "WON",
+   "pJoint": 0.53292,
+   "pLower": 0.5056536098849942,
+   "pIndep": 0.5313032809256321,
+   "breakEven": -102,
+   "status": "PENDING",
    "legs": [
     {
-     "text": "C. Timmins 1+ blocked shot",
-     "p": 0.8559,
-     "result": "WON",
-     "value": 4
+     "text": "D. Pastrnak 2+ SOG",
+     "p": 0.83458,
+     "result": "PENDING",
+     "value": null
     },
     {
-     "text": "M. Samuelsson 1+ blocked shot",
-     "p": 0.85386,
-     "result": "WON",
-     "value": 2
+     "text": "F. Hronek 1+ blocked shot",
+     "p": 0.82114,
+     "result": "PENDING",
+     "value": null
     },
     {
-     "text": "N. Kucherov 2+ SOG",
-     "p": 0.76714,
-     "result": "WON",
-     "value": 4
+     "text": "E. Pettersson 1+ blocked shot",
+     "p": 0.77852,
+     "result": "PENDING",
+     "value": null
     }
    ]
   },
   {
-   "game_id": 2026020374,
-   "game": "BUF@TBL",
-   "state": "OFF",
+   "game_id": 2026020429,
+   "game": "VAN@BOS",
+   "state": "FUT",
    "size": 3,
    "pick": "C",
-   "family": "3A Shot-volume structure",
-   "pJoint": 0.43344,
-   "pLower": 0.40604972193476613,
-   "pIndep": 0.43027531351408005,
-   "breakEven": 146,
-   "status": "LOST",
+   "family": "3E Game script",
+   "pJoint": 0.48844,
+   "pLower": 0.4473445450485358,
+   "pIndep": 0.48616342870566404,
+   "breakEven": 124,
+   "status": "PENDING",
    "legs": [
     {
-     "text": "N. Kucherov 2+ SOG",
-     "p": 0.76714,
-     "result": "WON",
-     "value": 4
+     "text": "BOS +1.5 puck line",
+     "p": 0.8002,
+     "result": "PENDING",
+     "value": null
     },
     {
-     "text": "T. Thompson 2+ SOG",
-     "p": 0.76706,
-     "result": "WON",
-     "value": 5
+     "text": "J. Oleksiak 1+ blocked shot",
+     "p": 0.7861,
+     "result": "PENDING",
+     "value": null
     },
     {
-     "text": "J. Guentzel 2+ SOG",
-     "p": 0.72804,
-     "result": "LOST",
-     "value": 1
+     "text": "E. Pettersson 1+ blocked shot",
+     "p": 0.77852,
+     "result": "PENDING",
+     "value": null
     }
    ]
   },
   {
-   "game_id": 2026020374,
-   "game": "BUF@TBL",
-   "state": "OFF",
+   "game_id": 2026020429,
+   "game": "VAN@BOS",
+   "state": "FUT",
    "size": 5,
    "pick": "A",
-   "family": "5A Five-on-five offensive environment",
-   "pJoint": 0.17056,
-   "pLower": 0.15055309306170372,
-   "pIndep": 0.10812748277379042,
-   "breakEven": 564,
-   "status": "LOST",
+   "family": "5F Game script",
+   "pJoint": 0.37878,
+   "pLower": 0.353351997284063,
+   "pIndep": 0.26565519784083597,
+   "breakEven": 183,
+   "status": "PENDING",
    "legs": [
     {
-     "text": "J. Guentzel 2+ SOG",
-     "p": 0.72804,
-     "result": "LOST",
-     "value": 1
+     "text": "D. Pastrnak 2+ SOG",
+     "p": 0.83458,
+     "result": "PENDING",
+     "value": null
     },
     {
-     "text": "J. Guentzel 1+ point",
-     "p": 0.64242,
-     "result": "WON",
-     "value": 1
+     "text": "BOS +1.5 puck line",
+     "p": 0.8002,
+     "result": "PENDING",
+     "value": null
     },
     {
-     "text": "N. Kucherov 1+ point",
-     "p": 0.6762,
-     "result": "WON",
-     "value": 1
+     "text": "BOS team total over 2.5",
+     "p": 0.71016,
+     "result": "PENDING",
+     "value": null
     },
     {
-     "text": "J. Carlson 2+ SOG",
-     "p": 0.63964,
-     "result": "WON",
-     "value": 6
+     "text": "D. Pastrnak 1+ point",
+     "p": 0.69992,
+     "result": "PENDING",
+     "value": null
     },
     {
-     "text": "J. Carlson 1+ point",
-     "p": 0.52384,
-     "result": "WON",
-     "value": 1
+     "text": "F. Hronek 1+ blocked shot",
+     "p": 0.82114,
+     "result": "PENDING",
+     "value": null
     }
    ]
   },
   {
-   "game_id": 2026020374,
-   "game": "BUF@TBL",
-   "state": "OFF",
+   "game_id": 2026020429,
+   "game": "VAN@BOS",
+   "state": "FUT",
    "size": 5,
    "pick": "B",
    "family": "5F Game script",
-   "pJoint": 0.35638,
-   "pLower": 0.330951997284063,
-   "pIndep": 0.24023084353463584,
-   "breakEven": 202,
-   "status": "LOST",
+   "pJoint": 0.28508,
+   "pLower": 0.2422776673702255,
+   "pIndep": 0.18449265173150461,
+   "breakEven": 313,
+   "status": "PENDING",
    "legs": [
     {
-     "text": "C. Timmins 1+ blocked shot",
-     "p": 0.8559,
-     "result": "WON",
-     "value": 4
+     "text": "BOS team total over 2.5",
+     "p": 0.71016,
+     "result": "PENDING",
+     "value": null
     },
     {
-     "text": "M. Samuelsson 1+ blocked shot",
-     "p": 0.85386,
-     "result": "WON",
-     "value": 2
+     "text": "D. Pastrnak 1+ point",
+     "p": 0.69992,
+     "result": "PENDING",
+     "value": null
     },
     {
-     "text": "TBL +1.5 puck line",
-     "p": 0.76172,
-     "result": "LOST",
-     "value": -4
+     "text": "BOS moneyline",
+     "p": 0.61916,
+     "result": "PENDING",
+     "value": null
     },
     {
-     "text": "TBL team total over 2.5",
-     "p": 0.61982,
-     "result": "LOST",
-     "value": 2
+     "text": "J. Oleksiak 1+ blocked shot",
+     "p": 0.7861,
+     "result": "PENDING",
+     "value": null
     },
     {
-     "text": "N. Kucherov 1+ point",
-     "p": 0.6762,
-     "result": "WON",
-     "value": 1
+     "text": "E. Pettersson 1+ blocked shot",
+     "p": 0.77852,
+     "result": "PENDING",
+     "value": null
     }
    ]
   },
   {
-   "game_id": 2026020374,
-   "game": "BUF@TBL",
-   "state": "OFF",
+   "game_id": 2026020429,
+   "game": "VAN@BOS",
+   "state": "FUT",
    "size": 5,
    "pick": "C",
-   "family": "5A Five-on-five offensive environment",
-   "pJoint": 0.20836,
-   "pLower": 0.1850720977281403,
-   "pIndep": 0.15991291395767943,
-   "breakEven": 440,
-   "status": "LOST",
+   "family": "5F Game script",
+   "pJoint": 0.27602,
+   "pLower": 0.23321766737022548,
+   "pIndep": 0.1805381629939627,
+   "breakEven": 329,
+   "status": "PENDING",
    "legs": [
     {
-     "text": "N. Kucherov 2+ SOG",
-     "p": 0.76714,
-     "result": "WON",
-     "value": 4
+     "text": "BOS team total over 2.5",
+     "p": 0.71016,
+     "result": "PENDING",
+     "value": null
     },
     {
-     "text": "J. Guentzel 2+ SOG",
-     "p": 0.72804,
-     "result": "LOST",
-     "value": 1
+     "text": "D. Pastrnak 1+ point",
+     "p": 0.69992,
+     "result": "PENDING",
+     "value": null
     },
     {
-     "text": "N. Kucherov 1+ point",
-     "p": 0.6762,
-     "result": "WON",
-     "value": 1
+     "text": "BOS moneyline",
+     "p": 0.61916,
+     "result": "PENDING",
+     "value": null
     },
     {
-     "text": "J. Guentzel 1+ point",
-     "p": 0.64242,
-     "result": "WON",
-     "value": 1
+     "text": "J. Oleksiak 1+ blocked shot",
+     "p": 0.7861,
+     "result": "PENDING",
+     "value": null
     },
     {
-     "text": "J. Carlson 2+ SOG",
-     "p": 0.63964,
-     "result": "WON",
-     "value": 6
+     "text": "C. McAvoy 1+ blocked shot",
+     "p": 0.76524,
+     "result": "PENDING",
+     "value": null
     }
    ]
   },
   {
-   "game_id": 2026020374,
-   "game": "BUF@TBL",
-   "state": "OFF",
+   "game_id": 2026020429,
+   "game": "VAN@BOS",
+   "state": "FUT",
    "size": 8,
    "pick": "A",
    "family": "8G Game script",
-   "pJoint": 0.10244,
-   "pLower": 0.08911910383622855,
-   "pIndep": 0.06904437401247579,
-   "breakEven": 1022,
-   "status": "LOST",
+   "pJoint": 0.07858,
+   "pLower": 0.06525910383622854,
+   "pIndep": 0.06240357303880544,
+   "breakEven": 1432,
+   "status": "PENDING",
    "legs": [
     {
-     "text": "TBL +1.5 puck line",
-     "p": 0.76172,
-     "result": "LOST",
-     "value": -4
+     "text": "VAN team total under 3.5",
+     "p": 0.6679,
+     "result": "PENDING",
+     "value": null
     },
     {
-     "text": "TBL team total over 2.5",
-     "p": 0.61982,
-     "result": "LOST",
-     "value": 2
+     "text": "BOS moneyline",
+     "p": 0.61916,
+     "result": "PENDING",
+     "value": null
     },
     {
-     "text": "J. Guentzel 1+ point",
-     "p": 0.64242,
-     "result": "WON",
-     "value": 1
+     "text": "C. McAvoy 1+ blocked shot",
+     "p": 0.76524,
+     "result": "PENDING",
+     "value": null
     },
     {
-     "text": "T. Thompson 2+ SOG",
-     "p": 0.76706,
-     "result": "WON",
-     "value": 5
+     "text": "Z. Buium 1+ blocked shot",
+     "p": 0.74096,
+     "result": "PENDING",
+     "value": null
     },
     {
-     "text": "J. Carlson 1+ blocked shot",
-     "p": 0.75404,
-     "result": "LOST",
-     "value": 0
+     "text": "W. Borgen 1+ blocked shot",
+     "p": 0.73124,
+     "result": "PENDING",
+     "value": null
     },
     {
-     "text": "O. Power 1+ blocked shot",
-     "p": 0.73766,
-     "result": "LOST",
-     "value": 0
+     "text": "T. Willander 1+ blocked shot",
+     "p": 0.71374,
+     "result": "PENDING",
+     "value": null
     },
     {
-     "text": "E. Cernak 1+ blocked shot",
-     "p": 0.7342,
-     "result": "WON",
-     "value": 1
+     "text": "N. Zadorov 1+ blocked shot",
+     "p": 0.71178,
+     "result": "PENDING",
+     "value": null
     },
     {
-     "text": "R. Dahlin 1+ blocked shot",
-     "p": 0.7206,
-     "result": "WON",
-     "value": 1
+     "text": "C. Clifton 1+ blocked shot",
+     "p": 0.69762,
+     "result": "PENDING",
+     "value": null
     }
    ]
   },
   {
-   "game_id": 2026020374,
-   "game": "BUF@TBL",
-   "state": "OFF",
+   "game_id": 2026020429,
+   "game": "VAN@BOS",
+   "state": "FUT",
    "size": 8,
    "pick": "B",
    "family": "8D Multi-line production",
-   "pJoint": 0.07424,
-   "pLower": 0.06091910383622855,
-   "pIndep": 0.07440842821821024,
-   "breakEven": 1542,
-   "status": "LOST",
+   "pJoint": 0.06726,
+   "pLower": 0.05393910383622855,
+   "pIndep": 0.06927047698081658,
+   "breakEven": 1754,
+   "status": "PENDING",
    "legs": [
     {
-     "text": "T. Thompson 2+ SOG",
-     "p": 0.76706,
-     "result": "WON",
-     "value": 5
+     "text": "C. McAvoy 1+ blocked shot",
+     "p": 0.76524,
+     "result": "PENDING",
+     "value": null
     },
     {
-     "text": "J. Carlson 1+ blocked shot",
-     "p": 0.75404,
-     "result": "LOST",
-     "value": 0
+     "text": "Z. Buium 1+ blocked shot",
+     "p": 0.74096,
+     "result": "PENDING",
+     "value": null
     },
     {
-     "text": "O. Power 1+ blocked shot",
-     "p": 0.73766,
-     "result": "LOST",
-     "value": 0
+     "text": "W. Borgen 1+ blocked shot",
+     "p": 0.73124,
+     "result": "PENDING",
+     "value": null
     },
     {
-     "text": "E. Cernak 1+ blocked shot",
-     "p": 0.7342,
-     "result": "WON",
-     "value": 1
+     "text": "T. Willander 1+ blocked shot",
+     "p": 0.71374,
+     "result": "PENDING",
+     "value": null
     },
     {
-     "text": "R. Dahlin 1+ blocked shot",
-     "p": 0.7206,
-     "result": "WON",
-     "value": 1
+     "text": "N. Zadorov 1+ blocked shot",
+     "p": 0.71178,
+     "result": "PENDING",
+     "value": null
     },
     {
-     "text": "J. Moser 1+ blocked shot",
-     "p": 0.70188,
-     "result": "WON",
-     "value": 2
+     "text": "C. Clifton 1+ blocked shot",
+     "p": 0.69762,
+     "result": "PENDING",
+     "value": null
     },
     {
-     "text": "C. D'Astous 1+ blocked shot",
-     "p": 0.67916,
-     "result": "LOST",
-     "value": 0
+     "text": "H. Lindholm 1+ blocked shot",
+     "p": 0.66762,
+     "result": "PENDING",
+     "value": null
     },
     {
-     "text": "V. Hedman 1+ blocked shot",
-     "p": 0.67286,
-     "result": "LOST",
-     "value": 0
+     "text": "L. Schenn 1+ blocked shot",
+     "p": 0.671,
+     "result": "PENDING",
+     "value": null
     }
    ]
   },
   {
-   "game_id": 2026020374,
-   "game": "BUF@TBL",
-   "state": "OFF",
+   "game_id": 2026020429,
+   "game": "VAN@BOS",
+   "state": "FUT",
    "size": 8,
    "pick": "C",
-   "family": "8D Multi-line production",
-   "pJoint": 0.06642,
-   "pLower": 0.05309910383622855,
-   "pIndep": 0.06751135571579726,
-   "breakEven": 1783,
-   "status": "LOST",
+   "family": "8F Cross-team high-event scenario",
+   "pJoint": 0.03056,
+   "pLower": 0.018963157190886183,
+   "pIndep": 0.015131230993889489,
+   "breakEven": 5173,
+   "status": "PENDING",
    "legs": [
     {
-     "text": "J. Carlson 1+ blocked shot",
-     "p": 0.75404,
-     "result": "LOST",
-     "value": 0
+     "text": "P. Zacha 2+ SOG",
+     "p": 0.63254,
+     "result": "PENDING",
+     "value": null
     },
     {
-     "text": "O. Power 1+ blocked shot",
-     "p": 0.73766,
-     "result": "LOST",
-     "value": 0
+     "text": "P. Zacha 1+ point",
+     "p": 0.58052,
+     "result": "PENDING",
+     "value": null
     },
     {
-     "text": "E. Cernak 1+ blocked shot",
-     "p": 0.7342,
-     "result": "WON",
-     "value": 1
+     "text": "M. Geekie 2+ SOG",
+     "p": 0.64278,
+     "result": "PENDING",
+     "value": null
     },
     {
-     "text": "R. Dahlin 1+ blocked shot",
-     "p": 0.7206,
-     "result": "WON",
-     "value": 1
+     "text": "M. Geekie 1+ point",
+     "p": 0.561,
+     "result": "PENDING",
+     "value": null
     },
     {
-     "text": "R. McDonagh 1+ blocked shot",
-     "p": 0.69772,
-     "result": "LOST",
-     "value": 0
+     "text": "C. McAvoy 1+ point",
+     "p": 0.56414,
+     "result": "PENDING",
+     "value": null
     },
     {
-     "text": "J. Moser 1+ blocked shot",
-     "p": 0.70188,
-     "result": "WON",
-     "value": 2
+     "text": "J. DeBrusk 2+ SOG",
+     "p": 0.63984,
+     "result": "PENDING",
+     "value": null
     },
     {
-     "text": "C. D'Astous 1+ blocked shot",
-     "p": 0.67916,
-     "result": "LOST",
-     "value": 0
+     "text": "B. Boeser 2+ SOG",
+     "p": 0.5959,
+     "result": "PENDING",
+     "value": null
     },
     {
-     "text": "V. Hedman 1+ blocked shot",
-     "p": 0.67286,
-     "result": "LOST",
-     "value": 0
+     "text": "B. Boeser 1+ point",
+     "p": 0.55676,
+     "result": "PENDING",
+     "value": null
     }
    ]
   }
