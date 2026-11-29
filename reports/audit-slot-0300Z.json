@@ -1,33 +1,81 @@
 {
- "audited_at": "2026-11-29T02:04:22.090942+00:00",
+ "audited_at": "2026-11-29T10:50:11.475476+00:00",
  "source": "slot-0300Z.json",
  "model_version": "v20261106-224110",
  "counts": {
-  "WON": 0,
-  "LOST": 0,
-  "PENDING": 9,
+  "WON": 5,
+  "LOST": 4,
+  "PENDING": 0,
   "VOID-REPRICE": 0
  },
  "by_size": {
-  "3": null,
-  "5": null,
-  "8": null
+  "3": {
+   "n": 3,
+   "won": 3,
+   "expected_wins": 1.52538,
+   "hit_rate": 1.0,
+   "mean_p": 0.50846,
+   "brier": 0.2417087364,
+   "logloss": 0.6765558206361764
+  },
+  "5": {
+   "n": 3,
+   "won": 2,
+   "expected_wins": 0.99526,
+   "hit_rate": 0.6666666666666666,
+   "mean_p": 0.33175333333333334,
+   "brier": 0.30592128546666664,
+   "logloss": 0.8056791484965092
+  },
+  "8": {
+   "n": 3,
+   "won": 0,
+   "expected_wins": 0.19277935288169867,
+   "hit_rate": 0.0,
+   "mean_p": 0.06425978429389956,
+   "brier": 0.004909528043685257,
+   "logloss": 0.06686242894039914
+  }
  },
  "by_size_independence": {
-  "3": null,
-  "5": null,
-  "8": null
+  "3": {
+   "n": 3,
+   "won": 3,
+   "expected_wins": 1.459483570731104,
+   "hit_rate": 1.0,
+   "mean_p": 0.48649452357703465,
+   "brier": 0.26513707021714455,
+   "logloss": 0.723706736348269
+  },
+  "5": {
+   "n": 3,
+   "won": 2,
+   "expected_wins": 0.6632938998430362,
+   "hit_rate": 0.6666666666666666,
+   "mean_p": 0.22109796661434541,
+   "brier": 0.46775327251213517,
+   "logloss": 1.2292318666995012
+  },
+  "8": {
+   "n": 3,
+   "won": 0,
+   "expected_wins": 0.1369175598574299,
+   "hit_rate": 0.0,
+   "mean_p": 0.0456391866191433,
+   "brier": 0.0025421811117604673,
+   "logloss": 0.046963035866449475
+  }
  },
  "legs": {
-  "n": 0,
-  "won": 0,
-  "expected": 0
+  "n": 48,
+  "won": 40,
+  "expected": 34.30279003353794
  },
  "parlays": [
   {
    "game_id": 2026020427,
    "game": "EDM@SEA",
-   "state": "FUT",
+   "state": "OFF",
    "size": 3,
    "pick": "A",
    "family": "3E Game script",
@@ -35,32 +83,32 @@
    "pLower": 0.4567245450485358,
    "pIndep": 0.43332958916,
    "breakEven": 119,
-   "status": "PENDING",
+   "status": "WON",
    "legs": [
     {
      "text": "L. Draisaitl 2+ SOG",
      "p": 0.80236,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 2
     },
     {
      "text": "L. Draisaitl 1+ point",
      "p": 0.72838,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 2
     },
     {
      "text": "EDM +1.5 puck line",
      "p": 0.74624,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 1
     }
    ]
   },
   {
    "game_id": 2026020427,
    "game": "EDM@SEA",
-   "state": "FUT",
+   "state": "OFF",
    "size": 3,
    "pick": "B",
    "family": "3D Cross-team scenario",
@@ -68,32 +116,32 @@
    "pLower": 0.49431360988499434,
    "pIndep": 0.52041941289792,
    "breakEven": 102,
-   "status": "PENDING",
+   "status": "WON",
    "legs": [
     {
      "text": "C. Murphy 1+ blocked shot",
      "p": 0.81898,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 6
     },
     {
      "text": "L. Draisaitl 2+ SOG",
      "p": 0.80236,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 2
     },
     {
      "text": "A. Larsson 1+ blocked shot",
      "p": 0.79834,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 3
     }
    ]
   },
   {
    "game_id": 2026020427,
    "game": "EDM@SEA",
-   "state": "FUT",
+   "state": "OFF",
    "size": 3,
    "pick": "C",
    "family": "3D Cross-team scenario",
@@ -101,32 +149,32 @@
    "pLower": 0.4648845450485358,
    "pIndep": 0.505734568673184,
    "breakEven": 115,
-   "status": "PENDING",
+   "status": "WON",
    "legs": [
     {
      "text": "C. Murphy 1+ blocked shot",
      "p": 0.81898,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 6
     },
     {
      "text": "A. Larsson 1+ blocked shot",
      "p": 0.79834,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 3
     },
     {
      "text": "C. McDavid 2+ SOG",
      "p": 0.77702,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 2
     }
    ]
   },
   {
    "game_id": 2026020427,
    "game": "EDM@SEA",
-   "state": "FUT",
+   "state": "OFF",
    "size": 5,
    "pick": "A",
    "family": "5F Game script",
@@ -134,44 +182,44 @@
    "pLower": 0.323251997284063,
    "pIndep": 0.18485716889588935,
    "breakEven": 209,
-   "status": "PENDING",
+   "status": "WON",
    "legs": [
     {
      "text": "EDM +1.5 puck line",
      "p": 0.74624,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 1
     },
     {
      "text": "L. Draisaitl 1+ point",
      "p": 0.72838,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 2
     },
     {
      "text": "EDM team total over 2.5",
      "p": 0.6184,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 3
     },
     {
      "text": "C. McDavid 1+ point",
      "p": 0.71442,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 2
     },
     {
      "text": "C. McDavid 2+ SOG",
      "p": 0.77702,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 2
     }
    ]
   },
   {
    "game_id": 2026020427,
    "game": "EDM@SEA",
-   "state": "FUT",
+   "state": "OFF",
    "size": 5,
    "pick": "B",
    "family": "5F Game script",
@@ -179,44 +227,44 @@
    "pLower": 0.333591997284063,
    "pIndep": 0.1902248042074001,
    "breakEven": 200,
-   "status": "PENDING",
+   "status": "WON",
    "legs": [
     {
      "text": "EDM +1.5 puck line",
      "p": 0.74624,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 1
     },
     {
      "text": "L. Draisaitl 1+ point",
      "p": 0.72838,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 2
     },
     {
      "text": "EDM team total over 2.5",
      "p": 0.6184,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 3
     },
     {
      "text": "C. McDavid 1+ point",
      "p": 0.71442,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 2
     },
     {
      "text": "L. Draisaitl 2+ SOG",
      "p": 0.80236,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 2
     }
    ]
   },
   {
    "game_id": 2026020427,
    "game": "EDM@SEA",
-   "state": "FUT",
+   "state": "OFF",
    "size": 5,
    "pick": "C",
    "family": "5E Balanced cross-team structure",
@@ -224,44 +272,44 @@
    "pLower": 0.24475766737022547,
    "pIndep": 0.28821192673974677,
    "breakEven": 309,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "C. Murphy 1+ blocked shot",
      "p": 0.81898,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 6
     },
     {
      "text": "A. Larsson 1+ blocked shot",
      "p": 0.79834,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 3
     },
     {
      "text": "C. McDavid 2+ SOG",
      "p": 0.77702,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 2
     },
     {
      "text": "R. Evans 1+ blocked shot",
      "p": 0.76628,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 1
     },
     {
      "text": "E. Bouchard 1+ blocked shot",
      "p": 0.7573,
-     "result": "PENDING",
-     "value": null
+     "result": "LOST",
+     "value": 0
     }
    ]
   },
   {
    "game_id": 2026020427,
    "game": "EDM@SEA",
-   "state": "FUT",
+   "state": "OFF",
    "size": 8,
    "pick": "A",
    "family": "8G Game script",
@@ -269,62 +317,62 @@
    "pLower": 0.08429910383622854,
    "pIndep": 0.05938972762465932,
    "breakEven": 1086,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "C. McDavid 1+ point",
      "p": 0.71442,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 2
     },
     {
      "text": "EDM team total over 2.5",
      "p": 0.6184,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 3
     },
     {
      "text": "E. Bouchard 1+ point",
      "p": 0.63598,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 3
     },
     {
      "text": "R. Evans 1+ blocked shot",
      "p": 0.76628,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 1
     },
     {
      "text": "E. Bouchard 1+ blocked shot",
      "p": 0.7573,
-     "result": "PENDING",
-     "value": null
+     "result": "LOST",
+     "value": 0
     },
     {
      "text": "E. Bouchard 2+ SOG",
      "p": 0.7023,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 4
     },
     {
      "text": "B. Montour 1+ blocked shot",
      "p": 0.7375,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 1
     },
     {
      "text": "R. Shea 1+ blocked shot",
      "p": 0.71428,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 1
     }
    ]
   },
   {
    "game_id": 2026020427,
    "game": "EDM@SEA",
-   "state": "FUT",
+   "state": "OFF",
    "size": 8,
    "pick": "B",
    "family": "8D Multi-line production",
@@ -332,62 +380,62 @@
    "pLower": 0.05257910383622855,
    "pIndep": 0.06215324276973157,
    "breakEven": 1802,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "R. Evans 1+ blocked shot",
      "p": 0.76628,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 1
     },
     {
      "text": "E. Bouchard 1+ blocked shot",
      "p": 0.7573,
-     "result": "PENDING",
-     "value": null
+     "result": "LOST",
+     "value": 0
     },
     {
      "text": "B. Montour 1+ blocked shot",
      "p": 0.7375,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 1
     },
     {
      "text": "R. Lindgren 1+ blocked shot",
      "p": 0.70886,
-     "result": "PENDING",
-     "value": null
+     "result": "LOST",
+     "value": 0
     },
     {
      "text": "E. Bouchard 2+ SOG",
      "p": 0.7023,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 4
     },
     {
      "text": "R. Shea 1+ blocked shot",
      "p": 0.71428,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 1
     },
     {
      "text": "E. Bouchard 1+ point",
      "p": 0.63598,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 3
     },
     {
      "text": "M. Ekholm 1+ blocked shot",
      "p": 0.67602,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 2
     }
    ]
   },
   {
    "game_id": 2026020427,
    "game": "EDM@SEA",
-   "state": "FUT",
+   "state": "OFF",
    "size": 8,
    "pick": "C",
    "family": "8A Shot-dominant game",
@@ -395,55 +443,55 @@
    "pLower": 0.017662510072584868,
    "pIndep": 0.015374589463039018,
    "breakEven": 5562,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "E. Bouchard 2+ SOG",
      "p": 0.7023,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 4
     },
     {
      "text": "J. Daccord 23+ saves",
      "p": 0.5524900335379358,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 25
     },
     {
      "text": "L. Draisaitl 3+ SOG",
      "p": 0.59714,
-     "result": "PENDING",
-     "value": null
+     "result": "LOST",
+     "value": 2
     },
     {
      "text": "R. Nugent-Hopkins 2+ SOG",
      "p": 0.57908,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 2
     },
     {
      "text": "C. McDavid 3+ SOG",
      "p": 0.5605,
-     "result": "PENDING",
-     "value": null
+     "result": "LOST",
+     "value": 2
     },
     {
      "text": "B. McMann 2+ SOG",
      "p": 0.6113,
-     "result": "PENDING",
-     "value": null
+     "result": "LOST",
+     "value": 1
     },
     {
      "text": "V. Podkolzin 2+ SOG",
      "p": 0.55546,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 3
     },
     {
      "text": "V. Dunn 2+ SOG",
      "p": 0.59636,
-     "result": "PENDING",
-     "value": null
+     "result": "LOST",
+     "value": 0
     }
    ]
   }

@@ -1,5 +1,5 @@
 # Parlay audit — slot-2300Z.json
-Audited 2026-11-29T02:03:57.590291+00:00 against official NHL data · model v20261106-224110
+Audited 2026-11-29T10:50:08.059345+00:00 against official NHL data · model v20261106-224110
 
 **Parlays:** 1 won · 8 lost · 0 pending · 0 void/reprice (of 9)
 
@@ -13,7 +13,7 @@ Audited 2026-11-29T02:03:57.590291+00:00 against official NHL data · model v202
 
 _Small samples: a single night cannot validate or refute the model — compare against the 24,535-combination historical validation._
 
-## TBL @ FLA — TBL 2 @ FLA 1 · FINAL (REG)
+## TBL @ FLA — TBL 2 @ FLA 1 · OFF (REG)
 **3-leg A · 3E Game script** — model 48.6% · break-even +125 → **WON**
 - ✅ B. Tkachuk 2+ SOG (model 82%) — actual: 5
 - ✅ S. Jones 1+ blocked shot (model 77%) — actual: 2
