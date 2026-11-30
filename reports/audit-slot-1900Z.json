@@ -1,33 +1,81 @@
 {
- "audited_at": "2026-11-29T21:05:40.766247+00:00",
+ "audited_at": "2026-11-30T10:49:04.476648+00:00",
  "source": "slot-1900Z.json",
  "model_version": "v20261106-224110",
  "counts": {
   "WON": 0,
-  "LOST": 0,
-  "PENDING": 9,
+  "LOST": 9,
+  "PENDING": 0,
   "VOID-REPRICE": 0
  },
  "by_size": {
-  "3": null,
-  "5": null,
-  "8": null
+  "3": {
+   "n": 3,
+   "won": 0,
+   "expected_wins": 1.58148,
+   "hit_rate": 0.0,
+   "mean_p": 0.52716,
+   "brier": 0.2808769218666667,
+   "logloss": 0.7554817502317186
+  },
+  "5": {
+   "n": 3,
+   "won": 0,
+   "expected_wins": 1.0886200000000001,
+   "hit_rate": 0.0,
+   "mean_p": 0.3628733333333334,
+   "brier": 0.13384948333333332,
+   "logloss": 0.45339582114823745
+  },
+  "8": {
+   "n": 3,
+   "won": 0,
+   "expected_wins": 0.0798,
+   "hit_rate": 0.0,
+   "mean_p": 0.0266,
+   "brier": 0.0007184610666666666,
+   "logloss": 0.02696593530736635
+  }
  },
  "by_size_independence": {
-  "3": null,
-  "5": null,
-  "8": null
+  "3": {
+   "n": 3,
+   "won": 0,
+   "expected_wins": 1.5140024001506478,
+   "hit_rate": 0.0,
+   "mean_p": 0.5046674667168826,
+   "brier": 0.2608427929216251,
+   "logloss": 0.714428261003634
+  },
+  "5": {
+   "n": 3,
+   "won": 0,
+   "expected_wins": 0.8152947317255967,
+   "hit_rate": 0.0,
+   "mean_p": 0.2717649105751989,
+   "brier": 0.07466659403736405,
+   "logloss": 0.31788245688097927
+  },
+  "8": {
+   "n": 3,
+   "won": 0,
+   "expected_wins": 0.05761946539363169,
+   "hit_rate": 0.0,
+   "mean_p": 0.019206488464543897,
+   "brier": 0.00037022124027219293,
+   "logloss": 0.01939402135515747
+  }
  },
  "legs": {
-  "n": 12,
-  "won": 12,
-  "expected": 8.55922
+  "n": 48,
+  "won": 17,
+  "expected": 33.46836
  },
  "parlays": [
   {
    "game_id": 2026020428,
    "game": "MIN@CHI",
-   "state": "LIVE",
+   "state": "OFF",
    "size": 3,
    "pick": "A",
    "family": "3E Game script",
@@ -35,32 +83,32 @@
    "pLower": 0.5554736098849943,
    "pIndep": 0.5735238580332559,
    "breakEven": -125,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "MIN +1.5 puck line",
      "p": 0.8469,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": -1
     },
     {
      "text": "M. Boldy 2+ SOG",
      "p": 0.84466,
-     "result": "PENDING",
-     "value": 0
+     "result": "LOST",
+     "value": 1
     },
     {
      "text": "J. Eriksson Ek 2+ SOG",
      "p": 0.80642,
      "result": "WON",
-     "value": 2
+     "value": 3
     }
    ]
   },
   {
    "game_id": 2026020428,
    "game": "MIN@CHI",
-   "state": "LIVE",
+   "state": "OFF",
    "size": 3,
    "pick": "B",
    "family": "3D Cross-team scenario",
@@ -68,32 +116,32 @@
    "pLower": 0.5184936098849943,
    "pIndep": 0.545567947337712,
    "breakEven": -108,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "M. Boldy 2+ SOG",
      "p": 0.84466,
-     "result": "PENDING",
-     "value": 0
+     "result": "LOST",
+     "value": 1
     },
     {
      "text": "I. Cole 1+ blocked shot",
      "p": 0.80968,
      "result": "WON",
-     "value": 1
+     "value": 3
     },
     {
      "text": "J. Eriksson Ek 2+ SOG",
      "p": 0.80642,
      "result": "WON",
-     "value": 2
+     "value": 3
     }
    ]
   },
   {
    "game_id": 2026020428,
    "game": "MIN@CHI",
-   "state": "LIVE",
+   "state": "OFF",
    "size": 3,
    "pick": "C",
    "family": "3B Team offensive scenario",
@@ -101,24 +149,24 @@
    "pLower": 0.42558972193476613,
    "pIndep": 0.39491059477968005,
    "breakEven": 135,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "K. Kaprizov 2+ SOG",
      "p": 0.79012,
-     "result": "PENDING",
-     "value": 0
+     "result": "LOST",
+     "value": 1
     },
     {
      "text": "M. Boldy 1+ point",
      "p": 0.7336,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     },
     {
      "text": "K. Kaprizov 1+ point",
      "p": 0.6807,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     }
    ]
@@ -126,7 +174,7 @@
   {
    "game_id": 2026020428,
    "game": "MIN@CHI",
-   "state": "LIVE",
+   "state": "OFF",
    "size": 5,
    "pick": "A",
    "family": "5F Game script",
@@ -134,36 +182,36 @@
    "pLower": 0.35875199728406304,
    "pIndep": 0.23158479583676328,
    "breakEven": 179,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "MIN +1.5 puck line",
      "p": 0.8469,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": -1
     },
     {
      "text": "MIN team total over 2.5",
      "p": 0.69232,
-     "result": "PENDING",
-     "value": null
+     "result": "LOST",
+     "value": 2
     },
     {
      "text": "M. Boldy 1+ point",
      "p": 0.7336,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     },
     {
      "text": "K. Kaprizov 2+ SOG",
      "p": 0.79012,
-     "result": "PENDING",
-     "value": 0
+     "result": "LOST",
+     "value": 1
     },
     {
      "text": "K. Kaprizov 1+ point",
      "p": 0.6807,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     }
    ]
@@ -171,7 +219,7 @@
   {
    "game_id": 2026020428,
    "game": "MIN@CHI",
-   "state": "LIVE",
+   "state": "OFF",
    "size": 5,
    "pick": "B",
    "family": "5F Game script",
@@ -179,44 +227,44 @@
    "pLower": 0.380811997284063,
    "pIndep": 0.28966181705314265,
    "breakEven": 163,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "MIN +1.5 puck line",
      "p": 0.8469,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": -1
     },
     {
      "text": "M. Boldy 2+ SOG",
      "p": 0.84466,
-     "result": "PENDING",
-     "value": 0
+     "result": "LOST",
+     "value": 1
     },
     {
      "text": "M. Boldy 1+ point",
      "p": 0.7336,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     },
     {
      "text": "MIN team total over 2.5",
      "p": 0.69232,
-     "result": "PENDING",
-     "value": null
+     "result": "LOST",
+     "value": 2
     },
     {
      "text": "J. Eriksson Ek 2+ SOG",
      "p": 0.80642,
      "result": "WON",
-     "value": 2
+     "value": 3
     }
    ]
   },
   {
    "game_id": 2026020428,
    "game": "MIN@CHI",
-   "state": "LIVE",
+   "state": "OFF",
    "size": 5,
    "pick": "C",
    "family": "5E Balanced cross-team structure",
@@ -224,30 +272,30 @@
    "pLower": 0.2553976673702255,
    "pIndep": 0.29404811883569076,
    "breakEven": 292,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "J. Brodin 1+ blocked shot",
      "p": 0.81348,
      "result": "WON",
-     "value": 1
+     "value": 4
     },
     {
      "text": "I. Cole 1+ blocked shot",
      "p": 0.80968,
      "result": "WON",
-     "value": 1
+     "value": 3
     },
     {
      "text": "K. Kaprizov 2+ SOG",
      "p": 0.79012,
-     "result": "PENDING",
-     "value": 0
+     "result": "LOST",
+     "value": 1
     },
     {
      "text": "J. Spurgeon 1+ blocked shot",
      "p": 0.76622,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     },
     {
@@ -261,7 +309,7 @@
   {
    "game_id": 2026020428,
    "game": "MIN@CHI",
-   "state": "LIVE",
+   "state": "OFF",
    "size": 8,
    "pick": "A",
    "family": "8B Concentrated offensive production",
@@ -269,48 +317,48 @@
    "pLower": 0.019143157190886183,
    "pIndep": 0.017610198627803053,
    "breakEven": 5124,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "K. Kaprizov 1+ point",
      "p": 0.6807,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     },
     {
      "text": "M. Boldy 3+ SOG",
      "p": 0.66198,
-     "result": "PENDING",
-     "value": 0
+     "result": "LOST",
+     "value": 1
     },
     {
      "text": "B. Faber 2+ SOG",
      "p": 0.63808,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 1
     },
     {
      "text": "B. Faber 1+ point",
      "p": 0.5526,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     },
     {
      "text": "M. Boldy 1+ assist",
      "p": 0.56998,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     },
     {
      "text": "K. Kaprizov 3+ SOG",
      "p": 0.58332,
-     "result": "PENDING",
-     "value": 0
+     "result": "LOST",
+     "value": 1
     },
     {
      "text": "F. Nazar 2+ SOG",
      "p": 0.61058,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 1
     },
     {
@@ -324,7 +372,7 @@
   {
    "game_id": 2026020428,
    "game": "MIN@CHI",
-   "state": "LIVE",
+   "state": "OFF",
    "size": 8,
    "pick": "B",
    "family": "8A Shot-dominant game",
@@ -332,49 +380,49 @@
    "pLower": 0.01106315719088618,
    "pIndep": 0.019709750748395122,
    "breakEven": 8939,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "M. Boldy 3+ SOG",
      "p": 0.66198,
-     "result": "PENDING",
-     "value": 0
+     "result": "LOST",
+     "value": 1
     },
     {
      "text": "B. Coleman 2+ SOG",
      "p": 0.64168,
      "result": "WON",
-     "value": 2
+     "value": 3
     },
     {
      "text": "B. Faber 2+ SOG",
      "p": 0.63808,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 1
     },
     {
      "text": "R. Kantserov 2+ SOG",
      "p": 0.61662,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 1
     },
     {
      "text": "J. Eriksson Ek 3+ SOG",
      "p": 0.60266,
-     "result": "PENDING",
-     "value": 2
+     "result": "WON",
+     "value": 3
     },
     {
      "text": "F. Nazar 2+ SOG",
      "p": 0.61058,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 1
     },
     {
      "text": "K. Kaprizov 3+ SOG",
      "p": 0.58332,
-     "result": "PENDING",
-     "value": 0
+     "result": "LOST",
+     "value": 1
     },
     {
      "text": "S. Rinzel 2+ SOG",
@@ -387,7 +435,7 @@
   {
    "game_id": 2026020428,
    "game": "MIN@CHI",
-   "state": "LIVE",
+   "state": "OFF",
    "size": 8,
    "pick": "C",
    "family": "8F Cross-team high-event scenario",
@@ -395,48 +443,48 @@
    "pLower": 0.014803157190886181,
    "pIndep": 0.02029951601743352,
    "breakEven": 6655,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "M. Boldy 3+ SOG",
      "p": 0.66198,
-     "result": "PENDING",
-     "value": 0
+     "result": "LOST",
+     "value": 1
     },
     {
      "text": "J. Eriksson Ek 1+ point",
      "p": 0.61064,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     },
     {
      "text": "J. Eriksson Ek 3+ SOG",
      "p": 0.60266,
-     "result": "PENDING",
-     "value": 2
+     "result": "WON",
+     "value": 3
     },
     {
      "text": "B. Faber 2+ SOG",
      "p": 0.63808,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 1
     },
     {
      "text": "B. Coleman 2+ SOG",
      "p": 0.64168,
      "result": "WON",
-     "value": 2
+     "value": 3
     },
     {
      "text": "R. Kantserov 2+ SOG",
      "p": 0.61662,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 1
     },
     {
      "text": "F. Nazar 2+ SOG",
      "p": 0.61058,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 1
     },
     {
