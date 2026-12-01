@@ -1,5 +1,5 @@
 # Parlay audit — slot-1800Z.json
-Audited 2026-12-01T01:33:57.985535+00:00 against official NHL data · model v20261106-224110
+Audited 2026-12-01T10:47:44.723640+00:00 against official NHL data · model v20261106-224110
 
 **Parlays:** 1 won · 8 lost · 0 pending · 0 void/reprice (of 9)
 
