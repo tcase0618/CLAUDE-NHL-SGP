@@ -1,33 +1,81 @@
 {
- "audited_at": "2026-12-02T02:05:22.398357+00:00",
+ "audited_at": "2026-12-02T10:48:42.114963+00:00",
  "source": "slot-0030Z.json",
  "model_version": "v20261106-224110",
  "counts": {
-  "WON": 0,
-  "LOST": 0,
-  "PENDING": 9,
-  "VOID-REPRICE": 0
+  "WON": 3,
+  "LOST": 5,
+  "PENDING": 0,
+  "VOID-REPRICE": 1
  },
  "by_size": {
-  "3": null,
-  "5": null,
-  "8": null
+  "3": {
+   "n": 3,
+   "won": 1,
+   "expected_wins": 1.7282600000000001,
+   "hit_rate": 0.3333333333333333,
+   "mean_p": 0.5760866666666667,
+   "brier": 0.26879465880000003,
+   "logloss": 0.7306862413436245
+  },
+  "5": {
+   "n": 3,
+   "won": 2,
+   "expected_wins": 1.03512,
+   "hit_rate": 0.6666666666666666,
+   "mean_p": 0.34504,
+   "brier": 0.39003870186666667,
+   "logloss": 0.9936850850883895
+  },
+  "8": {
+   "n": 2,
+   "won": 0,
+   "expected_wins": 0.17148,
+   "hit_rate": 0.0,
+   "mean_p": 0.08574,
+   "brier": 0.007448961999999999,
+   "logloss": 0.08969867829892164
+  }
  },
  "by_size_independence": {
-  "3": null,
-  "5": null,
-  "8": null
+  "3": {
+   "n": 3,
+   "won": 1,
+   "expected_wins": 1.64115267241956,
+   "hit_rate": 0.3333333333333333,
+   "mean_p": 0.54705089080652,
+   "brier": 0.2711614635719137,
+   "logloss": 0.735845398730025
+  },
+  "5": {
+   "n": 3,
+   "won": 2,
+   "expected_wins": 0.7957474954224438,
+   "hit_rate": 0.6666666666666666,
+   "mean_p": 0.2652491651408146,
+   "brier": 0.42517019651527094,
+   "logloss": 1.0960049071110514
+  },
+  "8": {
+   "n": 2,
+   "won": 0,
+   "expected_wins": 0.09528950993545798,
+   "hit_rate": 0.0,
+   "mean_p": 0.04764475496772899,
+   "brier": 0.0023111592906397502,
+   "logloss": 0.04883983554726422
+  }
  },
  "legs": {
-  "n": 29,
-  "won": 29,
-  "expected": 21.81896
+  "n": 47,
+  "won": 42,
+  "expected": 34.76218
  },
  "parlays": [
   {
    "game_id": 2026020437,
    "game": "SJS@NJD",
-   "state": "LIVE",
+   "state": "OFF",
    "size": 3,
    "pick": "A",
    "family": "3E Game script",
@@ -35,19 +83,19 @@
    "pLower": 0.5676936098849943,
    "pIndep": 0.542856947813424,
    "breakEven": -131,
-   "status": "PENDING",
+   "status": "WON",
    "legs": [
     {
      "text": "J. Hughes 2+ SOG",
      "p": 0.85354,
      "result": "WON",
-     "value": 2
+     "value": 4
     },
     {
      "text": "NJD +1.5 puck line",
      "p": 0.81498,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 3
     },
     {
      "text": "J. Hughes 1+ point",
@@ -60,7 +108,7 @@
   {
    "game_id": 2026020437,
    "game": "SJS@NJD",
-   "state": "LIVE",
+   "state": "OFF",
    "size": 3,
    "pick": "B",
    "family": "3D Cross-team scenario",
@@ -68,32 +116,32 @@
    "pLower": 0.5478136098849943,
    "pIndep": 0.575395445136768,
    "breakEven": -121,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "J. Hughes 2+ SOG",
      "p": 0.85354,
      "result": "WON",
-     "value": 2
+     "value": 4
     },
     {
      "text": "D. Nurse 1+ blocked shot",
      "p": 0.82246,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     },
     {
      "text": "M. Celebrini 2+ SOG",
      "p": 0.8193,
      "result": "WON",
-     "value": 4
+     "value": 5
     }
    ]
   },
   {
    "game_id": 2026020437,
    "game": "SJS@NJD",
-   "state": "LIVE",
+   "state": "OFF",
    "size": 3,
    "pick": "C",
    "family": "3E Game script",
@@ -101,13 +149,13 @@
    "pLower": 0.5309536098849943,
    "pIndep": 0.5229002794693679,
    "breakEven": -113,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "NJD +1.5 puck line",
      "p": 0.81498,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 3
     },
     {
      "text": "J. Hughes 1+ point",
@@ -118,7 +166,7 @@
     {
      "text": "D. Nurse 1+ blocked shot",
      "p": 0.82246,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     }
    ]
@@ -126,7 +174,7 @@
   {
    "game_id": 2026020437,
    "game": "SJS@NJD",
-   "state": "LIVE",
+   "state": "OFF",
    "size": 5,
    "pick": "A",
    "family": "5F Game script",
@@ -134,19 +182,19 @@
    "pLower": 0.410011997284063,
    "pIndep": 0.32524497612520253,
    "breakEven": 144,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "NJD +1.5 puck line",
      "p": 0.81498,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 3
     },
     {
      "text": "NJD team total over 2.5",
      "p": 0.72968,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 5
     },
     {
      "text": "J. Hughes 1+ point",
@@ -158,12 +206,12 @@
      "text": "J. Hughes 2+ SOG",
      "p": 0.85354,
      "result": "WON",
-     "value": 2
+     "value": 4
     },
     {
      "text": "D. Nurse 1+ blocked shot",
      "p": 0.82246,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     }
    ]
@@ -171,7 +219,7 @@
   {
    "game_id": 2026020437,
    "game": "SJS@NJD",
-   "state": "LIVE",
+   "state": "OFF",
    "size": 5,
    "pick": "B",
    "family": "5F Game script",
@@ -179,13 +227,13 @@
    "pLower": 0.26251766737022547,
    "pIndep": 0.23999590468729887,
    "breakEven": 281,
-   "status": "PENDING",
+   "status": "WON",
    "legs": [
     {
      "text": "M. Celebrini 2+ SOG",
      "p": 0.8193,
      "result": "WON",
-     "value": 4
+     "value": 5
     },
     {
      "text": "T. Meier 2+ SOG",
@@ -196,27 +244,27 @@
     {
      "text": "NJD team total over 2.5",
      "p": 0.72968,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 5
     },
     {
      "text": "NJD moneyline",
      "p": 0.64308,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 3
     },
     {
      "text": "B. Pesce 1+ blocked shot",
      "p": 0.79362,
      "result": "WON",
-     "value": 1
+     "value": 2
     }
    ]
   },
   {
    "game_id": 2026020437,
    "game": "SJS@NJD",
-   "state": "LIVE",
+   "state": "OFF",
    "size": 5,
    "pick": "C",
    "family": "5F Game script",
@@ -224,13 +272,13 @@
    "pLower": 0.2515576673702255,
    "pIndep": 0.23050661460994243,
    "breakEven": 298,
-   "status": "PENDING",
+   "status": "WON",
    "legs": [
     {
      "text": "M. Celebrini 2+ SOG",
      "p": 0.8193,
      "result": "WON",
-     "value": 4
+     "value": 5
     },
     {
      "text": "T. Meier 2+ SOG",
@@ -242,26 +290,26 @@
      "text": "B. Pesce 1+ blocked shot",
      "p": 0.79362,
      "result": "WON",
-     "value": 1
+     "value": 2
     },
     {
      "text": "NJD team total over 2.5",
      "p": 0.72968,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 5
     },
     {
      "text": "Game total over 5.5",
      "p": 0.62088,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 7
     }
    ]
   },
   {
    "game_id": 2026020437,
    "game": "SJS@NJD",
-   "state": "LIVE",
+   "state": "OFF",
    "size": 8,
    "pick": "A",
    "family": "8G Game script",
@@ -269,19 +317,19 @@
    "pLower": 0.08229910383622854,
    "pIndep": 0.054058538149659434,
    "breakEven": 1115,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "SJS team total under 3.5",
      "p": 0.68206,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 2
     },
     {
      "text": "NJD moneyline",
      "p": 0.64308,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 3
     },
     {
      "text": "T. Meier 2+ SOG",
@@ -293,18 +341,18 @@
      "text": "B. Pesce 1+ blocked shot",
      "p": 0.79362,
      "result": "WON",
-     "value": 1
+     "value": 2
     },
     {
      "text": "J. Siegenthaler 1+ blocked shot",
      "p": 0.75632,
      "result": "WON",
-     "value": 2
+     "value": 4
     },
     {
      "text": "L. Hughes 1+ point",
      "p": 0.62372,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     },
     {
@@ -324,7 +372,7 @@
   {
    "game_id": 2026020437,
    "game": "SJS@NJD",
-   "state": "LIVE",
+   "state": "OFF",
    "size": 8,
    "pick": "B",
    "family": "8G Game script",
@@ -332,25 +380,25 @@
    "pLower": 0.06253910383622854,
    "pIndep": 0.04123097178579854,
    "breakEven": 1499,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "SJS team total under 3.5",
      "p": 0.68206,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 2
     },
     {
      "text": "NJD moneyline",
      "p": 0.64308,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 3
     },
     {
      "text": "J. Siegenthaler 1+ blocked shot",
      "p": 0.75632,
      "result": "WON",
-     "value": 2
+     "value": 4
     },
     {
      "text": "D. Hamilton 2+ SOG",
@@ -367,7 +415,7 @@
     {
      "text": "L. Hughes 1+ point",
      "p": 0.62372,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     },
     {
@@ -387,7 +435,7 @@
   {
    "game_id": 2026020437,
    "game": "SJS@NJD",
-   "state": "LIVE",
+   "state": "OFF",
    "size": 8,
    "pick": "C",
    "family": "8D Multi-line production",
@@ -395,13 +443,13 @@
    "pLower": 0.04678195177535315,
    "pIndep": 0.05420084979801423,
    "breakEven": 2038,
-   "status": "PENDING",
+   "status": "VOID-REPRICE",
    "legs": [
     {
      "text": "J. Siegenthaler 1+ blocked shot",
      "p": 0.75632,
      "result": "WON",
-     "value": 2
+     "value": 4
     },
     {
      "text": "M. Kesselring 1+ blocked shot",
@@ -418,7 +466,7 @@
     {
      "text": "S. Dickinson 1+ blocked shot",
      "p": 0.69344,
-     "result": "PENDING",
+     "result": "VOID",
      "value": null
     },
     {
@@ -430,8 +478,8 @@
     {
      "text": "J. Hughes 3+ SOG",
      "p": 0.68018,
-     "result": "PENDING",
-     "value": 2
+     "result": "WON",
+     "value": 4
     },
     {
      "text": "N. Hischier 2+ SOG",

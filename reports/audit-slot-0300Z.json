@@ -1,33 +1,81 @@
 {
- "audited_at": "2026-12-02T02:05:23.613350+00:00",
+ "audited_at": "2026-12-02T10:48:43.436912+00:00",
  "source": "slot-0300Z.json",
  "model_version": "v20261106-224110",
  "counts": {
-  "WON": 0,
-  "LOST": 0,
-  "PENDING": 18,
+  "WON": 9,
+  "LOST": 9,
+  "PENDING": 0,
   "VOID-REPRICE": 0
  },
  "by_size": {
-  "3": null,
-  "5": null,
-  "8": null
+  "3": {
+   "n": 6,
+   "won": 5,
+   "expected_wins": 2.99634,
+   "hit_rate": 0.8333333333333334,
+   "mean_p": 0.49939,
+   "brier": 0.23671955033333333,
+   "logloss": 0.6666938359852219
+  },
+  "5": {
+   "n": 6,
+   "won": 2,
+   "expected_wins": 1.53566,
+   "hit_rate": 0.3333333333333333,
+   "mean_p": 0.25594333333333336,
+   "brier": 0.178964861,
+   "logloss": 0.5273388721480183
+  },
+  "8": {
+   "n": 6,
+   "won": 2,
+   "expected_wins": 0.6698,
+   "hit_rate": 0.3333333333333333,
+   "mean_p": 0.11163333333333332,
+   "brier": 0.26608265960000005,
+   "logloss": 0.7825858683744924
+  }
  },
  "by_size_independence": {
-  "3": null,
-  "5": null,
-  "8": null
+  "3": {
+   "n": 6,
+   "won": 5,
+   "expected_wins": 2.984779338486128,
+   "hit_rate": 0.8333333333333334,
+   "mean_p": 0.49746322308102137,
+   "brier": 0.23784867095153153,
+   "logloss": 0.6689704559748528
+  },
+  "5": {
+   "n": 6,
+   "won": 2,
+   "expected_wins": 1.203381273715914,
+   "hit_rate": 0.3333333333333333,
+   "mean_p": 0.200563545619319,
+   "brier": 0.1924783526721412,
+   "logloss": 0.5502566921247746
+  },
+  "8": {
+   "n": 6,
+   "won": 2,
+   "expected_wins": 0.5307697000382873,
+   "hit_rate": 0.3333333333333333,
+   "mean_p": 0.08846161667304787,
+   "brier": 0.27783360749766295,
+   "logloss": 0.8509463956376141
+  }
  },
  "legs": {
-  "n": 0,
-  "won": 0,
-  "expected": 0
+  "n": 96,
+  "won": 83,
+  "expected": 71.29796
  },
  "parlays": [
   {
    "game_id": 2026020443,
    "game": "MIN@ANA",
-   "state": "FUT",
+   "state": "OFF",
    "size": 3,
    "pick": "A",
    "family": "3E Game script",
@@ -35,32 +83,32 @@
    "pLower": 0.46756454504853584,
    "pIndep": 0.5010824023839999,
    "breakEven": 114,
-   "status": "PENDING",
+   "status": "WON",
    "legs": [
     {
      "text": "J. Brodin 1+ blocked shot",
      "p": 0.8525,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 6
     },
     {
      "text": "C. Gauthier 2+ SOG",
      "p": 0.80592,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 3
     },
     {
      "text": "ANA +1.5 puck line",
      "p": 0.72734,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": -1
     }
    ]
   },
   {
    "game_id": 2026020443,
    "game": "MIN@ANA",
-   "state": "FUT",
+   "state": "OFF",
    "size": 3,
    "pick": "B",
    "family": "3D Cross-team scenario",
@@ -68,32 +116,32 @@
    "pLower": 0.5344536098849942,
    "pIndep": 0.5600591750495999,
    "breakEven": -115,
-   "status": "PENDING",
+   "status": "WON",
    "legs": [
     {
      "text": "J. Brodin 1+ blocked shot",
      "p": 0.8525,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 6
     },
     {
      "text": "C. Gauthier 2+ SOG",
      "p": 0.80592,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 3
     },
     {
      "text": "J. Spurgeon 1+ blocked shot",
      "p": 0.80874,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 2
     }
    ]
   },
   {
    "game_id": 2026020443,
    "game": "MIN@ANA",
-   "state": "FUT",
+   "state": "OFF",
    "size": 3,
    "pick": "C",
    "family": "3B Team offensive scenario",
@@ -101,32 +149,32 @@
    "pLower": 0.4212497219347661,
    "pIndep": 0.44611038073324805,
    "breakEven": 137,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "M. Boldy 2+ SOG",
      "p": 0.7895,
-     "result": "PENDING",
-     "value": null
+     "result": "LOST",
+     "value": 1
     },
     {
      "text": "J. Eriksson Ek 2+ SOG",
      "p": 0.76878,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 3
     },
     {
      "text": "K. Kaprizov 2+ SOG",
      "p": 0.73666,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 5
     }
    ]
   },
   {
    "game_id": 2026020443,
    "game": "MIN@ANA",
-   "state": "FUT",
+   "state": "OFF",
    "size": 5,
    "pick": "A",
    "family": "5A Five-on-five offensive environment",
@@ -134,44 +182,44 @@
    "pLower": 0.22879209772814033,
    "pIndep": 0.19958302880133763,
    "breakEven": 337,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "M. Boldy 2+ SOG",
      "p": 0.7895,
-     "result": "PENDING",
-     "value": null
+     "result": "LOST",
+     "value": 1
     },
     {
      "text": "J. Eriksson Ek 2+ SOG",
      "p": 0.76878,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 3
     },
     {
      "text": "K. Kaprizov 2+ SOG",
      "p": 0.73666,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 5
     },
     {
      "text": "K. Kaprizov 1+ point",
      "p": 0.676,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 1
     },
     {
      "text": "M. Boldy 1+ point",
      "p": 0.66492,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 2
     }
    ]
   },
   {
    "game_id": 2026020443,
    "game": "MIN@ANA",
-   "state": "FUT",
+   "state": "OFF",
    "size": 5,
    "pick": "B",
    "family": "5F Game script",
@@ -179,44 +227,44 @@
    "pLower": 0.306171997284063,
    "pIndep": 0.3266473484505935,
    "breakEven": 227,
-   "status": "PENDING",
+   "status": "WON",
    "legs": [
     {
      "text": "J. Brodin 1+ blocked shot",
      "p": 0.8525,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 6
     },
     {
      "text": "C. Gauthier 2+ SOG",
      "p": 0.80592,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 3
     },
     {
      "text": "J. Spurgeon 1+ blocked shot",
      "p": 0.80874,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 2
     },
     {
      "text": "S. Solberg 1+ blocked shot",
      "p": 0.79868,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 1
     },
     {
      "text": "ANA +1.5 puck line",
      "p": 0.72734,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": -1
     }
    ]
   },
   {
    "game_id": 2026020443,
    "game": "MIN@ANA",
-   "state": "FUT",
+   "state": "OFF",
    "size": 5,
    "pick": "C",
    "family": "5A Five-on-five offensive environment",
@@ -224,44 +272,44 @@
    "pLower": 0.1998120977281403,
    "pIndep": 0.15000159265211863,
    "breakEven": 400,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "M. Boldy 2+ SOG",
      "p": 0.7895,
-     "result": "PENDING",
-     "value": null
+     "result": "LOST",
+     "value": 1
     },
     {
      "text": "J. Eriksson Ek 2+ SOG",
      "p": 0.76878,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 3
     },
     {
      "text": "M. Boldy 1+ point",
      "p": 0.66492,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 2
     },
     {
      "text": "K. Kaprizov 1+ point",
      "p": 0.676,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 1
     },
     {
      "text": "J. Eriksson Ek 1+ point",
      "p": 0.54938,
-     "result": "PENDING",
-     "value": null
+     "result": "LOST",
+     "value": 0
     }
    ]
   },
   {
    "game_id": 2026020443,
    "game": "MIN@ANA",
-   "state": "FUT",
+   "state": "OFF",
    "size": 8,
    "pick": "A",
    "family": "8D Multi-line production",
@@ -269,62 +317,62 @@
    "pLower": 0.10685910383622854,
    "pIndep": 0.1184785628106835,
    "breakEven": 836,
-   "status": "PENDING",
+   "status": "WON",
    "legs": [
     {
      "text": "J. Spurgeon 1+ blocked shot",
      "p": 0.80874,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 2
     },
     {
      "text": "S. Solberg 1+ blocked shot",
      "p": 0.79868,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 1
     },
     {
      "text": "B. Faber 1+ blocked shot",
      "p": 0.79324,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 2
     },
     {
      "text": "J. LaCombe 1+ blocked shot",
      "p": 0.7835,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 3
     },
     {
      "text": "M. Kiersted 1+ blocked shot",
      "p": 0.7751,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 2
     },
     {
      "text": "P. Mintyukov 1+ blocked shot",
      "p": 0.7687,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 2
     },
     {
      "text": "D. Helleson 1+ blocked shot",
      "p": 0.72988,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 1
     },
     {
      "text": "K. Kaprizov 1+ point",
      "p": 0.676,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 1
     }
    ]
   },
   {
    "game_id": 2026020443,
    "game": "MIN@ANA",
-   "state": "FUT",
+   "state": "OFF",
    "size": 8,
    "pick": "B",
    "family": "8D Multi-line production",
@@ -332,62 +380,62 @@
    "pLower": 0.10533910383622855,
    "pIndep": 0.11733703161069403,
    "breakEven": 849,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "S. Solberg 1+ blocked shot",
      "p": 0.79868,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 1
     },
     {
      "text": "B. Faber 1+ blocked shot",
      "p": 0.79324,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 2
     },
     {
      "text": "J. LaCombe 1+ blocked shot",
      "p": 0.7835,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 3
     },
     {
      "text": "M. Kiersted 1+ blocked shot",
      "p": 0.7751,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 2
     },
     {
      "text": "P. Mintyukov 1+ blocked shot",
      "p": 0.7687,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 2
     },
     {
      "text": "K. Kaprizov 2+ SOG",
      "p": 0.73666,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 5
     },
     {
      "text": "I. Moore 1+ blocked shot",
      "p": 0.73688,
-     "result": "PENDING",
-     "value": null
+     "result": "LOST",
+     "value": 0
     },
     {
      "text": "D. Helleson 1+ blocked shot",
      "p": 0.72988,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 1
     }
    ]
   },
   {
    "game_id": 2026020443,
    "game": "MIN@ANA",
-   "state": "FUT",
+   "state": "OFF",
    "size": 8,
    "pick": "C",
    "family": "8G Game script",
@@ -395,62 +443,62 @@
    "pLower": 0.10657910383622855,
    "pIndep": 0.07302073641383634,
    "breakEven": 838,
-   "status": "PENDING",
+   "status": "WON",
    "legs": [
     {
      "text": "B. Faber 1+ blocked shot",
      "p": 0.79324,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 2
     },
     {
      "text": "J. LaCombe 1+ blocked shot",
      "p": 0.7835,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 3
     },
     {
      "text": "M. Kiersted 1+ blocked shot",
      "p": 0.7751,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 2
     },
     {
      "text": "P. Mintyukov 1+ blocked shot",
      "p": 0.7687,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 2
     },
     {
      "text": "MIN +1.5 puck line",
      "p": 0.68736,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 1
     },
     {
      "text": "MIN team total over 2.5",
      "p": 0.58562,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 5
     },
     {
      "text": "M. Boldy 1+ point",
      "p": 0.66492,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 2
     },
     {
      "text": "D. Helleson 1+ blocked shot",
      "p": 0.72988,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 1
     }
    ]
   },
   {
    "game_id": 2026020444,
    "game": "VGK@LAK",
-   "state": "FUT",
+   "state": "OFF",
    "size": 3,
    "pick": "A",
    "family": "3E Game script",
@@ -458,32 +506,32 @@
    "pLower": 0.45912454504853584,
    "pIndep": 0.5017684957152,
    "breakEven": 118,
-   "status": "PENDING",
+   "status": "WON",
    "legs": [
     {
      "text": "B. Clarke 1+ blocked shot",
      "p": 0.83716,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 2
     },
     {
      "text": "M. Anderson 1+ blocked shot",
      "p": 0.83086,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 1
     },
     {
      "text": "LAK +1.5 puck line",
      "p": 0.71504,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 1
     }
    ]
   },
   {
    "game_id": 2026020444,
    "game": "VGK@LAK",
-   "state": "FUT",
+   "state": "OFF",
    "size": 3,
    "pick": "B",
    "family": "3D Cross-team scenario",
@@ -491,32 +539,32 @@
    "pLower": 0.5406336098849942,
    "pIndep": 0.5680083763603201,
    "breakEven": -118,
-   "status": "PENDING",
+   "status": "WON",
    "legs": [
     {
      "text": "B. Clarke 1+ blocked shot",
      "p": 0.83716,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 2
     },
     {
      "text": "M. Anderson 1+ blocked shot",
      "p": 0.83086,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 1
     },
     {
      "text": "B. McNabb 1+ blocked shot",
      "p": 0.82142,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 2
     }
    ]
   },
   {
    "game_id": 2026020444,
    "game": "VGK@LAK",
-   "state": "FUT",
+   "state": "OFF",
    "size": 3,
    "pick": "C",
    "family": "3A Shot-volume structure",
@@ -524,32 +572,32 @@
    "pLower": 0.38180972193476614,
    "pIndep": 0.4077505082437601,
    "breakEven": 162,
-   "status": "PENDING",
+   "status": "WON",
    "legs": [
     {
      "text": "J. Eichel 2+ SOG",
      "p": 0.755,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 4
     },
     {
      "text": "A. Panarin 2+ SOG",
      "p": 0.73598,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 2
     },
     {
      "text": "A. Laferriere 2+ SOG",
      "p": 0.73594,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 7
     }
    ]
   },
   {
    "game_id": 2026020444,
    "game": "VGK@LAK",
-   "state": "FUT",
+   "state": "OFF",
    "size": 5,
    "pick": "A",
    "family": "5A Five-on-five offensive environment",
@@ -557,44 +605,44 @@
    "pLower": 0.1760520977281403,
    "pIndep": 0.15399807274664687,
    "breakEven": 468,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "J. Eichel 2+ SOG",
      "p": 0.755,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 4
     },
     {
      "text": "J. Eichel 1+ point",
      "p": 0.71008,
-     "result": "PENDING",
-     "value": null
+     "result": "LOST",
+     "value": 0
     },
     {
      "text": "M. Marner 1+ point",
      "p": 0.65564,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 1
     },
     {
      "text": "M. Marner 2+ SOG",
      "p": 0.6527,
-     "result": "PENDING",
-     "value": null
+     "result": "LOST",
+     "value": 1
     },
     {
      "text": "T. Hertl 2+ SOG",
      "p": 0.67526,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 3
     }
    ]
   },
   {
    "game_id": 2026020444,
    "game": "VGK@LAK",
-   "state": "FUT",
+   "state": "OFF",
    "size": 5,
    "pick": "B",
    "family": "5A Five-on-five offensive environment",
@@ -602,44 +650,44 @@
    "pLower": 0.17097309306170375,
    "pIndep": 0.14425856449036425,
    "breakEven": 485,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "A. Panarin 2+ SOG",
      "p": 0.73598,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 2
     },
     {
      "text": "A. Laferriere 2+ SOG",
      "p": 0.73594,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 7
     },
     {
      "text": "A. Panarin 1+ point",
      "p": 0.6911,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 1
     },
     {
      "text": "A. Kempe 2+ SOG",
      "p": 0.68306,
-     "result": "PENDING",
-     "value": null
+     "result": "LOST",
+     "value": 1
     },
     {
      "text": "A. Kempe 1+ point",
      "p": 0.54588,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 1
     }
    ]
   },
   {
    "game_id": 2026020444,
    "game": "VGK@LAK",
-   "state": "FUT",
+   "state": "OFF",
    "size": 5,
    "pick": "C",
    "family": "5F Game script",
@@ -647,44 +695,44 @@
    "pLower": 0.31313199728406305,
    "pIndep": 0.228892666574853,
    "breakEven": 219,
-   "status": "PENDING",
+   "status": "WON",
    "legs": [
     {
      "text": "B. Clarke 1+ blocked shot",
      "p": 0.83716,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 2
     },
     {
      "text": "M. Anderson 1+ blocked shot",
      "p": 0.83086,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 1
     },
     {
      "text": "LAK +1.5 puck line",
      "p": 0.71504,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 1
     },
     {
      "text": "LAK team total over 2.5",
      "p": 0.65564,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 4
     },
     {
      "text": "A. Panarin 1+ point",
      "p": 0.6911,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 1
     }
    ]
   },
   {
    "game_id": 2026020444,
    "game": "VGK@LAK",
-   "state": "FUT",
+   "state": "OFF",
    "size": 8,
    "pick": "A",
    "family": "8F Cross-team high-event scenario",
@@ -692,62 +740,62 @@
    "pLower": 0.06997910383622855,
    "pIndep": 0.06087217747562732,
    "breakEven": 1329,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "J. Eichel 2+ SOG",
      "p": 0.755,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 4
     },
     {
      "text": "J. Eichel 1+ point",
      "p": 0.71008,
-     "result": "PENDING",
-     "value": null
+     "result": "LOST",
+     "value": 0
     },
     {
      "text": "A. Panarin 2+ SOG",
      "p": 0.73598,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 2
     },
     {
      "text": "A. Laferriere 2+ SOG",
      "p": 0.73594,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 7
     },
     {
      "text": "A. Panarin 1+ point",
      "p": 0.6911,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 1
     },
     {
      "text": "M. Marner 1+ point",
      "p": 0.65564,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 1
     },
     {
      "text": "T. Hertl 2+ SOG",
      "p": 0.67526,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 3
     },
     {
      "text": "A. Kempe 2+ SOG",
      "p": 0.68306,
-     "result": "PENDING",
-     "value": null
+     "result": "LOST",
+     "value": 1
     }
    ]
   },
   {
    "game_id": 2026020444,
    "game": "VGK@LAK",
-   "state": "FUT",
+   "state": "OFF",
    "size": 8,
    "pick": "B",
    "family": "8G Game script",
@@ -755,62 +803,62 @@
    "pLower": 0.09090957590262269,
    "pIndep": 0.07085353730371886,
    "breakEven": 1000,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "VGK +1.5 puck line",
      "p": 0.68712,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": -1
     },
     {
      "text": "VGK team total over 2.5",
      "p": 0.63116,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 3
     },
     {
      "text": "J. Eichel 1+ point",
      "p": 0.71008,
-     "result": "PENDING",
-     "value": null
+     "result": "LOST",
+     "value": 0
     },
     {
      "text": "B. McNabb 1+ blocked shot",
      "p": 0.82142,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 2
     },
     {
      "text": "M. Marner 1+ point",
      "p": 0.65564,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 1
     },
     {
      "text": "R. Andersson 1+ blocked shot",
      "p": 0.77596,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 1
     },
     {
      "text": "J. Edmundson 1+ blocked shot",
      "p": 0.75968,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 2
     },
     {
      "text": "J. Lauzon 1+ blocked shot",
      "p": 0.7455,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 1
     }
    ]
   },
   {
    "game_id": 2026020444,
    "game": "VGK@LAK",
-   "state": "FUT",
+   "state": "OFF",
    "size": 8,
    "pick": "C",
    "family": "8D Multi-line production",
@@ -818,55 +866,55 @@
    "pLower": 0.07957910383622854,
    "pIndep": 0.09020765442372725,
    "breakEven": 1157,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "B. McNabb 1+ blocked shot",
      "p": 0.82142,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 2
     },
     {
      "text": "R. Andersson 1+ blocked shot",
      "p": 0.77596,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 1
     },
     {
      "text": "J. Edmundson 1+ blocked shot",
      "p": 0.75968,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 2
     },
     {
      "text": "J. Lauzon 1+ blocked shot",
      "p": 0.7455,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 1
     },
     {
      "text": "D. Doughty 1+ blocked shot",
      "p": 0.72682,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 3
     },
     {
      "text": "S. Theodore 1+ blocked shot",
      "p": 0.71522,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 1
     },
     {
      "text": "P. Wotherspoon 1+ blocked shot",
      "p": 0.70154,
-     "result": "PENDING",
-     "value": null
+     "result": "LOST",
+     "value": 0
     },
     {
      "text": "A. Kempe 2+ SOG",
      "p": 0.68306,
-     "result": "PENDING",
-     "value": null
+     "result": "LOST",
+     "value": 1
     }
    ]
   }

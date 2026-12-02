@@ -1,49 +1,81 @@
 {
- "audited_at": "2026-12-02T02:05:21.588751+00:00",
+ "audited_at": "2026-12-02T10:48:40.777341+00:00",
  "source": "slot-0000Z.json",
  "model_version": "v20261106-224110",
  "counts": {
-  "WON": 1,
-  "LOST": 0,
-  "PENDING": 26,
+  "WON": 3,
+  "LOST": 24,
+  "PENDING": 0,
   "VOID-REPRICE": 0
  },
  "by_size": {
   "3": {
-   "n": 1,
-   "won": 1,
-   "expected_wins": 0.56352,
-   "hit_rate": 1.0,
-   "mean_p": 0.56352,
-   "brier": 0.1905147904,
-   "logloss": 0.5735524536742957
+   "n": 9,
+   "won": 2,
+   "expected_wins": 4.57944,
+   "hit_rate": 0.2222222222222222,
+   "mean_p": 0.5088266666666666,
+   "brier": 0.23835659262222222,
+   "logloss": 0.6692017104574955
   },
-  "5": null,
-  "8": null
+  "5": {
+   "n": 9,
+   "won": 1,
+   "expected_wins": 2.28092,
+   "hit_rate": 0.1111111111111111,
+   "mean_p": 0.2534355555555556,
+   "brier": 0.10062625742222223,
+   "logloss": 0.35850921851550605
+  },
+  "8": {
+   "n": 9,
+   "won": 0,
+   "expected_wins": 0.70062,
+   "hit_rate": 0.0,
+   "mean_p": 0.07784666666666668,
+   "brier": 0.007269768755555555,
+   "logloss": 0.08174611785155829
+  }
  },
  "by_size_independence": {
   "3": {
-   "n": 1,
-   "won": 1,
-   "expected_wins": 0.561202378679488,
-   "hit_rate": 1.0,
-   "mean_p": 0.561202378679488,
-   "brier": 0.19254335247653948,
-   "logloss": 0.5776736922034982
+   "n": 9,
+   "won": 2,
+   "expected_wins": 4.556336648366032,
+   "hit_rate": 0.2222222222222222,
+   "mean_p": 0.5062596275962258,
+   "brier": 0.23791699445824144,
+   "logloss": 0.6682287955118482
   },
-  "5": null,
-  "8": null
+  "5": {
+   "n": 9,
+   "won": 1,
+   "expected_wins": 1.8771761224610484,
+   "hit_rate": 0.1111111111111111,
+   "mean_p": 0.20857512471789427,
+   "brier": 0.09417735432908862,
+   "logloss": 0.3309904656047775
+  },
+  "8": {
+   "n": 9,
+   "won": 0,
+   "expected_wins": 0.44889127305665344,
+   "hit_rate": 0.0,
+   "mean_p": 0.04987680811740594,
+   "brier": 0.003187326922410368,
+   "logloss": 0.0515548579117591
+  }
  },
  "legs": {
-  "n": 51,
-  "won": 51,
-  "expected": 37.14532
+  "n": 138,
+  "won": 87,
+  "expected": 98.39448
  },
  "parlays": [
   {
    "game_id": 2026020436,
    "game": "CGY@DET",
-   "state": "LIVE",
+   "state": "OFF",
    "size": 3,
    "pick": "A",
    "family": "3E Game script",
@@ -51,32 +83,32 @@
    "pLower": 0.5021936098849943,
    "pIndep": 0.5294843732448,
    "breakEven": -101,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "M. Seider 1+ blocked shot",
      "p": 0.85776,
-     "result": "PENDING",
-     "value": 0
+     "result": "WON",
+     "value": 1
     },
     {
      "text": "Z. Whitecloud 1+ blocked shot",
      "p": 0.8232,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     },
     {
      "text": "DET +1.5 puck line",
      "p": 0.756,
-     "result": "PENDING",
-     "value": null
+     "result": "LOST",
+     "value": -2
     }
    ]
   },
   {
    "game_id": 2026020436,
    "game": "CGY@DET",
-   "state": "LIVE",
+   "state": "OFF",
    "size": 3,
    "pick": "B",
    "family": "3D Cross-team scenario",
@@ -84,13 +116,13 @@
    "pLower": 0.5507136098849943,
    "pIndep": 0.57798266184,
    "breakEven": -123,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "M. Seider 1+ blocked shot",
      "p": 0.85776,
-     "result": "PENDING",
-     "value": 0
+     "result": "WON",
+     "value": 1
     },
     {
      "text": "B. Chiarot 1+ blocked shot",
@@ -101,7 +133,7 @@
     {
      "text": "Z. Whitecloud 1+ blocked shot",
      "p": 0.8232,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     }
    ]
@@ -109,7 +141,7 @@
   {
    "game_id": 2026020436,
    "game": "CGY@DET",
-   "state": "LIVE",
+   "state": "OFF",
    "size": 3,
    "pick": "C",
    "family": "3A Shot-volume structure",
@@ -117,24 +149,24 @@
    "pLower": 0.3869497219347661,
    "pIndep": 0.41066916639126405,
    "breakEven": 158,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "A. DeBrincat 2+ SOG",
      "p": 0.80824,
      "result": "WON",
-     "value": 2
+     "value": 5
     },
     {
      "text": "V. Arvidsson 2+ SOG",
      "p": 0.73694,
      "result": "WON",
-     "value": 2
+     "value": 3
     },
     {
      "text": "L. Raymond 2+ SOG",
      "p": 0.68364,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 1
     }
    ]
@@ -142,7 +174,7 @@
   {
    "game_id": 2026020436,
    "game": "CGY@DET",
-   "state": "LIVE",
+   "state": "OFF",
    "size": 5,
    "pick": "A",
    "family": "5A Five-on-five offensive environment",
@@ -150,30 +182,30 @@
    "pLower": 0.1757320977281403,
    "pIndep": 0.14663317034145998,
    "breakEven": 469,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "A. DeBrincat 2+ SOG",
      "p": 0.80824,
      "result": "WON",
-     "value": 2
+     "value": 5
     },
     {
      "text": "V. Arvidsson 2+ SOG",
      "p": 0.73694,
      "result": "WON",
-     "value": 2
+     "value": 3
     },
     {
      "text": "L. Raymond 2+ SOG",
      "p": 0.68364,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 1
     },
     {
      "text": "L. Raymond 1+ point",
      "p": 0.60468,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     },
     {
@@ -187,7 +219,7 @@
   {
    "game_id": 2026020436,
    "game": "CGY@DET",
-   "state": "LIVE",
+   "state": "OFF",
    "size": 5,
    "pick": "B",
    "family": "5F Game script",
@@ -195,13 +227,13 @@
    "pLower": 0.328411997284063,
    "pIndep": 0.35156892440629484,
    "breakEven": 204,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "M. Seider 1+ blocked shot",
      "p": 0.85776,
-     "result": "PENDING",
-     "value": 0
+     "result": "WON",
+     "value": 1
     },
     {
      "text": "B. Chiarot 1+ blocked shot",
@@ -212,27 +244,27 @@
     {
      "text": "Z. Whitecloud 1+ blocked shot",
      "p": 0.8232,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     },
     {
      "text": "A. DeBrincat 2+ SOG",
      "p": 0.80824,
      "result": "WON",
-     "value": 2
+     "value": 5
     },
     {
      "text": "DET +1.5 puck line",
      "p": 0.756,
-     "result": "PENDING",
-     "value": null
+     "result": "LOST",
+     "value": -2
     }
    ]
   },
   {
    "game_id": 2026020436,
    "game": "CGY@DET",
-   "state": "LIVE",
+   "state": "OFF",
    "size": 5,
    "pick": "C",
    "family": "5A Five-on-five offensive environment",
@@ -240,24 +272,24 @@
    "pLower": 0.14405309306170375,
    "pIndep": 0.10008117866258173,
    "breakEven": 594,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "V. Arvidsson 2+ SOG",
      "p": 0.73694,
      "result": "WON",
-     "value": 2
+     "value": 3
     },
     {
      "text": "L. Raymond 2+ SOG",
      "p": 0.68364,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 1
     },
     {
      "text": "L. Raymond 1+ point",
      "p": 0.60468,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     },
     {
@@ -269,7 +301,7 @@
     {
      "text": "M. Seider 1+ point",
      "p": 0.54516,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     }
    ]
@@ -277,7 +309,7 @@
   {
    "game_id": 2026020436,
    "game": "CGY@DET",
-   "state": "LIVE",
+   "state": "OFF",
    "size": 8,
    "pick": "A",
    "family": "8G Game script",
@@ -285,7 +317,7 @@
    "pLower": 0.10383910383622855,
    "pIndep": 0.05941450606618844,
    "breakEven": 863,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "B. Chiarot 1+ blocked shot",
@@ -296,37 +328,37 @@
     {
      "text": "DET +1.5 puck line",
      "p": 0.756,
-     "result": "PENDING",
-     "value": null
+     "result": "LOST",
+     "value": -2
     },
     {
      "text": "DET team total over 2.5",
      "p": 0.62926,
-     "result": "PENDING",
-     "value": null
+     "result": "LOST",
+     "value": 1
     },
     {
      "text": "Y. Kuznetsov 1+ blocked shot",
      "p": 0.75558,
      "result": "WON",
-     "value": 1
+     "value": 2
     },
     {
      "text": "J. Faulk 1+ blocked shot",
      "p": 0.75954,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     },
     {
      "text": "L. Raymond 1+ point",
      "p": 0.60468,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     },
     {
      "text": "J. Middleton 1+ blocked shot",
      "p": 0.74632,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     },
     {
@@ -340,7 +372,7 @@
   {
    "game_id": 2026020436,
    "game": "CGY@DET",
-   "state": "LIVE",
+   "state": "OFF",
    "size": 8,
    "pick": "B",
    "family": "8D Multi-line production",
@@ -348,24 +380,24 @@
    "pLower": 0.05387910383622854,
    "pIndep": 0.06588125303674694,
    "breakEven": 1756,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "J. Faulk 1+ blocked shot",
      "p": 0.75954,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     },
     {
      "text": "Y. Kuznetsov 1+ blocked shot",
      "p": 0.75558,
      "result": "WON",
-     "value": 1
+     "value": 2
     },
     {
      "text": "J. Middleton 1+ blocked shot",
      "p": 0.74632,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     },
     {
@@ -383,14 +415,14 @@
     {
      "text": "A. Johansson 1+ blocked shot",
      "p": 0.68198,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     },
     {
      "text": "M. Coronato 2+ SOG",
      "p": 0.66558,
-     "result": "PENDING",
-     "value": 1
+     "result": "WON",
+     "value": 2
     },
     {
      "text": "A. Englund 1+ blocked shot",
@@ -403,7 +435,7 @@
   {
    "game_id": 2026020436,
    "game": "CGY@DET",
-   "state": "LIVE",
+   "state": "OFF",
    "size": 8,
    "pick": "C",
    "family": "8D Multi-line production",
@@ -411,24 +443,24 @@
    "pLower": 0.05349910383622855,
    "pIndep": 0.06545259112698035,
    "breakEven": 1769,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "J. Faulk 1+ blocked shot",
      "p": 0.75954,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     },
     {
      "text": "Y. Kuznetsov 1+ blocked shot",
      "p": 0.75558,
      "result": "WON",
-     "value": 1
+     "value": 2
     },
     {
      "text": "J. Middleton 1+ blocked shot",
      "p": 0.74632,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     },
     {
@@ -446,14 +478,14 @@
     {
      "text": "A. Johansson 1+ blocked shot",
      "p": 0.68198,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     },
     {
      "text": "M. Coronato 2+ SOG",
      "p": 0.66558,
-     "result": "PENDING",
-     "value": 1
+     "result": "WON",
+     "value": 2
     },
     {
      "text": "Z. Parekh 1+ blocked shot",
@@ -466,7 +498,7 @@
   {
    "game_id": 2026020438,
    "game": "FLA@NYI",
-   "state": "LIVE",
+   "state": "OFF",
    "size": 3,
    "pick": "A",
    "family": "3E Game script",
@@ -474,7 +506,7 @@
    "pLower": 0.5237536098849942,
    "pIndep": 0.544604662331184,
    "breakEven": -110,
-   "status": "PENDING",
+   "status": "WON",
    "legs": [
     {
      "text": "B. Tkachuk 2+ SOG",
@@ -491,15 +523,15 @@
     {
      "text": "FLA +1.5 puck line",
      "p": 0.77138,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 3
     }
    ]
   },
   {
    "game_id": 2026020438,
    "game": "FLA@NYI",
-   "state": "LIVE",
+   "state": "OFF",
    "size": 3,
    "pick": "B",
    "family": "3D Cross-team scenario",
@@ -532,7 +564,7 @@
   {
    "game_id": 2026020438,
    "game": "FLA@NYI",
-   "state": "LIVE",
+   "state": "OFF",
    "size": 3,
    "pick": "C",
    "family": "3E Game script",
@@ -540,7 +572,7 @@
    "pLower": 0.44526454504853585,
    "pIndep": 0.482468478558144,
    "breakEven": 125,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "M. Schaefer 1+ blocked shot",
@@ -551,21 +583,21 @@
     {
      "text": "L. Stanley 1+ blocked shot",
      "p": 0.77908,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     },
     {
      "text": "FLA +1.5 puck line",
      "p": 0.77138,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 3
     }
    ]
   },
   {
    "game_id": 2026020438,
    "game": "FLA@NYI",
-   "state": "LIVE",
+   "state": "OFF",
    "size": 5,
    "pick": "A",
    "family": "5F Game script",
@@ -573,7 +605,7 @@
    "pLower": 0.343951997284063,
    "pIndep": 0.3067914421088534,
    "breakEven": 191,
-   "status": "PENDING",
+   "status": "WON",
    "legs": [
     {
      "text": "B. Tkachuk 2+ SOG",
@@ -584,14 +616,14 @@
     {
      "text": "FLA +1.5 puck line",
      "p": 0.77138,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 3
     },
     {
      "text": "FLA team total over 2.5",
      "p": 0.70498,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 6
     },
     {
      "text": "A. Pelech 1+ blocked shot",
@@ -610,7 +642,7 @@
   {
    "game_id": 2026020438,
    "game": "FLA@NYI",
-   "state": "LIVE",
+   "state": "OFF",
    "size": 5,
    "pick": "B",
    "family": "5F Game script",
@@ -618,25 +650,25 @@
    "pLower": 0.23339209772814032,
    "pIndep": 0.1958050938744265,
    "breakEven": 328,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "L. Stanley 1+ blocked shot",
      "p": 0.77908,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     },
     {
      "text": "FLA team total over 2.5",
      "p": 0.70498,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 6
     },
     {
      "text": "Game total over 5.5",
      "p": 0.63888,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 9
     },
     {
      "text": "M. Tkachuk 2+ SOG",
@@ -647,7 +679,7 @@
     {
      "text": "M. Schaefer 2+ SOG",
      "p": 0.7518,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 1
     }
    ]
@@ -655,7 +687,7 @@
   {
    "game_id": 2026020438,
    "game": "FLA@NYI",
-   "state": "LIVE",
+   "state": "OFF",
    "size": 5,
    "pick": "C",
    "family": "5F Game script",
@@ -663,19 +695,19 @@
    "pLower": 0.23211209772814032,
    "pIndep": 0.15322675522338314,
    "breakEven": 331,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "FLA team total over 2.5",
      "p": 0.70498,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 6
     },
     {
      "text": "Game total over 5.5",
      "p": 0.63888,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 9
     },
     {
      "text": "M. Tkachuk 2+ SOG",
@@ -686,13 +718,13 @@
     {
      "text": "M. Tkachuk 1+ point",
      "p": 0.62254,
-     "result": "PENDING",
-     "value": 0
+     "result": "WON",
+     "value": 1
     },
     {
      "text": "M. Schaefer 2+ SOG",
      "p": 0.7518,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 1
     }
    ]
@@ -700,7 +732,7 @@
   {
    "game_id": 2026020438,
    "game": "FLA@NYI",
-   "state": "LIVE",
+   "state": "OFF",
    "size": 8,
    "pick": "A",
    "family": "8G Game script",
@@ -708,18 +740,18 @@
    "pLower": 0.08989910383622855,
    "pIndep": 0.05445185794296088,
    "breakEven": 1012,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "L. Stanley 1+ blocked shot",
      "p": 0.77908,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     },
     {
      "text": "M. Schaefer 2+ SOG",
      "p": 0.7518,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 1
     },
     {
@@ -731,39 +763,39 @@
     {
      "text": "B. Horvat 2+ SOG",
      "p": 0.7413,
-     "result": "PENDING",
-     "value": 0
+     "result": "LOST",
+     "value": 1
     },
     {
      "text": "S. Jones 1+ blocked shot",
      "p": 0.7348,
-     "result": "PENDING",
-     "value": 0
+     "result": "WON",
+     "value": 1
     },
     {
      "text": "Game total over 5.5",
      "p": 0.63888,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 9
     },
     {
      "text": "NYI team total over 2.5",
      "p": 0.5884,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 3
     },
     {
      "text": "B. Horvat 1+ point",
      "p": 0.60504,
-     "result": "PENDING",
-     "value": 0
+     "result": "WON",
+     "value": 1
     }
    ]
   },
   {
    "game_id": 2026020438,
    "game": "FLA@NYI",
-   "state": "LIVE",
+   "state": "OFF",
    "size": 8,
    "pick": "B",
    "family": "8G Game script",
@@ -771,43 +803,43 @@
    "pLower": 0.08045910383622855,
    "pIndep": 0.030346051534530804,
    "breakEven": 1143,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "B. Horvat 2+ SOG",
      "p": 0.7413,
-     "result": "PENDING",
-     "value": 0
+     "result": "LOST",
+     "value": 1
     },
     {
      "text": "S. Jones 1+ blocked shot",
      "p": 0.7348,
-     "result": "PENDING",
-     "value": 0
+     "result": "WON",
+     "value": 1
     },
     {
      "text": "S. Reinhart 2+ SOG",
      "p": 0.72976,
-     "result": "PENDING",
-     "value": 1
+     "result": "WON",
+     "value": 2
     },
     {
      "text": "B. Horvat 1+ point",
      "p": 0.60504,
-     "result": "PENDING",
-     "value": 0
+     "result": "WON",
+     "value": 1
     },
     {
      "text": "NYI team total over 2.5",
      "p": 0.5884,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 3
     },
     {
      "text": "NYI +1.5 puck line",
      "p": 0.61908,
-     "result": "PENDING",
-     "value": null
+     "result": "LOST",
+     "value": -3
     },
     {
      "text": "M. Barzal 1+ point",
@@ -818,7 +850,7 @@
     {
      "text": "M. Schaefer 1+ point",
      "p": 0.57298,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     }
    ]
@@ -826,7 +858,7 @@
   {
    "game_id": 2026020438,
    "game": "FLA@NYI",
-   "state": "LIVE",
+   "state": "OFF",
    "size": 8,
    "pick": "C",
    "family": "8G Game script",
@@ -834,43 +866,43 @@
    "pLower": 0.07665910383622855,
    "pIndep": 0.037512076907215364,
    "breakEven": 1204,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "B. Horvat 2+ SOG",
      "p": 0.7413,
-     "result": "PENDING",
-     "value": 0
+     "result": "LOST",
+     "value": 1
     },
     {
      "text": "S. Jones 1+ blocked shot",
      "p": 0.7348,
-     "result": "PENDING",
-     "value": 0
+     "result": "WON",
+     "value": 1
     },
     {
      "text": "S. Reinhart 2+ SOG",
      "p": 0.72976,
-     "result": "PENDING",
-     "value": 1
+     "result": "WON",
+     "value": 2
     },
     {
      "text": "B. Horvat 1+ point",
      "p": 0.60504,
-     "result": "PENDING",
-     "value": 0
+     "result": "WON",
+     "value": 1
     },
     {
      "text": "NYI team total over 2.5",
      "p": 0.5884,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 3
     },
     {
      "text": "NYI +1.5 puck line",
      "p": 0.61908,
-     "result": "PENDING",
-     "value": null
+     "result": "LOST",
+     "value": -3
     },
     {
      "text": "M. Barzal 1+ point",
@@ -889,7 +921,7 @@
   {
    "game_id": 2026020439,
    "game": "VAN@WSH",
-   "state": "LIVE",
+   "state": "OFF",
    "size": 3,
    "pick": "A",
    "family": "3E Game script",
@@ -897,24 +929,24 @@
    "pLower": 0.5338336098849943,
    "pIndep": 0.560966733160704,
    "breakEven": -115,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "WSH +1.5 puck line",
      "p": 0.8313,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 3
     },
     {
      "text": "F. Hronek 1+ blocked shot",
      "p": 0.82246,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     },
     {
      "text": "M. Feh\u00e9rv\u00e1ry 1+ blocked shot",
      "p": 0.81398,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     }
    ]
@@ -922,7 +954,7 @@
   {
    "game_id": 2026020439,
    "game": "VAN@WSH",
-   "state": "LIVE",
+   "state": "OFF",
    "size": 3,
    "pick": "B",
    "family": "3D Cross-team scenario",
@@ -930,32 +962,32 @@
    "pLower": 0.5058936098849942,
    "pIndep": 0.533008801012992,
    "breakEven": -102,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "F. Hronek 1+ blocked shot",
      "p": 0.82246,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     },
     {
      "text": "M. Feh\u00e9rv\u00e1ry 1+ blocked shot",
      "p": 0.81398,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     },
     {
      "text": "M. Roy 1+ blocked shot",
      "p": 0.78846,
      "result": "WON",
-     "value": 1
+     "value": 2
     }
    ]
   },
   {
    "game_id": 2026020439,
    "game": "VAN@WSH",
-   "state": "LIVE",
+   "state": "OFF",
    "size": 3,
    "pick": "C",
    "family": "3A Shot-volume structure",
@@ -963,12 +995,12 @@
    "pLower": 0.33678656811704966,
    "pIndep": 0.355949393147456,
    "breakEven": 197,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "J. Chychrun 2+ SOG",
      "p": 0.74722,
-     "result": "PENDING",
+     "result": "VOID",
      "value": null
     },
     {
@@ -980,7 +1012,7 @@
     {
      "text": "A. Tuch 2+ SOG",
      "p": 0.68596,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     }
    ]
@@ -988,7 +1020,7 @@
   {
    "game_id": 2026020439,
    "game": "VAN@WSH",
-   "state": "LIVE",
+   "state": "OFF",
    "size": 5,
    "pick": "A",
    "family": "5A Five-on-five offensive environment",
@@ -996,12 +1028,12 @@
    "pLower": 0.13807309306170373,
    "pIndep": 0.14874240277916775,
    "breakEven": 624,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "J. Chychrun 2+ SOG",
      "p": 0.74722,
-     "result": "PENDING",
+     "result": "VOID",
      "value": null
     },
     {
@@ -1013,7 +1045,7 @@
     {
      "text": "A. Tuch 2+ SOG",
      "p": 0.68596,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     },
     {
@@ -1025,7 +1057,7 @@
     {
      "text": "P. Dubois 2+ SOG",
      "p": 0.62734,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 1
     }
    ]
@@ -1033,7 +1065,7 @@
   {
    "game_id": 2026020439,
    "game": "VAN@WSH",
-   "state": "LIVE",
+   "state": "OFF",
    "size": 5,
    "pick": "B",
    "family": "5F Game script",
@@ -1041,44 +1073,44 @@
    "pLower": 0.34309199728406303,
    "pIndep": 0.3252100026422781,
    "breakEven": 191,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "WSH +1.5 puck line",
      "p": 0.8313,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 3
     },
     {
      "text": "WSH team total over 2.5",
      "p": 0.733,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 3
     },
     {
      "text": "F. Hronek 1+ blocked shot",
      "p": 0.82246,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     },
     {
      "text": "M. Feh\u00e9rv\u00e1ry 1+ blocked shot",
      "p": 0.81398,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     },
     {
      "text": "M. Roy 1+ blocked shot",
      "p": 0.78846,
      "result": "WON",
-     "value": 1
+     "value": 2
     }
    ]
   },
   {
    "game_id": 2026020439,
    "game": "VAN@WSH",
-   "state": "LIVE",
+   "state": "OFF",
    "size": 5,
    "pick": "C",
    "family": "5D High-tempo matchup",
@@ -1086,12 +1118,12 @@
    "pLower": 0.13593309306170373,
    "pIndep": 0.14911715242260296,
    "breakEven": 636,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "J. Chychrun 2+ SOG",
      "p": 0.74722,
-     "result": "PENDING",
+     "result": "VOID",
      "value": null
     },
     {
@@ -1103,7 +1135,7 @@
     {
      "text": "A. Tuch 2+ SOG",
      "p": 0.68596,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     },
     {
@@ -1116,14 +1148,14 @@
      "text": "J. DeBrusk 2+ SOG",
      "p": 0.62802,
      "result": "WON",
-     "value": 2
+     "value": 5
     }
    ]
   },
   {
    "game_id": 2026020439,
    "game": "VAN@WSH",
-   "state": "LIVE",
+   "state": "OFF",
    "size": 8,
    "pick": "A",
    "family": "8G Game script",
@@ -1131,25 +1163,25 @@
    "pLower": 0.10587910383622855,
    "pIndep": 0.10351968289833928,
    "breakEven": 844,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "WSH +1.5 puck line",
      "p": 0.8313,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 3
     },
     {
      "text": "WSH team total over 2.5",
      "p": 0.733,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 3
     },
     {
      "text": "M. Roy 1+ blocked shot",
      "p": 0.78846,
      "result": "WON",
-     "value": 1
+     "value": 2
     },
     {
      "text": "T. Liljegren 1+ blocked shot",
@@ -1160,33 +1192,33 @@
     {
      "text": "J. Oleksiak 1+ blocked shot",
      "p": 0.7602,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     },
     {
      "text": "Z. Buium 1+ blocked shot",
      "p": 0.7526,
-     "result": "PENDING",
+     "result": "VOID",
      "value": null
     },
     {
      "text": "E. Pettersson 1+ blocked shot",
      "p": 0.70626,
-     "result": "PENDING",
+     "result": "VOID",
      "value": null
     },
     {
      "text": "L. Schenn 1+ blocked shot",
      "p": 0.67254,
      "result": "WON",
-     "value": 1
+     "value": 2
     }
    ]
   },
   {
    "game_id": 2026020439,
    "game": "VAN@WSH",
-   "state": "LIVE",
+   "state": "OFF",
    "size": 8,
    "pick": "B",
    "family": "8F Cross-team high-event scenario",
@@ -1194,7 +1226,7 @@
    "pLower": 0.01396315719088618,
    "pIndep": 0.016290917398530964,
    "breakEven": 7062,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "C. Hutson 2+ SOG",
@@ -1205,13 +1237,13 @@
     {
      "text": "A. Ovechkin 2+ SOG",
      "p": 0.62666,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     },
     {
      "text": "P. Dubois 2+ SOG",
      "p": 0.62734,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 1
     },
     {
@@ -1223,25 +1255,25 @@
     {
      "text": "J. Chychrun 1+ point",
      "p": 0.55342,
-     "result": "PENDING",
+     "result": "VOID",
      "value": null
     },
     {
      "text": "J. DeBrusk 2+ SOG",
      "p": 0.62802,
      "result": "WON",
-     "value": 2
+     "value": 5
     },
     {
      "text": "B. Boeser 2+ SOG",
      "p": 0.57384,
-     "result": "PENDING",
-     "value": 1
+     "result": "WON",
+     "value": 3
     },
     {
      "text": "B. Boeser 1+ point",
      "p": 0.55448,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     }
    ]
@@ -1249,7 +1281,7 @@
   {
    "game_id": 2026020439,
    "game": "VAN@WSH",
-   "state": "LIVE",
+   "state": "OFF",
    "size": 8,
    "pick": "C",
    "family": "8A Shot-dominant game",
@@ -1257,55 +1289,55 @@
    "pLower": 0.0061031571908861815,
    "pIndep": 0.016022336145160437,
    "breakEven": 16285,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "P. Dubois 2+ SOG",
      "p": 0.62734,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 1
     },
     {
      "text": "A. Ovechkin 2+ SOG",
      "p": 0.62666,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     },
     {
      "text": "J. DeBrusk 2+ SOG",
      "p": 0.62802,
      "result": "WON",
-     "value": 2
+     "value": 5
     },
     {
      "text": "A. Protas 2+ SOG",
      "p": 0.60606,
-     "result": "PENDING",
-     "value": 1
+     "result": "WON",
+     "value": 2
     },
     {
      "text": "T. Wilson 2+ SOG",
      "p": 0.59772,
-     "result": "PENDING",
-     "value": 1
+     "result": "WON",
+     "value": 2
     },
     {
      "text": "B. Jenner 2+ SOG",
      "p": 0.56278,
-     "result": "PENDING",
-     "value": 1
+     "result": "WON",
+     "value": 2
     },
     {
      "text": "D. Strome 2+ SOG",
      "p": 0.55466,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     },
     {
      "text": "B. Boeser 2+ SOG",
      "p": 0.57384,
-     "result": "PENDING",
-     "value": 1
+     "result": "WON",
+     "value": 3
     }
    ]
   }
