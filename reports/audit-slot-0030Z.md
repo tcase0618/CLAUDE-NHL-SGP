@@ -1,82 +1,82 @@
 # Parlay audit — slot-0030Z.json
-Audited 2026-12-02T10:48:42.114963+00:00 against official NHL data · model v20261106-224110
+Audited 2026-12-03T01:34:18.367515+00:00 against official NHL data · model v20261106-224110
 
-**Parlays:** 3 won · 5 lost · 0 pending · 1 void/reprice (of 9)
+**Parlays:** 0 won · 0 lost · 9 pending · 0 void/reprice (of 9)
 
 | Size | Settled | Won | Expected wins (model) | Hit rate | Mean model P | Brier joint | Brier indep |
 |---|---|---|---|---|---|---|---|
-| 3 | 3 | 1 | 1.73 | 33% | 57.6% | 0.269 | 0.271 |
-| 5 | 3 | 2 | 1.04 | 67% | 34.5% | 0.390 | 0.425 |
-| 8 | 2 | 0 | 0.17 | 0% | 8.6% | 0.007 | 0.002 |
+| 3 | 0 | – | – | – | – | – | – |
+| 5 | 0 | – | – | – | – | – | – |
+| 8 | 0 | – | – | – | – | – | – |
 
-**Settled legs:** 42/47 won vs 34.8 expected by the model.
+**Settled legs:** 2/2 won vs 1.5 expected by the model.
 
 _Small samples: a single night cannot validate or refute the model — compare against the 24,535-combination historical validation._
 
-## SJS @ NJD — SJS 2 @ NJD 5 · OFF (REG)
-**3-leg A · 3E Game script** — model 59.5% · break-even -131 → **WON**
-- ✅ J. Hughes 2+ SOG (model 85%) — actual: 4
-- ✅ NJD +1.5 puck line (model 81%) — actual: 3
-- ✅ J. Hughes 1+ point (model 77%) — actual: 1
+## TBL @ MTL — TBL 0 @ MTL 0 · LIVE
+**3-leg A · 3E Game script** — model 55.5% · break-even -112 → **PENDING**
+- ⏳ A. Carrier 1+ blocked shot (model 87%) — actual: 0
+- ⏳ N. Dobson 1+ blocked shot (model 86%) — actual: 0
+- ⏳ MTL +1.5 puck line (model 75%) — actual: n/a
 
-**3-leg B · 3D Cross-team scenario** — model 57.5% · break-even -121 → **LOST**
-- ✅ J. Hughes 2+ SOG (model 85%) — actual: 4
-- ❌ D. Nurse 1+ blocked shot (model 82%) — actual: 0
-- ✅ M. Celebrini 2+ SOG (model 82%) — actual: 5
+**3-leg B · 3D Cross-team scenario** — model 56.9% · break-even -118 → **PENDING**
+- ⏳ A. Carrier 1+ blocked shot (model 87%) — actual: 0
+- ⏳ N. Dobson 1+ blocked shot (model 86%) — actual: 0
+- ⏳ N. Kucherov 2+ SOG (model 75%) — actual: n/a
 
-**3-leg C · 3E Game script** — model 55.8% · break-even -113 → **LOST**
-- ✅ NJD +1.5 puck line (model 81%) — actual: 3
-- ✅ J. Hughes 1+ point (model 77%) — actual: 1
-- ❌ D. Nurse 1+ blocked shot (model 82%) — actual: 0
+**3-leg C · 3A Shot-volume structure** — model 40.5% · break-even +165 → **PENDING**
+- ⏳ N. Kucherov 2+ SOG (model 75%) — actual: n/a
+- ⏳ D. Larkin 2+ SOG (model 74%) — actual: 0
+- ⏳ C. Caufield 2+ SOG (model 72%) — actual: 1
 
-**5-leg A · 5F Game script** — model 43.5% · break-even +144 → **LOST**
-- ✅ NJD +1.5 puck line (model 81%) — actual: 3
-- ✅ NJD team total over 2.5 (model 73%) — actual: 5
-- ✅ J. Hughes 1+ point (model 77%) — actual: 1
-- ✅ J. Hughes 2+ SOG (model 85%) — actual: 4
-- ❌ D. Nurse 1+ blocked shot (model 82%) — actual: 0
+**5-leg A · 5D High-tempo matchup** — model 15.4% · break-even +647 → **PENDING**
+- ⏳ D. Larkin 2+ SOG (model 74%) — actual: 0
+- ⏳ C. Caufield 2+ SOG (model 72%) — actual: 1
+- ⏳ J. Guentzel 2+ SOG (model 71%) — actual: 0
+- ⏳ N. Suzuki 2+ SOG (model 65%) — actual: 1
+- ⏳ J. Carlson 2+ SOG (model 62%) — actual: 0
 
-**5-leg B · 5F Game script** — model 30.5% · break-even +281 → **WON**
-- ✅ M. Celebrini 2+ SOG (model 82%) — actual: 5
-- ✅ T. Meier 2+ SOG (model 80%) — actual: 4
-- ✅ NJD team total over 2.5 (model 73%) — actual: 5
-- ✅ NJD moneyline (model 64%) — actual: 3
-- ✅ B. Pesce 1+ blocked shot (model 79%) — actual: 2
+**5-leg B · 5F Game script** — model 35.0% · break-even +208 → **PENDING**
+- ⏳ A. Carrier 1+ blocked shot (model 87%) — actual: 0
+- ⏳ N. Dobson 1+ blocked shot (model 86%) — actual: 0
+- ⏳ L. Hutson 1+ blocked shot (model 81%) — actual: 0
+- ⏳ MTL +1.5 puck line (model 75%) — actual: n/a
+- ⏳ TBL team total under 3.5 (model 65%) — actual: n/a
 
-**5-leg C · 5F Game script** — model 29.4% · break-even +298 → **WON**
-- ✅ M. Celebrini 2+ SOG (model 82%) — actual: 5
-- ✅ T. Meier 2+ SOG (model 80%) — actual: 4
-- ✅ B. Pesce 1+ blocked shot (model 79%) — actual: 2
-- ✅ NJD team total over 2.5 (model 73%) — actual: 5
-- ✅ Game total over 5.5 (model 62%) — actual: 7
+**5-leg C · 5A Five-on-five offensive environment** — model 19.2% · break-even +482 → **PENDING**
+- ⏳ N. Kucherov 2+ SOG (model 75%) — actual: n/a
+- ⏳ N. Kucherov 1+ point (model 68%) — actual: n/a
+- ⏳ J. Guentzel 1+ point (model 67%) — actual: 0
+- ⏳ J. Guentzel 2+ SOG (model 71%) — actual: 0
+- ⏳ B. Point 1+ point (model 52%) — actual: 0
 
-**8-leg A · 8G Game script** — model 9.6% · break-even +1115 → **LOST**
-- ✅ SJS team total under 3.5 (model 68%) — actual: 2
-- ✅ NJD moneyline (model 64%) — actual: 3
-- ✅ T. Meier 2+ SOG (model 80%) — actual: 4
-- ✅ B. Pesce 1+ blocked shot (model 79%) — actual: 2
-- ✅ J. Siegenthaler 1+ blocked shot (model 76%) — actual: 4
-- ❌ L. Hughes 1+ point (model 62%) — actual: 0
-- ✅ D. Hamilton 2+ SOG (model 70%) — actual: 2
-- ✅ J. Hughes 1+ assist (model 61%) — actual: 1
+**8-leg A · 8A Shot-dominant game** — model 3.3% · break-even +4559 → **PENDING**
+- ⏳ D. Larkin 2+ SOG (model 74%) — actual: 0
+- ⏳ C. Caufield 2+ SOG (model 72%) — actual: 1
+- ⏳ J. Guentzel 2+ SOG (model 71%) — actual: 0
+- ⏳ N. Suzuki 2+ SOG (model 65%) — actual: 1
+- ⏳ J. Carlson 2+ SOG (model 62%) — actual: 0
+- ⏳ B. Point 2+ SOG (model 60%) — actual: 0
+- ⏳ J. Slafkovský 2+ SOG (model 58%) — actual: 0
+- ⏳ L. Hutson 2+ SOG (model 56%) — actual: 1
 
-**8-leg B · 8G Game script** — model 7.6% · break-even +1499 → **LOST**
-- ✅ SJS team total under 3.5 (model 68%) — actual: 2
-- ✅ NJD moneyline (model 64%) — actual: 3
-- ✅ J. Siegenthaler 1+ blocked shot (model 76%) — actual: 4
-- ✅ D. Hamilton 2+ SOG (model 70%) — actual: 2
-- ✅ M. Kesselring 1+ blocked shot (model 70%) — actual: 2
-- ❌ L. Hughes 1+ point (model 62%) — actual: 0
-- ✅ J. Hughes 1+ assist (model 61%) — actual: 1
-- ✅ L. Evangelista 2+ SOG (model 67%) — actual: 2
+**8-leg B · 8G Game script** — model 11.4% · break-even +897 → **PENDING**
+- ⏳ N. Kucherov 1+ point (model 68%) — actual: n/a
+- ⏳ TBL +1.5 puck line (model 67%) — actual: n/a
+- ⏳ TBL team total over 2.5 (model 57%) — actual: n/a
+- ⏳ J. Guentzel 1+ point (model 67%) — actual: 0
+- ⏳ L. Hutson 1+ blocked shot (model 81%) — actual: 0
+- ✅ J. Moser 1+ blocked shot (model 74%) — actual: 1
+- ⏳ R. McDonagh 1+ blocked shot (model 72%) — actual: 0
+- ⏳ J. Carlson 1+ blocked shot (model 72%) — actual: 0
 
-**8-leg C · 8D Multi-line production** — model 5.8% · break-even +2038 → **VOID-REPRICE**
-- ✅ J. Siegenthaler 1+ blocked shot (model 76%) — actual: 4
-- ✅ M. Kesselring 1+ blocked shot (model 70%) — actual: 2
-- ✅ D. Hamilton 2+ SOG (model 70%) — actual: 2
-- ⚪ S. Dickinson 1+ blocked shot (model 69%) — actual: n/a
-- ✅ N. Allan 1+ blocked shot (model 70%) — actual: 1
-- ✅ J. Hughes 3+ SOG (model 68%) — actual: 4
-- ✅ N. Hischier 2+ SOG (model 67%) — actual: 2
-- ✅ L. Evangelista 2+ SOG (model 67%) — actual: 2
+**8-leg C · 8G Game script** — model 11.0% · break-even +934 → **PENDING**
+- ⏳ N. Kucherov 1+ point (model 68%) — actual: n/a
+- ⏳ TBL +1.5 puck line (model 67%) — actual: n/a
+- ⏳ TBL team total over 2.5 (model 57%) — actual: n/a
+- ⏳ J. Guentzel 1+ point (model 67%) — actual: 0
+- ⏳ L. Hutson 1+ blocked shot (model 81%) — actual: 0
+- ✅ J. Moser 1+ blocked shot (model 74%) — actual: 1
+- ⏳ R. McDonagh 1+ blocked shot (model 72%) — actual: 0
+- ⏳ M. Crozier 1+ blocked shot (model 71%) — actual: 0
 
