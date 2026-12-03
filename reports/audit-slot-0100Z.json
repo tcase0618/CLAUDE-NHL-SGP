@@ -1,33 +1,81 @@
 {
- "audited_at": "2026-12-03T01:34:18.695478+00:00",
+ "audited_at": "2026-12-03T10:48:20.789414+00:00",
  "source": "slot-0100Z.json",
  "model_version": "v20261106-224110",
  "counts": {
   "WON": 0,
-  "LOST": 0,
-  "PENDING": 9,
+  "LOST": 9,
+  "PENDING": 0,
   "VOID-REPRICE": 0
  },
  "by_size": {
-  "3": null,
-  "5": null,
-  "8": null
+  "3": {
+   "n": 3,
+   "won": 0,
+   "expected_wins": 1.3487321877908693,
+   "hit_rate": 0.0,
+   "mean_p": 0.4495773959302898,
+   "brier": 0.203677307129798,
+   "logloss": 0.599562053064946
+  },
+  "5": {
+   "n": 3,
+   "won": 0,
+   "expected_wins": 0.58526,
+   "hit_rate": 0.0,
+   "mean_p": 0.19508666666666666,
+   "brier": 0.042506592133333326,
+   "logloss": 0.22060490769538055
+  },
+  "8": {
+   "n": 3,
+   "won": 0,
+   "expected_wins": 0.19374425162886785,
+   "hit_rate": 0.0,
+   "mean_p": 0.06458141720962261,
+   "brier": 0.0041991835100959165,
+   "logloss": 0.06677741657036539
+  }
  },
  "by_size_independence": {
-  "3": null,
-  "5": null,
-  "8": null
+  "3": {
+   "n": 3,
+   "won": 0,
+   "expected_wins": 1.2518156331461276,
+   "hit_rate": 0.0,
+   "mean_p": 0.4172718777153759,
+   "brier": 0.17732510193625087,
+   "logloss": 0.5446207501977042
+  },
+  "5": {
+   "n": 3,
+   "won": 0,
+   "expected_wins": 0.44162538581487265,
+   "hit_rate": 0.0,
+   "mean_p": 0.14720846193829087,
+   "brier": 0.022590396564035636,
+   "logloss": 0.15987945265683998
+  },
+  "8": {
+   "n": 3,
+   "won": 0,
+   "expected_wins": 0.18252798711450294,
+   "hit_rate": 0.0,
+   "mean_p": 0.06084266237150098,
+   "brier": 0.003705978726155233,
+   "logloss": 0.06277460731328745
+  }
  },
  "legs": {
-  "n": 2,
-  "won": 2,
-  "expected": 1.4004
+  "n": 45,
+  "won": 24,
+  "expected": 31.76433585057707
  },
  "parlays": [
   {
    "game_id": 2026020446,
    "game": "PIT@STL",
-   "state": "LIVE",
+   "state": "OFF",
    "size": 3,
    "pick": "A",
    "family": "3E Game script",
@@ -35,32 +83,32 @@
    "pLower": 0.43776454504853585,
    "pIndep": 0.47156486923312,
    "breakEven": 128,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "C. Parayko 1+ blocked shot",
      "p": 0.84208,
-     "result": "PENDING",
-     "value": 0
+     "result": "WON",
+     "value": 1
     },
     {
      "text": "PIT +1.5 puck line",
      "p": 0.75912,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 1
     },
     {
      "text": "R. Rakell 2+ SOG",
      "p": 0.73722,
-     "result": "PENDING",
-     "value": 0
+     "result": "LOST",
+     "value": 1
     }
    ]
   },
   {
    "game_id": 2026020446,
    "game": "PIT@STL",
-   "state": "LIVE",
+   "state": "OFF",
    "size": 3,
    "pick": "B",
    "family": "3D Cross-team scenario",
@@ -68,32 +116,32 @@
    "pLower": 0.43498799756732176,
    "pIndep": 0.44114622387667934,
    "breakEven": 130,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "C. Parayko 1+ blocked shot",
      "p": 0.84208,
-     "result": "PENDING",
-     "value": 0
+     "result": "WON",
+     "value": 1
     },
     {
      "text": "R. Rakell 2+ SOG",
      "p": 0.73722,
-     "result": "PENDING",
-     "value": 0
+     "result": "LOST",
+     "value": 1
     },
     {
      "text": "J. Hofer 23+ saves",
      "p": 0.7084386168590225,
-     "result": "PENDING",
-     "value": 4
+     "result": "WON",
+     "value": 25
     }
    ]
   },
   {
    "game_id": 2026020446,
    "game": "PIT@STL",
-   "state": "LIVE",
+   "state": "OFF",
    "size": 3,
    "pick": "C",
    "family": "3C Goalie workload structure",
@@ -101,32 +149,32 @@
    "pLower": 0.3663984572068495,
    "pIndep": 0.3391045400363283,
    "breakEven": 173,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "J. Hofer 23+ saves",
      "p": 0.7084386168590225,
-     "result": "PENDING",
-     "value": 4
+     "result": "WON",
+     "value": 25
     },
     {
      "text": "E. Karlsson 2+ SOG",
      "p": 0.6998,
-     "result": "PENDING",
-     "value": 0
+     "result": "WON",
+     "value": 2
     },
     {
      "text": "E. Malkin 2+ SOG",
      "p": 0.6844,
-     "result": "PENDING",
-     "value": 0
+     "result": "LOST",
+     "value": 1
     }
    ]
   },
   {
    "game_id": 2026020446,
    "game": "PIT@STL",
-   "state": "LIVE",
+   "state": "OFF",
    "size": 5,
    "pick": "A",
    "family": "5D High-tempo matchup",
@@ -134,44 +182,44 @@
    "pLower": 0.12381309306170375,
    "pIndep": 0.13845871730293505,
    "breakEven": 708,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "E. Karlsson 2+ SOG",
      "p": 0.6998,
-     "result": "PENDING",
-     "value": 0
+     "result": "WON",
+     "value": 2
     },
     {
      "text": "D. Holloway 2+ SOG",
      "p": 0.69574,
-     "result": "PENDING",
-     "value": 0
+     "result": "WON",
+     "value": 2
     },
     {
      "text": "E. Malkin 2+ SOG",
      "p": 0.6844,
-     "result": "PENDING",
-     "value": 0
+     "result": "LOST",
+     "value": 1
     },
     {
      "text": "S. Crosby 2+ SOG",
      "p": 0.64794,
-     "result": "PENDING",
-     "value": 0
+     "result": "LOST",
+     "value": 1
     },
     {
      "text": "B. Rust 2+ SOG",
      "p": 0.64184,
-     "result": "PENDING",
-     "value": 1
+     "result": "WON",
+     "value": 6
     }
    ]
   },
   {
    "game_id": 2026020446,
    "game": "PIT@STL",
-   "state": "LIVE",
+   "state": "OFF",
    "size": 5,
    "pick": "B",
    "family": "5F Game script",
@@ -179,44 +227,44 @@
    "pLower": 0.24647766737022547,
    "pIndep": 0.1879519941613001,
    "breakEven": 306,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "C. Parayko 1+ blocked shot",
      "p": 0.84208,
-     "result": "PENDING",
-     "value": 0
+     "result": "WON",
+     "value": 1
     },
     {
      "text": "PIT +1.5 puck line",
      "p": 0.75912,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 1
     },
     {
      "text": "PIT team total over 2.5",
      "p": 0.63952,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 3
     },
     {
      "text": "R. Rakell 2+ SOG",
      "p": 0.73722,
-     "result": "PENDING",
-     "value": 0
+     "result": "LOST",
+     "value": 1
     },
     {
      "text": "E. Karlsson 1+ point",
      "p": 0.6139,
-     "result": "PENDING",
-     "value": 0
+     "result": "WON",
+     "value": 1
     }
    ]
   },
   {
    "game_id": 2026020446,
    "game": "PIT@STL",
-   "state": "LIVE",
+   "state": "OFF",
    "size": 5,
    "pick": "C",
    "family": "5A Five-on-five offensive environment",
@@ -224,44 +272,44 @@
    "pLower": 0.13215309306170372,
    "pIndep": 0.11521467435063748,
    "breakEven": 657,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "E. Karlsson 2+ SOG",
      "p": 0.6998,
-     "result": "PENDING",
-     "value": 0
+     "result": "WON",
+     "value": 2
     },
     {
      "text": "E. Malkin 2+ SOG",
      "p": 0.6844,
-     "result": "PENDING",
-     "value": 0
+     "result": "LOST",
+     "value": 1
     },
     {
      "text": "E. Malkin 1+ point",
      "p": 0.6001,
-     "result": "PENDING",
-     "value": 0
+     "result": "WON",
+     "value": 2
     },
     {
      "text": "E. Karlsson 1+ point",
      "p": 0.6139,
-     "result": "PENDING",
-     "value": 0
+     "result": "WON",
+     "value": 1
     },
     {
      "text": "S. Crosby 2+ SOG",
      "p": 0.64794,
-     "result": "PENDING",
-     "value": 0
+     "result": "LOST",
+     "value": 1
     }
    ]
   },
   {
    "game_id": 2026020446,
    "game": "PIT@STL",
-   "state": "LIVE",
+   "state": "OFF",
    "size": 8,
    "pick": "A",
    "family": "8E Goaltender workload game",
@@ -269,62 +317,62 @@
    "pLower": 0.0579633554650964,
    "pIndep": 0.06079631004058824,
    "breakEven": 1625,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "P. Broberg 1+ blocked shot",
      "p": 0.72616,
-     "result": "PENDING",
-     "value": 0
+     "result": "WON",
+     "value": 1
     },
     {
      "text": "J. Barron 1+ blocked shot",
      "p": 0.71648,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     },
     {
      "text": "J. Hofer 23+ saves",
      "p": 0.7084386168590225,
-     "result": "PENDING",
-     "value": 4
+     "result": "WON",
+     "value": 25
     },
     {
      "text": "T. van Riemsdyk 1+ blocked shot",
      "p": 0.72344,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     },
     {
      "text": "K. Korczak 1+ blocked shot",
      "p": 0.71134,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     },
     {
      "text": "D. Holloway 2+ SOG",
      "p": 0.69574,
-     "result": "PENDING",
-     "value": 0
+     "result": "WON",
+     "value": 2
     },
     {
      "text": "D. Carlile 1+ blocked shot",
      "p": 0.70016,
-     "result": "PENDING",
+     "result": "VOID",
      "value": null
     },
     {
      "text": "S. Crosby 2+ SOG",
      "p": 0.64794,
-     "result": "PENDING",
-     "value": 0
+     "result": "LOST",
+     "value": 1
     }
    ]
   },
   {
    "game_id": 2026020446,
    "game": "PIT@STL",
-   "state": "LIVE",
+   "state": "OFF",
    "size": 8,
    "pick": "B",
    "family": "8D Multi-line production",
@@ -332,62 +380,62 @@
    "pLower": 0.050899103836228546,
    "pIndep": 0.06336025853972801,
    "breakEven": 1865,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "P. Broberg 1+ blocked shot",
      "p": 0.72616,
-     "result": "PENDING",
-     "value": 0
+     "result": "WON",
+     "value": 1
     },
     {
      "text": "T. van Riemsdyk 1+ blocked shot",
      "p": 0.72344,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     },
     {
      "text": "J. Barron 1+ blocked shot",
      "p": 0.71648,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     },
     {
      "text": "K. Korczak 1+ blocked shot",
      "p": 0.71134,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     },
     {
      "text": "K. Letang 1+ blocked shot",
      "p": 0.7062,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     },
     {
      "text": "D. Holloway 2+ SOG",
      "p": 0.69574,
-     "result": "PENDING",
-     "value": 0
+     "result": "WON",
+     "value": 2
     },
     {
      "text": "D. Carlile 1+ blocked shot",
      "p": 0.70016,
-     "result": "PENDING",
+     "result": "VOID",
      "value": null
     },
     {
      "text": "S. Girard 1+ blocked shot",
      "p": 0.7002,
      "result": "WON",
-     "value": 1
+     "value": 7
     }
    ]
   },
   {
    "game_id": 2026020446,
    "game": "PIT@STL",
-   "state": "LIVE",
+   "state": "OFF",
    "size": 8,
    "pick": "C",
    "family": "8D Multi-line production",
@@ -395,54 +443,54 @@
    "pLower": 0.04666195177535315,
    "pIndep": 0.058371418534186675,
    "breakEven": 2043,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "P. Broberg 1+ blocked shot",
      "p": 0.72616,
-     "result": "PENDING",
-     "value": 0
+     "result": "WON",
+     "value": 1
     },
     {
      "text": "T. van Riemsdyk 1+ blocked shot",
      "p": 0.72344,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     },
     {
      "text": "J. Barron 1+ blocked shot",
      "p": 0.71648,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     },
     {
      "text": "K. Korczak 1+ blocked shot",
      "p": 0.71134,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     },
     {
      "text": "K. Letang 1+ blocked shot",
      "p": 0.7062,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     },
     {
      "text": "D. Carlile 1+ blocked shot",
      "p": 0.70016,
-     "result": "PENDING",
+     "result": "VOID",
      "value": null
     },
     {
      "text": "S. Girard 1+ blocked shot",
      "p": 0.7002,
      "result": "WON",
-     "value": 1
+     "value": 7
     },
     {
      "text": "L. Mailloux 1+ blocked shot",
      "p": 0.64492,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     }
    ]

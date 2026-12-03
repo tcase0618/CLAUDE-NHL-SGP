@@ -1,33 +1,81 @@
 {
- "audited_at": "2026-12-03T01:34:18.999873+00:00",
+ "audited_at": "2026-12-03T10:48:21.118159+00:00",
  "source": "slot-0230Z.json",
  "model_version": "v20261106-224110",
  "counts": {
-  "WON": 0,
-  "LOST": 0,
-  "PENDING": 9,
+  "WON": 4,
+  "LOST": 5,
+  "PENDING": 0,
   "VOID-REPRICE": 0
  },
  "by_size": {
-  "3": null,
-  "5": null,
-  "8": null
+  "3": {
+   "n": 3,
+   "won": 2,
+   "expected_wins": 1.5455,
+   "hit_rate": 0.6666666666666666,
+   "mean_p": 0.5151666666666667,
+   "brier": 0.29572848786666667,
+   "logloss": 0.7854011662882385
+  },
+  "5": {
+   "n": 3,
+   "won": 1,
+   "expected_wins": 0.7959,
+   "hit_rate": 0.3333333333333333,
+   "mean_p": 0.26530000000000004,
+   "brier": 0.28484890386666667,
+   "logloss": 0.8076242401259922
+  },
+  "8": {
+   "n": 3,
+   "won": 1,
+   "expected_wins": 0.28436,
+   "hit_rate": 0.3333333333333333,
+   "mean_p": 0.09478666666666667,
+   "brier": 0.27487313360000004,
+   "logloss": 0.826738605976439
+  }
  },
  "by_size_independence": {
-  "3": null,
-  "5": null,
-  "8": null
+  "3": {
+   "n": 3,
+   "won": 2,
+   "expected_wins": 1.540741662501224,
+   "hit_rate": 0.6666666666666666,
+   "mean_p": 0.5135805541670747,
+   "brier": 0.2967848265607508,
+   "logloss": 0.7875307084148834
+  },
+  "5": {
+   "n": 3,
+   "won": 1,
+   "expected_wins": 0.6767580229749117,
+   "hit_rate": 0.3333333333333333,
+   "mean_p": 0.22558600765830392,
+   "brier": 0.29612812760551654,
+   "logloss": 0.8695260966528539
+  },
+  "8": {
+   "n": 3,
+   "won": 1,
+   "expected_wins": 0.14243042838786818,
+   "hit_rate": 0.3333333333333333,
+   "mean_p": 0.04747680946262273,
+   "brier": 0.303227149035786,
+   "logloss": 1.0404455861766198
+  }
  },
  "legs": {
-  "n": 0,
-  "won": 0,
-  "expected": 0
+  "n": 48,
+  "won": 39,
+  "expected": 34.811840000000004
  },
  "parlays": [
   {
    "game_id": 2026020447,
    "game": "WPG@UTA",
-   "state": "FUT",
+   "state": "OFF",
    "size": 3,
    "pick": "A",
    "family": "3E Game script",
@@ -35,32 +83,32 @@
    "pLower": 0.47144454504853583,
    "pIndep": 0.51306240341376,
    "breakEven": 112,
-   "status": "PENDING",
+   "status": "WON",
    "legs": [
     {
      "text": "M. Weegar 1+ blocked shot",
      "p": 0.85582,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 2
     },
     {
      "text": "M. Ferraro 1+ blocked shot",
      "p": 0.8293,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 4
     },
     {
      "text": "UTA +1.5 puck line",
      "p": 0.71876,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 1
     }
    ]
   },
   {
    "game_id": 2026020447,
    "game": "WPG@UTA",
-   "state": "FUT",
+   "state": "OFF",
    "size": 3,
    "pick": "B",
    "family": "3D Cross-team scenario",
@@ -68,32 +116,32 @@
    "pLower": 0.5588736098849942,
    "pIndep": 0.585181552572864,
    "breakEven": -127,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "M. Weegar 1+ blocked shot",
      "p": 0.85582,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 2
     },
     {
      "text": "M. Ferraro 1+ blocked shot",
      "p": 0.8293,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 4
     },
     {
      "text": "D. Samberg 1+ blocked shot",
      "p": 0.82014,
-     "result": "PENDING",
-     "value": null
+     "result": "LOST",
+     "value": 0
     }
    ]
   },
   {
    "game_id": 2026020447,
    "game": "WPG@UTA",
-   "state": "FUT",
+   "state": "OFF",
    "size": 3,
    "pick": "C",
    "family": "3A Shot-volume structure",
@@ -101,32 +149,32 @@
    "pLower": 0.41942972193476613,
    "pIndep": 0.4424977065146001,
    "breakEven": 138,
-   "status": "PENDING",
+   "status": "WON",
    "legs": [
     {
      "text": "K. Connor 2+ SOG",
      "p": 0.79672,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 2
     },
     {
      "text": "C. Keller 2+ SOG",
      "p": 0.743,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 3
     },
     {
      "text": "D. Guenther 2+ SOG",
      "p": 0.74312,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 4
     }
    ]
   },
   {
    "game_id": 2026020447,
    "game": "WPG@UTA",
-   "state": "FUT",
+   "state": "OFF",
    "size": 5,
    "pick": "A",
    "family": "5B Top-6 usage cluster",
@@ -134,44 +182,44 @@
    "pLower": 0.2281376673702255,
    "pIndep": 0.260589252556599,
    "breakEven": 338,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "D. Samberg 1+ blocked shot",
      "p": 0.82014,
-     "result": "PENDING",
-     "value": null
+     "result": "LOST",
+     "value": 0
     },
     {
      "text": "K. Connor 2+ SOG",
      "p": 0.79672,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 2
     },
     {
      "text": "J. Morrissey 1+ blocked shot",
      "p": 0.7731,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 2
     },
     {
      "text": "N. Pionk 1+ blocked shot",
      "p": 0.7638,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 1
     },
     {
      "text": "K. Connor 1+ point",
      "p": 0.68414,
-     "result": "PENDING",
-     "value": null
+     "result": "LOST",
+     "value": 0
     }
    ]
   },
   {
    "game_id": 2026020447,
    "game": "WPG@UTA",
-   "state": "FUT",
+   "state": "OFF",
    "size": 5,
    "pick": "B",
    "family": "5A Five-on-five offensive environment",
@@ -179,44 +227,44 @@
    "pLower": 0.16441309306170374,
    "pIndep": 0.13797554825295277,
    "breakEven": 508,
-   "status": "PENDING",
+   "status": "WON",
    "legs": [
     {
      "text": "D. Guenther 2+ SOG",
      "p": 0.74312,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 4
     },
     {
      "text": "C. Keller 2+ SOG",
      "p": 0.743,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 3
     },
     {
      "text": "C. Keller 1+ point",
      "p": 0.69324,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 2
     },
     {
      "text": "D. Guenther 1+ point",
      "p": 0.55866,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 1
     },
     {
      "text": "V. Trocheck 2+ SOG",
      "p": 0.6366,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 3
     }
    ]
   },
   {
    "game_id": 2026020447,
    "game": "WPG@UTA",
-   "state": "FUT",
+   "state": "OFF",
    "size": 5,
    "pick": "C",
    "family": "5F Game script",
@@ -224,44 +272,44 @@
    "pLower": 0.31511199728406303,
    "pIndep": 0.27819322216535997,
    "breakEven": 217,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "M. Weegar 1+ blocked shot",
      "p": 0.85582,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 2
     },
     {
      "text": "M. Ferraro 1+ blocked shot",
      "p": 0.8293,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 4
     },
     {
      "text": "D. Samberg 1+ blocked shot",
      "p": 0.82014,
-     "result": "PENDING",
-     "value": null
+     "result": "LOST",
+     "value": 0
     },
     {
      "text": "UTA +1.5 puck line",
      "p": 0.71876,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 1
     },
     {
      "text": "WPG team total under 3.5",
      "p": 0.6582,
-     "result": "PENDING",
-     "value": null
+     "result": "LOST",
+     "value": 5
     }
    ]
   },
   {
    "game_id": 2026020447,
    "game": "WPG@UTA",
-   "state": "FUT",
+   "state": "OFF",
    "size": 8,
    "pick": "A",
    "family": "8F Cross-team high-event scenario",
@@ -269,62 +317,62 @@
    "pLower": 0.06201910383622855,
    "pIndep": 0.04406504894988479,
    "breakEven": 1512,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "K. Connor 2+ SOG",
      "p": 0.79672,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 2
     },
     {
      "text": "C. Keller 2+ SOG",
      "p": 0.743,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 3
     },
     {
      "text": "D. Guenther 2+ SOG",
      "p": 0.74312,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 4
     },
     {
      "text": "C. Keller 1+ point",
      "p": 0.69324,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 2
     },
     {
      "text": "K. Connor 1+ point",
      "p": 0.68414,
-     "result": "PENDING",
-     "value": null
+     "result": "LOST",
+     "value": 0
     },
     {
      "text": "M. Scheifele 1+ point",
      "p": 0.62026,
-     "result": "PENDING",
-     "value": null
+     "result": "LOST",
+     "value": 0
     },
     {
      "text": "D. Guenther 1+ point",
      "p": 0.55866,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 1
     },
     {
      "text": "M. Scheifele 2+ SOG",
      "p": 0.6076,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 2
     }
    ]
   },
   {
    "game_id": 2026020447,
    "game": "WPG@UTA",
-   "state": "FUT",
+   "state": "OFF",
    "size": 8,
    "pick": "B",
    "family": "8G Game script",
@@ -332,62 +380,62 @@
    "pLower": 0.09423910383622855,
    "pIndep": 0.049815900797919394,
    "breakEven": 961,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "WPG +1.5 puck line",
      "p": 0.70694,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": -1
     },
     {
      "text": "K. Connor 1+ point",
      "p": 0.68414,
-     "result": "PENDING",
-     "value": null
+     "result": "LOST",
+     "value": 0
     },
     {
      "text": "WPG team total over 2.5",
      "p": 0.5598,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 5
     },
     {
      "text": "M. Scheifele 1+ point",
      "p": 0.62026,
-     "result": "PENDING",
-     "value": null
+     "result": "LOST",
+     "value": 0
     },
     {
      "text": "J. Morrissey 1+ blocked shot",
      "p": 0.7731,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 2
     },
     {
      "text": "N. Pionk 1+ blocked shot",
      "p": 0.7638,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 1
     },
     {
      "text": "A. Peeke 1+ blocked shot",
      "p": 0.75,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 2
     },
     {
      "text": "D. Simashev 1+ blocked shot",
      "p": 0.6954,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 3
     }
    ]
   },
   {
    "game_id": 2026020447,
    "game": "WPG@UTA",
-   "state": "FUT",
+   "state": "OFF",
    "size": 8,
    "pick": "C",
    "family": "8G Game script",
@@ -395,55 +443,55 @@
    "pLower": 0.08813910383622854,
    "pIndep": 0.048549478640063995,
    "breakEven": 1035,
-   "status": "PENDING",
+   "status": "WON",
    "legs": [
     {
      "text": "UTA +1.5 puck line",
      "p": 0.71876,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 1
     },
     {
      "text": "C. Keller 1+ point",
      "p": 0.69324,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 2
     },
     {
      "text": "UTA team total over 2.5",
      "p": 0.57198,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 6
     },
     {
      "text": "J. Morrissey 1+ blocked shot",
      "p": 0.7731,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 2
     },
     {
      "text": "N. Pionk 1+ blocked shot",
      "p": 0.7638,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 1
     },
     {
      "text": "A. Peeke 1+ blocked shot",
      "p": 0.75,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 2
     },
     {
      "text": "D. Guenther 1+ point",
      "p": 0.55866,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 1
     },
     {
      "text": "D. Simashev 1+ blocked shot",
      "p": 0.6954,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 3
     }
    ]
   }
