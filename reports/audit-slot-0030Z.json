@@ -1,497 +1,449 @@
 {
- "audited_at": "2026-12-03T10:48:20.134114+00:00",
+ "audited_at": "2026-12-04T02:06:09.951178+00:00",
  "source": "slot-0030Z.json",
  "model_version": "v20261106-224110",
  "counts": {
   "WON": 0,
-  "LOST": 8,
-  "PENDING": 0,
-  "VOID-REPRICE": 1
+  "LOST": 0,
+  "PENDING": 9,
+  "VOID-REPRICE": 0
  },
  "by_size": {
-  "3": {
-   "n": 3,
-   "won": 0,
-   "expected_wins": 1.52864,
-   "hit_rate": 0.0,
-   "mean_p": 0.5095466666666667,
-   "brier": 0.26511211413333335,
-   "logloss": 0.7231896826557493
-  },
-  "5": {
-   "n": 2,
-   "won": 0,
-   "expected_wins": 0.50434,
-   "hit_rate": 0.0,
-   "mean_p": 0.25217,
-   "brier": 0.07325849779999999,
-   "logloss": 0.29929962741691124
-  },
-  "8": {
-   "n": 3,
-   "won": 0,
-   "expected_wins": 0.25674,
-   "hit_rate": 0.0,
-   "mean_p": 0.08558,
-   "brier": 0.0087052716,
-   "logloss": 0.09027656149032971
-  }
+  "3": null,
+  "5": null,
+  "8": null
  },
  "by_size_independence": {
-  "3": {
-   "n": 3,
-   "won": 0,
-   "expected_wins": 1.524788384537712,
-   "hit_rate": 0.0,
-   "mean_p": 0.508262794845904,
-   "brier": 0.2639319053955686,
-   "logloss": 0.7207479628565823
-  },
-  "5": {
-   "n": 2,
-   "won": 0,
-   "expected_wins": 0.4430662950847851,
-   "hit_rate": 0.0,
-   "mean_p": 0.22153314754239256,
-   "brier": 0.05412707307495363,
-   "logloss": 0.2546130329036479
-  },
-  "8": {
-   "n": 3,
-   "won": 0,
-   "expected_wins": 0.13722727378977587,
-   "hit_rate": 0.0,
-   "mean_p": 0.04574242459659195,
-   "brier": 0.0022254333964310423,
-   "logloss": 0.0468943095722389
-  }
+  "3": null,
+  "5": null,
+  "8": null
  },
  "legs": {
-  "n": 42,
-  "won": 24,
-  "expected": 29.897840000000002
+  "n": 16,
+  "won": 16,
+  "expected": 11.83408
  },
  "parlays": [
   {
-   "game_id": 2026020445,
-   "game": "TBL@MTL",
-   "state": "OFF",
+   "game_id": 2026020452,
+   "game": "NYI@PHI",
+   "state": "LIVE",
    "size": 3,
    "pick": "A",
    "family": "3E Game script",
-   "pJoint": 0.55452,
-   "pLower": 0.5272536098849943,
-   "pIndep": 0.5565568987792799,
-   "breakEven": -112,
-   "status": "LOST",
+   "pJoint": 0.43834,
+   "pLower": 0.41094972193476614,
+   "pIndep": 0.43954776201926404,
+   "breakEven": 143,
+   "status": "PENDING",
    "legs": [
     {
-     "text": "A. Carrier 1+ blocked shot",
-     "p": 0.86968,
-     "result": "LOST",
-     "value": 0
-    },
-    {
-     "text": "N. Dobson 1+ blocked shot",
-     "p": 0.85884,
+     "text": "A. Pelech 1+ blocked shot",
+     "p": 0.78534,
      "result": "WON",
      "value": 1
     },
     {
-     "text": "MTL +1.5 puck line",
-     "p": 0.74638,
-     "result": "WON",
-     "value": -1
+     "text": "T. Sanheim 1+ blocked shot",
+     "p": 0.78436,
+     "result": "PENDING",
+     "value": 0
+    },
+    {
+     "text": "PHI +1.5 puck line",
+     "p": 0.73182,
+     "result": "PENDING",
+     "value": null
     }
    ]
   },
   {
-   "game_id": 2026020445,
-   "game": "TBL@MTL",
-   "state": "OFF",
+   "game_id": 2026020452,
+   "game": "NYI@PHI",
+   "state": "LIVE",
    "size": 3,
    "pick": "B",
    "family": "3D Cross-team scenario",
-   "pJoint": 0.56888,
-   "pLower": 0.5416136098849943,
-   "pIndep": 0.565675627629336,
-   "breakEven": -118,
-   "status": "LOST",
+   "pJoint": 0.45604,
+   "pLower": 0.42864972193476614,
+   "pIndep": 0.45624496284470406,
+   "breakEven": 133,
+   "status": "PENDING",
    "legs": [
     {
-     "text": "A. Carrier 1+ blocked shot",
-     "p": 0.86968,
-     "result": "LOST",
-     "value": 0
-    },
-    {
-     "text": "N. Dobson 1+ blocked shot",
-     "p": 0.85884,
+     "text": "A. Pelech 1+ blocked shot",
+     "p": 0.78534,
      "result": "WON",
      "value": 1
     },
     {
-     "text": "N. Kucherov 2+ SOG",
-     "p": 0.75456,
-     "result": "VOID",
-     "value": null
+     "text": "T. Sanheim 1+ blocked shot",
+     "p": 0.78436,
+     "result": "PENDING",
+     "value": 0
+    },
+    {
+     "text": "L. Stanley 1+ blocked shot",
+     "p": 0.75098,
+     "result": "WON",
+     "value": 1
     }
    ]
   },
   {
-   "game_id": 2026020445,
-   "game": "TBL@MTL",
-   "state": "OFF",
+   "game_id": 2026020452,
+   "game": "NYI@PHI",
+   "state": "LIVE",
    "size": 3,
    "pick": "C",
    "family": "3A Shot-volume structure",
-   "pJoint": 0.40524,
-   "pLower": 0.3778497219347661,
-   "pIndep": 0.40255585812909606,
-   "breakEven": 165,
-   "status": "LOST",
+   "pJoint": 0.34166,
+   "pLower": 0.3159465681170497,
+   "pIndep": 0.33760441510752004,
+   "breakEven": 217,
+   "status": "PENDING",
    "legs": [
     {
-     "text": "N. Kucherov 2+ SOG",
-     "p": 0.75456,
-     "result": "VOID",
-     "value": null
-    },
-    {
-     "text": "D. Larkin 2+ SOG",
-     "p": 0.73894,
-     "result": "LOST",
+     "text": "M. Schaefer 2+ SOG",
+     "p": 0.73818,
+     "result": "PENDING",
      "value": 0
     },
     {
-     "text": "C. Caufield 2+ SOG",
-     "p": 0.71942,
+     "text": "B. Horvat 2+ SOG",
+     "p": 0.72208,
      "result": "WON",
      "value": 2
+    },
+    {
+     "text": "T. Konecny 2+ SOG",
+     "p": 0.64116,
+     "result": "WON",
+     "value": 4
     }
    ]
   },
   {
-   "game_id": 2026020445,
-   "game": "TBL@MTL",
-   "state": "OFF",
+   "game_id": 2026020452,
+   "game": "NYI@PHI",
+   "state": "LIVE",
    "size": 5,
    "pick": "A",
-   "family": "5D High-tempo matchup",
-   "pJoint": 0.15384,
-   "pLower": 0.13383309306170374,
-   "pIndep": 0.15046882727607214,
-   "breakEven": 647,
-   "status": "LOST",
+   "family": "5A Five-on-five offensive environment",
+   "pJoint": 0.16696,
+   "pLower": 0.14695309306170373,
+   "pIndep": 0.1064108461684401,
+   "breakEven": 580,
+   "status": "PENDING",
    "legs": [
     {
-     "text": "D. Larkin 2+ SOG",
-     "p": 0.73894,
-     "result": "LOST",
+     "text": "M. Schaefer 2+ SOG",
+     "p": 0.73818,
+     "result": "PENDING",
      "value": 0
     },
     {
-     "text": "C. Caufield 2+ SOG",
-     "p": 0.71942,
+     "text": "B. Horvat 2+ SOG",
+     "p": 0.72208,
      "result": "WON",
      "value": 2
     },
     {
-     "text": "J. Guentzel 2+ SOG",
-     "p": 0.70728,
-     "result": "WON",
-     "value": 2
+     "text": "B. Horvat 1+ point",
+     "p": 0.59836,
+     "result": "PENDING",
+     "value": 0
     },
     {
-     "text": "N. Suzuki 2+ SOG",
-     "p": 0.64772,
-     "result": "LOST",
-     "value": 1
+     "text": "M. Schaefer 1+ point",
+     "p": 0.59222,
+     "result": "PENDING",
+     "value": 0
     },
     {
-     "text": "J. Carlson 2+ SOG",
-     "p": 0.62096,
-     "result": "LOST",
-     "value": 1
+     "text": "M. Barzal 1+ point",
+     "p": 0.58196,
+     "result": "PENDING",
+     "value": 0
     }
    ]
   },
   {
-   "game_id": 2026020445,
-   "game": "TBL@MTL",
-   "state": "OFF",
+   "game_id": 2026020452,
+   "game": "NYI@PHI",
+   "state": "LIVE",
    "size": 5,
    "pick": "B",
    "family": "5F Game script",
-   "pJoint": 0.3505,
-   "pLower": 0.325071997284063,
-   "pIndep": 0.292597467808713,
-   "breakEven": 208,
-   "status": "LOST",
+   "pJoint": 0.25932,
+   "pLower": 0.2360320977281403,
+   "pIndep": 0.20953886473788005,
+   "breakEven": 324,
+   "status": "PENDING",
    "legs": [
     {
-     "text": "A. Carrier 1+ blocked shot",
-     "p": 0.86968,
-     "result": "LOST",
-     "value": 0
-    },
-    {
-     "text": "N. Dobson 1+ blocked shot",
-     "p": 0.85884,
+     "text": "A. Pelech 1+ blocked shot",
+     "p": 0.78534,
      "result": "WON",
      "value": 1
     },
     {
-     "text": "L. Hutson 1+ blocked shot",
-     "p": 0.80932,
-     "result": "LOST",
+     "text": "T. Sanheim 1+ blocked shot",
+     "p": 0.78436,
+     "result": "PENDING",
      "value": 0
     },
     {
-     "text": "MTL +1.5 puck line",
-     "p": 0.74638,
-     "result": "WON",
-     "value": -1
+     "text": "PHI +1.5 puck line",
+     "p": 0.73182,
+     "result": "PENDING",
+     "value": null
     },
     {
-     "text": "TBL team total under 3.5",
-     "p": 0.65052,
+     "text": "PHI team total over 2.5",
+     "p": 0.63128,
+     "result": "PENDING",
+     "value": null
+    },
+    {
+     "text": "C. York 1+ blocked shot",
+     "p": 0.76352,
      "result": "WON",
-     "value": 2
+     "value": 1
     }
    ]
   },
   {
-   "game_id": 2026020445,
-   "game": "TBL@MTL",
-   "state": "OFF",
+   "game_id": 2026020452,
+   "game": "NYI@PHI",
+   "state": "LIVE",
    "size": 5,
    "pick": "C",
-   "family": "5A Five-on-five offensive environment",
-   "pJoint": 0.1917,
-   "pLower": 0.17169309306170374,
-   "pIndep": 0.12570297273484865,
-   "breakEven": 482,
-   "status": "VOID-REPRICE",
+   "family": "5D High-tempo matchup",
+   "pJoint": 0.14044,
+   "pLower": 0.12043309306170376,
+   "pIndep": 0.13667518154969432,
+   "breakEven": 730,
+   "status": "PENDING",
    "legs": [
     {
-     "text": "N. Kucherov 2+ SOG",
-     "p": 0.75456,
-     "result": "VOID",
-     "value": null
-    },
-    {
-     "text": "N. Kucherov 1+ point",
-     "p": 0.68286,
-     "result": "VOID",
-     "value": null
-    },
-    {
-     "text": "J. Guentzel 1+ point",
-     "p": 0.66908,
-     "result": "WON",
-     "value": 1
-    },
-    {
-     "text": "J. Guentzel 2+ SOG",
-     "p": 0.70728,
-     "result": "WON",
-     "value": 2
-    },
-    {
-     "text": "B. Point 1+ point",
-     "p": 0.517,
-     "result": "WON",
-     "value": 1
-    }
-   ]
-  },
-  {
-   "game_id": 2026020445,
-   "game": "TBL@MTL",
-   "state": "OFF",
-   "size": 8,
-   "pick": "A",
-   "family": "8A Shot-dominant game",
-   "pJoint": 0.03306,
-   "pLower": 0.02146315719088618,
-   "pIndep": 0.02945475382709416,
-   "breakEven": 4559,
-   "status": "LOST",
-   "legs": [
-    {
-     "text": "D. Larkin 2+ SOG",
-     "p": 0.73894,
-     "result": "LOST",
+     "text": "M. Schaefer 2+ SOG",
+     "p": 0.73818,
+     "result": "PENDING",
      "value": 0
     },
     {
-     "text": "C. Caufield 2+ SOG",
-     "p": 0.71942,
+     "text": "B. Horvat 2+ SOG",
+     "p": 0.72208,
      "result": "WON",
      "value": 2
     },
     {
-     "text": "J. Guentzel 2+ SOG",
-     "p": 0.70728,
-     "result": "WON",
-     "value": 2
-    },
-    {
-     "text": "N. Suzuki 2+ SOG",
-     "p": 0.64772,
-     "result": "LOST",
+     "text": "O. Tippett 2+ SOG",
+     "p": 0.64866,
+     "result": "PENDING",
      "value": 1
     },
     {
-     "text": "J. Carlson 2+ SOG",
-     "p": 0.62096,
-     "result": "LOST",
-     "value": 1
-    },
-    {
-     "text": "B. Point 2+ SOG",
-     "p": 0.60196,
-     "result": "LOST",
-     "value": 1
-    },
-    {
-     "text": "J. Slafkovsk\u00fd 2+ SOG",
-     "p": 0.58328,
+     "text": "T. Konecny 2+ SOG",
+     "p": 0.64116,
      "result": "WON",
-     "value": 2
+     "value": 4
     },
     {
-     "text": "L. Hutson 2+ SOG",
-     "p": 0.55844,
-     "result": "WON",
-     "value": 3
+     "text": "M. Barzal 2+ SOG",
+     "p": 0.63164,
+     "result": "PENDING",
+     "value": 0
     }
    ]
   },
   {
-   "game_id": 2026020445,
-   "game": "TBL@MTL",
-   "state": "OFF",
+   "game_id": 2026020452,
+   "game": "NYI@PHI",
+   "state": "LIVE",
+   "size": 8,
+   "pick": "A",
+   "family": "8G Game script",
+   "pJoint": 0.09848,
+   "pLower": 0.08515910383622854,
+   "pIndep": 0.03621788835487486,
+   "breakEven": 1074,
+   "status": "PENDING",
+   "legs": [
+    {
+     "text": "C. York 1+ blocked shot",
+     "p": 0.76352,
+     "result": "WON",
+     "value": 1
+    },
+    {
+     "text": "NYI +1.5 puck line",
+     "p": 0.6835,
+     "result": "PENDING",
+     "value": null
+    },
+    {
+     "text": "NYI team total over 2.5",
+     "p": 0.5901,
+     "result": "PENDING",
+     "value": null
+    },
+    {
+     "text": "B. Horvat 1+ point",
+     "p": 0.59836,
+     "result": "PENDING",
+     "value": 0
+    },
+    {
+     "text": "M. Schaefer 1+ blocked shot",
+     "p": 0.76152,
+     "result": "PENDING",
+     "value": 0
+    },
+    {
+     "text": "M. Schaefer 1+ point",
+     "p": 0.59222,
+     "result": "PENDING",
+     "value": 0
+    },
+    {
+     "text": "M. Barzal 1+ point",
+     "p": 0.58196,
+     "result": "PENDING",
+     "value": 0
+    },
+    {
+     "text": "L. Stanley 1+ blocked shot",
+     "p": 0.75098,
+     "result": "WON",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "game_id": 2026020452,
+   "game": "NYI@PHI",
+   "state": "LIVE",
    "size": 8,
    "pick": "B",
    "family": "8G Game script",
-   "pJoint": 0.11364,
-   "pLower": 0.10031910383622855,
-   "pIndep": 0.054679870945571474,
-   "breakEven": 897,
-   "status": "LOST",
+   "pJoint": 0.0979,
+   "pLower": 0.08457910383622855,
+   "pIndep": 0.03579239444002365,
+   "breakEven": 1082,
+   "status": "PENDING",
    "legs": [
     {
-     "text": "N. Kucherov 1+ point",
-     "p": 0.68286,
-     "result": "VOID",
+     "text": "C. York 1+ blocked shot",
+     "p": 0.76352,
+     "result": "WON",
+     "value": 1
+    },
+    {
+     "text": "NYI +1.5 puck line",
+     "p": 0.6835,
+     "result": "PENDING",
      "value": null
     },
     {
-     "text": "TBL +1.5 puck line",
-     "p": 0.67262,
-     "result": "WON",
-     "value": 1
+     "text": "NYI team total over 2.5",
+     "p": 0.5901,
+     "result": "PENDING",
+     "value": null
     },
     {
-     "text": "TBL team total over 2.5",
-     "p": 0.56786,
-     "result": "LOST",
-     "value": 2
-    },
-    {
-     "text": "J. Guentzel 1+ point",
-     "p": 0.66908,
-     "result": "WON",
-     "value": 1
-    },
-    {
-     "text": "L. Hutson 1+ blocked shot",
-     "p": 0.80932,
-     "result": "LOST",
+     "text": "B. Horvat 1+ point",
+     "p": 0.59836,
+     "result": "PENDING",
      "value": 0
     },
     {
-     "text": "J. Moser 1+ blocked shot",
-     "p": 0.74222,
-     "result": "WON",
-     "value": 3
+     "text": "M. Schaefer 1+ blocked shot",
+     "p": 0.76152,
+     "result": "PENDING",
+     "value": 0
     },
     {
-     "text": "R. McDonagh 1+ blocked shot",
-     "p": 0.7247,
+     "text": "M. Schaefer 1+ point",
+     "p": 0.59222,
+     "result": "PENDING",
+     "value": 0
+    },
+    {
+     "text": "M. Barzal 1+ point",
+     "p": 0.58196,
+     "result": "PENDING",
+     "value": 0
+    },
+    {
+     "text": "N. Seeler 1+ blocked shot",
+     "p": 0.743,
      "result": "WON",
      "value": 1
-    },
-    {
-     "text": "J. Carlson 1+ blocked shot",
-     "p": 0.71716,
-     "result": "LOST",
-     "value": 0
     }
    ]
   },
   {
-   "game_id": 2026020445,
-   "game": "TBL@MTL",
-   "state": "OFF",
+   "game_id": 2026020452,
+   "game": "NYI@PHI",
+   "state": "LIVE",
    "size": 8,
    "pick": "C",
    "family": "8G Game script",
-   "pJoint": 0.11004,
-   "pLower": 0.09671910383622855,
-   "pIndep": 0.05309264901711024,
-   "breakEven": 934,
-   "status": "LOST",
+   "pJoint": 0.08212,
+   "pLower": 0.06879910383622855,
+   "pIndep": 0.06287335364923406,
+   "breakEven": 1354,
+   "status": "PENDING",
    "legs": [
     {
-     "text": "N. Kucherov 1+ point",
-     "p": 0.68286,
-     "result": "VOID",
+     "text": "PHI +1.5 puck line",
+     "p": 0.73182,
+     "result": "PENDING",
      "value": null
     },
     {
-     "text": "TBL +1.5 puck line",
-     "p": 0.67262,
-     "result": "WON",
-     "value": 1
+     "text": "PHI team total over 2.5",
+     "p": 0.63128,
+     "result": "PENDING",
+     "value": null
     },
     {
-     "text": "TBL team total over 2.5",
-     "p": 0.56786,
-     "result": "LOST",
-     "value": 2
-    },
-    {
-     "text": "J. Guentzel 1+ point",
-     "p": 0.66908,
-     "result": "WON",
-     "value": 1
-    },
-    {
-     "text": "L. Hutson 1+ blocked shot",
-     "p": 0.80932,
-     "result": "LOST",
+     "text": "M. Schaefer 1+ blocked shot",
+     "p": 0.76152,
+     "result": "PENDING",
      "value": 0
     },
     {
-     "text": "J. Moser 1+ blocked shot",
-     "p": 0.74222,
-     "result": "WON",
-     "value": 3
-    },
-    {
-     "text": "R. McDonagh 1+ blocked shot",
-     "p": 0.7247,
+     "text": "L. Stanley 1+ blocked shot",
+     "p": 0.75098,
      "result": "WON",
      "value": 1
     },
     {
-     "text": "M. Crozier 1+ blocked shot",
-     "p": 0.70688,
-     "result": "LOST",
+     "text": "N. Seeler 1+ blocked shot",
+     "p": 0.743,
+     "result": "WON",
+     "value": 1
+    },
+    {
+     "text": "R. Ristolainen 1+ blocked shot",
+     "p": 0.70758,
+     "result": "PENDING",
      "value": 0
+    },
+    {
+     "text": "J. Drysdale 1+ blocked shot",
+     "p": 0.68624,
+     "result": "PENDING",
+     "value": 0
+    },
+    {
+     "text": "O. Tippett 2+ SOG",
+     "p": 0.64866,
+     "result": "PENDING",
+     "value": 1
     }
    ]
   }
