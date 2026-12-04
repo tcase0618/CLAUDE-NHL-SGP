@@ -1,0 +1,652 @@
+{
+ "generated_at": "2026-12-04T23:03:49.211Z",
+ "model_version": "v20261106-224110",
+ "data_through": "2026-12-04 03:00:00+00:00",
+ "sims": 50000,
+ "games": [
+  {
+   "game_id": 2026020460,
+   "start_utc": "2026-12-05 00:00:00+00:00",
+   "away": "SJS",
+   "home": "NYI",
+   "sizes": {
+    "3": {
+     "evaluated": 13662,
+     "verified": 120,
+     "finalists": 120,
+     "exposureCap": 2,
+     "picks": [
+      {
+       "family": "3E Game script",
+       "legs": [
+        {
+         "text": "M. Celebrini 2+ SOG",
+         "p": 0.8387,
+         "player_id": 8484801,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "D. Nurse 1+ blocked shot",
+         "p": 0.8076,
+         "player_id": 8477498,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "NYI +1.5 puck line",
+         "p": 0.723,
+         "player_id": "TEAM:NYI",
+         "stat": "PL",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        }
+       ],
+       "pJoint": 0.48936,
+       "pLower": 0.44826454504853586,
+       "verified": true,
+       "pIndep": 0.49412945098440003,
+       "lift": 0.9903477702555508,
+       "breakEven": 123,
+       "mcHits": 24468,
+       "scenario": {
+        "n": 24468,
+        "shots": 56.30832107242112,
+        "goals": 6.024971391204839,
+        "ppg": 1.3136341343795979,
+        "margin": 1.2884992643452673,
+        "pace": 1.0015808448709458
+       }
+      },
+      {
+       "family": "3D Cross-team scenario",
+       "legs": [
+        {
+         "text": "M. Celebrini 2+ SOG",
+         "p": 0.8387,
+         "player_id": 8484801,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "D. Nurse 1+ blocked shot",
+         "p": 0.8076,
+         "player_id": 8477498,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "M. Schaefer 1+ blocked shot",
+         "p": 0.80544,
+         "player_id": 8485366,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        }
+       ],
+       "pJoint": 0.5455,
+       "pLower": 0.5182336098849942,
+       "verified": true,
+       "pIndep": 0.5455696148892,
+       "lift": 0.9998723996217895,
+       "breakEven": -108,
+       "mcHits": 27275,
+       "scenario": {
+        "n": 27275,
+        "shots": 56.620861594867094,
+        "goals": 6.162896425297892,
+        "ppg": 1.3298625114573785,
+        "margin": 0.061924839596700275,
+        "pace": 1.0019695213603712
+       }
+      },
+      {
+       "family": "3C Goalie workload structure",
+       "legs": [
+        {
+         "text": "M. Schaefer 2+ SOG",
+         "p": 0.7822,
+         "player_id": 8485366,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "B. Horvat 2+ SOG",
+         "p": 0.75486,
+         "player_id": 8477500,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "Y. Askarov 23+ saves",
+         "p": 0.6262823323103902,
+         "player_id": 8482137,
+         "stat": "SV",
+         "line": 22.5,
+         "side": "over",
+         "team": 1
+        }
+       ],
+       "pJoint": 0.4301675977653631,
+       "pLower": 0.40277731970012925,
+       "verified": true,
+       "pIndep": 0.37309960427079675,
+       "lift": 1.1529564567780841,
+       "breakEven": 148,
+       "mcHits": 19635,
+       "scenario": {
+        "n": 19635,
+        "shots": 60.20916730328495,
+        "goals": 6.319378660555131,
+        "ppg": 1.3781003310415074,
+        "margin": 0.2980901451489687,
+        "pace": 1.010672502867405
+       }
+      }
+     ]
+    },
+    "5": {
+     "evaluated": 18094,
+     "verified": 93,
+     "finalists": 93,
+     "exposureCap": 3,
+     "picks": [
+      {
+       "family": "5A Five-on-five offensive environment",
+       "legs": [
+        {
+         "text": "M. Schaefer 2+ SOG",
+         "p": 0.7822,
+         "player_id": 8485366,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "B. Horvat 2+ SOG",
+         "p": 0.75486,
+         "player_id": 8477500,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "M. Schaefer 1+ point",
+         "p": 0.63676,
+         "player_id": 8485366,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "B. Horvat 1+ point",
+         "p": 0.59784,
+         "player_id": 8477500,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "M. Barzal 1+ point",
+         "p": 0.58952,
+         "player_id": 8478445,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        }
+       ],
+       "pJoint": 0.20228,
+       "pLower": 0.1789920977281403,
+       "verified": true,
+       "pIndep": 0.13364137502027562,
+       "lift": 1.5136031035995459,
+       "breakEven": 459,
+       "mcHits": 10114,
+       "scenario": {
+        "n": 10114,
+        "shots": 58.96440577417441,
+        "goals": 7.565651572078307,
+        "ppg": 1.8097686375321336,
+        "margin": 1.63802649792367,
+        "pace": 1.0076060735156278
+       }
+      },
+      {
+       "family": "5F Game script",
+       "legs": [
+        {
+         "text": "M. Celebrini 2+ SOG",
+         "p": 0.8387,
+         "player_id": 8484801,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "D. Nurse 1+ blocked shot",
+         "p": 0.8076,
+         "player_id": 8477498,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "J. Trouba 1+ blocked shot",
+         "p": 0.80044,
+         "player_id": 8476885,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "M. Celebrini 1+ point",
+         "p": 0.71448,
+         "player_id": 8484801,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "SJS +1.5 puck line",
+         "p": 0.6897,
+         "player_id": "TEAM:SJS",
+         "stat": "PL",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        }
+       ],
+       "pJoint": 0.31584,
+       "pLower": 0.2730376673702255,
+       "verified": true,
+       "pIndep": 0.2742115909298749,
+       "lift": 1.1518112670910796,
+       "breakEven": 266,
+       "mcHits": 15792,
+       "scenario": {
+        "n": 15792,
+        "shots": 56.812056737588655,
+        "goals": 6.386018237082067,
+        "ppg": 1.3729103343465046,
+        "margin": -1.4085612968591692,
+        "pace": 1.0020838458894958
+       }
+      },
+      {
+       "family": "5A Five-on-five offensive environment",
+       "legs": [
+        {
+         "text": "M. Schaefer 2+ SOG",
+         "p": 0.7822,
+         "player_id": 8485366,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "B. Horvat 2+ SOG",
+         "p": 0.75486,
+         "player_id": 8477500,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "M. Barzal 2+ SOG",
+         "p": 0.66856,
+         "player_id": 8478445,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "M. Schaefer 1+ point",
+         "p": 0.63676,
+         "player_id": 8485366,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "M. Barzal 1+ point",
+         "p": 0.58952,
+         "player_id": 8478445,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        }
+       ],
+       "pJoint": 0.1944,
+       "pLower": 0.1711120977281403,
+       "verified": true,
+       "pIndep": 0.15011442053470464,
+       "lift": 1.295012160107943,
+       "breakEven": 484,
+       "mcHits": 9720,
+       "scenario": {
+        "n": 9720,
+        "shots": 59.544135802469135,
+        "goals": 7.318930041152264,
+        "ppg": 1.7106995884773664,
+        "margin": 1.3298353909465022,
+        "pace": 1.008625401378659
+       }
+      }
+     ]
+    },
+    "8": {
+     "evaluated": 10022,
+     "verified": 82,
+     "finalists": 82,
+     "exposureCap": 3,
+     "picks": [
+      {
+       "family": "8G Game script",
+       "legs": [
+        {
+         "text": "M. Schaefer 1+ blocked shot",
+         "p": 0.80544,
+         "player_id": 8485366,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "J. Trouba 1+ blocked shot",
+         "p": 0.80044,
+         "player_id": 8476885,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "NYI +1.5 puck line",
+         "p": 0.723,
+         "player_id": "TEAM:NYI",
+         "stat": "PL",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "NYI team total over 2.5",
+         "p": 0.62184,
+         "player_id": "TEAM:NYI",
+         "stat": "TT",
+         "line": 2.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "M. Schaefer 1+ point",
+         "p": 0.63676,
+         "player_id": 8485366,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "A. Pelech 1+ blocked shot",
+         "p": 0.77544,
+         "player_id": 8476917,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "M. Barzal 1+ point",
+         "p": 0.58952,
+         "player_id": 8478445,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "M. Barzal 2+ SOG",
+         "p": 0.66856,
+         "player_id": 8478445,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        }
+       ],
+       "pJoint": 0.12022,
+       "pLower": 0.10689910383622854,
+       "verified": true,
+       "pIndep": 0.056167526312687524,
+       "lift": 2.140382671131519,
+       "breakEven": 835,
+       "mcHits": 6011,
+       "scenario": {
+        "n": 6011,
+        "shots": 58.6722675095658,
+        "goals": 7.346697720845118,
+        "ppg": 1.7090334386957244,
+        "margin": 2.0168025286973883,
+        "pace": 1.0074714630559605
+       }
+      },
+      {
+       "family": "8G Game script",
+       "legs": [
+        {
+         "text": "M. Schaefer 1+ blocked shot",
+         "p": 0.80544,
+         "player_id": 8485366,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "J. Trouba 1+ blocked shot",
+         "p": 0.80044,
+         "player_id": 8476885,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "M. Celebrini 1+ point",
+         "p": 0.71448,
+         "player_id": 8484801,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "SJS +1.5 puck line",
+         "p": 0.6897,
+         "player_id": "TEAM:SJS",
+         "stat": "PL",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "SJS team total over 2.5",
+         "p": 0.59436,
+         "player_id": "TEAM:SJS",
+         "stat": "TT",
+         "line": 2.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "A. Pelech 1+ blocked shot",
+         "p": 0.77544,
+         "player_id": 8476917,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "L. Stanley 1+ blocked shot",
+         "p": 0.76918,
+         "player_id": 8479378,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "M. Celebrini 3+ SOG",
+         "p": 0.65462,
+         "player_id": 8484801,
+         "stat": "SOG",
+         "line": 2.5,
+         "side": "over",
+         "team": 1
+        }
+       ],
+       "pJoint": 0.12684,
+       "pLower": 0.08288957590262269,
+       "verified": true,
+       "pIndep": 0.07410630651945142,
+       "lift": 1.7115952198576654,
+       "breakEven": 1106,
+       "mcHits": 6342,
+       "scenario": {
+        "n": 6342,
+        "shots": 58.531062756228316,
+        "goals": 7.005045726900032,
+        "ppg": 1.5050457269000315,
+        "margin": -1.694102806685588,
+        "pace": 1.0067483169522733
+       }
+      },
+      {
+       "family": "8G Game script",
+       "legs": [
+        {
+         "text": "M. Celebrini 1+ point",
+         "p": 0.71448,
+         "player_id": 8484801,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "SJS +1.5 puck line",
+         "p": 0.6897,
+         "player_id": "TEAM:SJS",
+         "stat": "PL",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "SJS team total over 2.5",
+         "p": 0.59436,
+         "player_id": "TEAM:SJS",
+         "stat": "TT",
+         "line": 2.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "A. Pelech 1+ blocked shot",
+         "p": 0.77544,
+         "player_id": 8476917,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "L. Stanley 1+ blocked shot",
+         "p": 0.76918,
+         "player_id": 8479378,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "M. Celebrini 3+ SOG",
+         "p": 0.65462,
+         "player_id": 8484801,
+         "stat": "SOG",
+         "line": 2.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "N. Allan 1+ blocked shot",
+         "p": 0.714,
+         "player_id": 8482700,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "B. Hutton 1+ blocked shot",
+         "p": 0.71598,
+         "player_id": 8477018,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        }
+       ],
+       "pJoint": 0.09868,
+       "pLower": 0.08535910383622855,
+       "verified": true,
+       "pIndep": 0.05660630177933365,
+       "lift": 1.7432688039695787,
+       "breakEven": 1072,
+       "mcHits": 4934,
+       "scenario": {
+        "n": 4934,
+        "shots": 58.46068098905553,
+        "goals": 6.9888528577219295,
+        "ppg": 1.4971625456019457,
+        "margin": -1.686461289014998,
+        "pace": 1.0075482971933045
+       }
+      }
+     ]
+    }
+   }
+  }
+ ]
+}
