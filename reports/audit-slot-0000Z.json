@@ -1,49 +1,81 @@
 {
- "audited_at": "2026-12-05T02:03:22.932448+00:00",
+ "audited_at": "2026-12-05T10:48:16.058298+00:00",
  "source": "slot-0000Z.json",
  "model_version": "v20261106-224110",
  "counts": {
-  "WON": 1,
-  "LOST": 0,
-  "PENDING": 8,
+  "WON": 3,
+  "LOST": 6,
+  "PENDING": 0,
   "VOID-REPRICE": 0
  },
  "by_size": {
   "3": {
-   "n": 1,
-   "won": 1,
-   "expected_wins": 0.5455,
-   "hit_rate": 1.0,
-   "mean_p": 0.5455,
-   "brier": 0.20657025,
-   "logloss": 0.6060524737090116
+   "n": 3,
+   "won": 2,
+   "expected_wins": 1.465027597765363,
+   "hit_rate": 0.6666666666666666,
+   "mean_p": 0.48834253258845434,
+   "brier": 0.21745587392240773,
+   "logloss": 0.6277074434377744
   },
-  "5": null,
-  "8": null
+  "5": {
+   "n": 3,
+   "won": 1,
+   "expected_wins": 0.71252,
+   "hit_rate": 0.3333333333333333,
+   "mean_p": 0.23750666666666667,
+   "brier": 0.18226115466666667,
+   "logloss": 0.531561693537307
+  },
+  "8": {
+   "n": 3,
+   "won": 0,
+   "expected_wins": 0.34574,
+   "hit_rate": 0.0,
+   "mean_p": 0.11524666666666666,
+   "brier": 0.013426325466666666,
+   "logloss": 0.1225382633790953
+  }
  },
  "by_size_independence": {
   "3": {
-   "n": 1,
-   "won": 1,
-   "expected_wins": 0.5455696148892,
-   "hit_rate": 1.0,
-   "mean_p": 0.5455696148892,
-   "brier": 0.20650697491195003,
-   "logloss": 0.6059248651891803
+   "n": 3,
+   "won": 2,
+   "expected_wins": 1.4127986701443969,
+   "hit_rate": 0.6666666666666666,
+   "mean_p": 0.47093289004813227,
+   "brier": 0.20053843399343987,
+   "logloss": 0.5926167414130483
   },
-  "5": null,
-  "8": null
+  "5": {
+   "n": 3,
+   "won": 1,
+   "expected_wins": 0.5579673864848551,
+   "hit_rate": 0.3333333333333333,
+   "mean_p": 0.18598912882828503,
+   "brier": 0.18905439037010777,
+   "logloss": 0.5333217104763567
+  },
+  "8": {
+   "n": 3,
+   "won": 0,
+   "expected_wins": 0.1868801346114726,
+   "hit_rate": 0.0,
+   "mean_p": 0.0622933782038242,
+   "brier": 0.0039502696930581085,
+   "logloss": 0.06435801123209774
+  }
  },
  "legs": {
-  "n": 21,
-  "won": 21,
-  "expected": 16.01514
+  "n": 47,
+  "won": 34,
+  "expected": 33.966802332310394
  },
  "parlays": [
   {
    "game_id": 2026020460,
    "game": "SJS@NYI",
-   "state": "LIVE",
+   "state": "OFF",
    "size": 3,
    "pick": "A",
    "family": "3E Game script",
@@ -51,32 +83,32 @@
    "pLower": 0.44826454504853586,
    "pIndep": 0.49412945098440003,
    "breakEven": 123,
-   "status": "PENDING",
+   "status": "WON",
    "legs": [
     {
      "text": "M. Celebrini 2+ SOG",
      "p": 0.8387,
      "result": "WON",
-     "value": 2
+     "value": 3
     },
     {
      "text": "D. Nurse 1+ blocked shot",
      "p": 0.8076,
      "result": "WON",
-     "value": 1
+     "value": 2
     },
     {
      "text": "NYI +1.5 puck line",
      "p": 0.723,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": -1
     }
    ]
   },
   {
    "game_id": 2026020460,
    "game": "SJS@NYI",
-   "state": "LIVE",
+   "state": "OFF",
    "size": 3,
    "pick": "B",
    "family": "3D Cross-team scenario",
@@ -90,26 +122,26 @@
      "text": "M. Celebrini 2+ SOG",
      "p": 0.8387,
      "result": "WON",
-     "value": 2
+     "value": 3
     },
     {
      "text": "D. Nurse 1+ blocked shot",
      "p": 0.8076,
      "result": "WON",
-     "value": 1
+     "value": 2
     },
     {
      "text": "M. Schaefer 1+ blocked shot",
      "p": 0.80544,
      "result": "WON",
-     "value": 1
+     "value": 2
     }
    ]
   },
   {
    "game_id": 2026020460,
    "game": "SJS@NYI",
-   "state": "LIVE",
+   "state": "OFF",
    "size": 3,
    "pick": "C",
    "family": "3C Goalie workload structure",
@@ -117,32 +149,32 @@
    "pLower": 0.40277731970012925,
    "pIndep": 0.37309960427079675,
    "breakEven": 148,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "M. Schaefer 2+ SOG",
      "p": 0.7822,
      "result": "WON",
-     "value": 4
+     "value": 6
     },
     {
      "text": "B. Horvat 2+ SOG",
      "p": 0.75486,
-     "result": "PENDING",
-     "value": 0
+     "result": "LOST",
+     "value": 1
     },
     {
      "text": "Y. Askarov 23+ saves",
      "p": 0.6262823323103902,
-     "result": "PENDING",
-     "value": 13
+     "result": "WON",
+     "value": 27
     }
    ]
   },
   {
    "game_id": 2026020460,
    "game": "SJS@NYI",
-   "state": "LIVE",
+   "state": "OFF",
    "size": 5,
    "pick": "A",
    "family": "5A Five-on-five offensive environment",
@@ -150,44 +182,44 @@
    "pLower": 0.1789920977281403,
    "pIndep": 0.13364137502027562,
    "breakEven": 459,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "M. Schaefer 2+ SOG",
      "p": 0.7822,
      "result": "WON",
-     "value": 4
+     "value": 6
     },
     {
      "text": "B. Horvat 2+ SOG",
      "p": 0.75486,
-     "result": "PENDING",
-     "value": 0
+     "result": "LOST",
+     "value": 1
     },
     {
      "text": "M. Schaefer 1+ point",
      "p": 0.63676,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     },
     {
      "text": "B. Horvat 1+ point",
      "p": 0.59784,
-     "result": "PENDING",
-     "value": 0
+     "result": "WON",
+     "value": 1
     },
     {
      "text": "M. Barzal 1+ point",
      "p": 0.58952,
      "result": "WON",
-     "value": 1
+     "value": 2
     }
    ]
   },
   {
    "game_id": 2026020460,
    "game": "SJS@NYI",
-   "state": "LIVE",
+   "state": "OFF",
    "size": 5,
    "pick": "B",
    "family": "5F Game script",
@@ -195,25 +227,25 @@
    "pLower": 0.2730376673702255,
    "pIndep": 0.2742115909298749,
    "breakEven": 266,
-   "status": "PENDING",
+   "status": "WON",
    "legs": [
     {
      "text": "M. Celebrini 2+ SOG",
      "p": 0.8387,
      "result": "WON",
-     "value": 2
+     "value": 3
     },
     {
      "text": "D. Nurse 1+ blocked shot",
      "p": 0.8076,
      "result": "WON",
-     "value": 1
+     "value": 2
     },
     {
      "text": "J. Trouba 1+ blocked shot",
      "p": 0.80044,
      "result": "WON",
-     "value": 2
+     "value": 4
     },
     {
      "text": "M. Celebrini 1+ point",
@@ -224,15 +256,15 @@
     {
      "text": "SJS +1.5 puck line",
      "p": 0.6897,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 1
     }
    ]
   },
   {
    "game_id": 2026020460,
    "game": "SJS@NYI",
-   "state": "LIVE",
+   "state": "OFF",
    "size": 5,
    "pick": "C",
    "family": "5A Five-on-five offensive environment",
@@ -240,44 +272,44 @@
    "pLower": 0.1711120977281403,
    "pIndep": 0.15011442053470464,
    "breakEven": 484,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "M. Schaefer 2+ SOG",
      "p": 0.7822,
      "result": "WON",
-     "value": 4
+     "value": 6
     },
     {
      "text": "B. Horvat 2+ SOG",
      "p": 0.75486,
-     "result": "PENDING",
-     "value": 0
+     "result": "LOST",
+     "value": 1
     },
     {
      "text": "M. Barzal 2+ SOG",
      "p": 0.66856,
-     "result": "PENDING",
-     "value": 1
+     "result": "WON",
+     "value": 2
     },
     {
      "text": "M. Schaefer 1+ point",
      "p": 0.63676,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     },
     {
      "text": "M. Barzal 1+ point",
      "p": 0.58952,
      "result": "WON",
-     "value": 1
+     "value": 2
     }
    ]
   },
   {
    "game_id": 2026020460,
    "game": "SJS@NYI",
-   "state": "LIVE",
+   "state": "OFF",
    "size": 8,
    "pick": "A",
    "family": "8G Game script",
@@ -285,62 +317,62 @@
    "pLower": 0.10689910383622854,
    "pIndep": 0.056167526312687524,
    "breakEven": 835,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "M. Schaefer 1+ blocked shot",
      "p": 0.80544,
      "result": "WON",
-     "value": 1
+     "value": 2
     },
     {
      "text": "J. Trouba 1+ blocked shot",
      "p": 0.80044,
      "result": "WON",
-     "value": 2
+     "value": 4
     },
     {
      "text": "NYI +1.5 puck line",
      "p": 0.723,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": -1
     },
     {
      "text": "NYI team total over 2.5",
      "p": 0.62184,
-     "result": "PENDING",
-     "value": null
+     "result": "LOST",
+     "value": 2
     },
     {
      "text": "M. Schaefer 1+ point",
      "p": 0.63676,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     },
     {
      "text": "A. Pelech 1+ blocked shot",
      "p": 0.77544,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     },
     {
      "text": "M. Barzal 1+ point",
      "p": 0.58952,
      "result": "WON",
-     "value": 1
+     "value": 2
     },
     {
      "text": "M. Barzal 2+ SOG",
      "p": 0.66856,
-     "result": "PENDING",
-     "value": 1
+     "result": "WON",
+     "value": 2
     }
    ]
   },
   {
    "game_id": 2026020460,
    "game": "SJS@NYI",
-   "state": "LIVE",
+   "state": "OFF",
    "size": 8,
    "pick": "B",
    "family": "8G Game script",
@@ -348,19 +380,19 @@
    "pLower": 0.08288957590262269,
    "pIndep": 0.07410630651945142,
    "breakEven": 1106,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "M. Schaefer 1+ blocked shot",
      "p": 0.80544,
      "result": "WON",
-     "value": 1
+     "value": 2
     },
     {
      "text": "J. Trouba 1+ blocked shot",
      "p": 0.80044,
      "result": "WON",
-     "value": 2
+     "value": 4
     },
     {
      "text": "M. Celebrini 1+ point",
@@ -371,39 +403,39 @@
     {
      "text": "SJS +1.5 puck line",
      "p": 0.6897,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 1
     },
     {
      "text": "SJS team total over 2.5",
      "p": 0.59436,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 3
     },
     {
      "text": "A. Pelech 1+ blocked shot",
      "p": 0.77544,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     },
     {
      "text": "L. Stanley 1+ blocked shot",
      "p": 0.76918,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     },
     {
      "text": "M. Celebrini 3+ SOG",
      "p": 0.65462,
-     "result": "PENDING",
-     "value": 2
+     "result": "WON",
+     "value": 3
     }
    ]
   },
   {
    "game_id": 2026020460,
    "game": "SJS@NYI",
-   "state": "LIVE",
+   "state": "OFF",
    "size": 8,
    "pick": "C",
    "family": "8G Game script",
@@ -411,7 +443,7 @@
    "pLower": 0.08535910383622855,
    "pIndep": 0.05660630177933365,
    "breakEven": 1072,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "M. Celebrini 1+ point",
@@ -422,43 +454,43 @@
     {
      "text": "SJS +1.5 puck line",
      "p": 0.6897,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 1
     },
     {
      "text": "SJS team total over 2.5",
      "p": 0.59436,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 3
     },
     {
      "text": "A. Pelech 1+ blocked shot",
      "p": 0.77544,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     },
     {
      "text": "L. Stanley 1+ blocked shot",
      "p": 0.76918,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     },
     {
      "text": "M. Celebrini 3+ SOG",
      "p": 0.65462,
-     "result": "PENDING",
-     "value": 2
+     "result": "WON",
+     "value": 3
     },
     {
      "text": "N. Allan 1+ blocked shot",
      "p": 0.714,
-     "result": "PENDING",
+     "result": "VOID",
      "value": null
     },
     {
      "text": "B. Hutton 1+ blocked shot",
      "p": 0.71598,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     }
    ]
