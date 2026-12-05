@@ -1,82 +1,82 @@
 # Parlay audit — slot-1900Z.json
-Audited 2026-11-30T10:49:04.476648+00:00 against official NHL data · model v20261106-224110
+Audited 2026-12-05T23:06:41.524418+00:00 against official NHL data · model v20261106-224110
 
 **Parlays:** 0 won · 9 lost · 0 pending · 0 void/reprice (of 9)
 
 | Size | Settled | Won | Expected wins (model) | Hit rate | Mean model P | Brier joint | Brier indep |
 |---|---|---|---|---|---|---|---|
-| 3 | 3 | 0 | 1.58 | 0% | 52.7% | 0.281 | 0.261 |
-| 5 | 3 | 0 | 1.09 | 0% | 36.3% | 0.134 | 0.075 |
-| 8 | 3 | 0 | 0.08 | 0% | 2.7% | 0.001 | 0.000 |
+| 3 | 3 | 0 | 1.36 | 0% | 45.4% | 0.208 | 0.192 |
+| 5 | 3 | 0 | 0.73 | 0% | 24.5% | 0.062 | 0.031 |
+| 8 | 3 | 0 | 0.30 | 0% | 9.9% | 0.010 | 0.003 |
 
-**Settled legs:** 17/48 won vs 33.5 expected by the model.
+**Settled legs:** 25/48 won vs 33.6 expected by the model.
 
 _Small samples: a single night cannot validate or refute the model — compare against the 24,535-combination historical validation._
 
-## MIN @ CHI — MIN 2 @ CHI 3 · OFF (REG)
-**3-leg A · 3E Game script** — model 58.3% · break-even -125 → **LOST**
-- ✅ MIN +1.5 puck line (model 85%) — actual: -1
-- ❌ M. Boldy 2+ SOG (model 84%) — actual: 1
-- ✅ J. Eriksson Ek 2+ SOG (model 81%) — actual: 3
+## CBJ @ NSH — CBJ 2 @ NSH 1 · OFF (REG)
+**3-leg A · 3E Game script** — model 46.9% · break-even +133 → **LOST**
+- ❌ Z. Werenski 2+ SOG (model 82%) — actual: 1
+- ✅ Z. Werenski 1+ blocked shot (model 80%) — actual: 3
+- ✅ CBJ +1.5 puck line (model 71%) — actual: 1
 
-**3-leg B · 3D Cross-team scenario** — model 54.6% · break-even -108 → **LOST**
-- ❌ M. Boldy 2+ SOG (model 84%) — actual: 1
-- ✅ I. Cole 1+ blocked shot (model 81%) — actual: 3
-- ✅ J. Eriksson Ek 2+ SOG (model 81%) — actual: 3
+**3-leg B · 3D Cross-team scenario** — model 49.2% · break-even +122 → **LOST**
+- ❌ Z. Werenski 2+ SOG (model 82%) — actual: 1
+- ✅ Z. Werenski 1+ blocked shot (model 80%) — actual: 3
+- ✅ F. Forsberg 2+ SOG (model 75%) — actual: 5
 
-**3-leg C · 3B Team offensive scenario** — model 45.3% · break-even +135 → **LOST**
-- ❌ K. Kaprizov 2+ SOG (model 79%) — actual: 1
-- ❌ M. Boldy 1+ point (model 73%) — actual: 0
-- ❌ K. Kaprizov 1+ point (model 68%) — actual: 0
+**3-leg C · 3C Goalie workload structure** — model 40.1% · break-even +168 → **LOST**
+- ✅ F. Forsberg 2+ SOG (model 75%) — actual: 5
+- ❌ R. Josi 2+ SOG (model 72%) — actual: 1
+- ❌ C. Talbot 23+ saves (model 63%) — actual: 20
 
-**5-leg A · 5F Game script** — model 38.4% · break-even +179 → **LOST**
-- ✅ MIN +1.5 puck line (model 85%) — actual: -1
-- ❌ MIN team total over 2.5 (model 69%) — actual: 2
-- ❌ M. Boldy 1+ point (model 73%) — actual: 0
-- ❌ K. Kaprizov 2+ SOG (model 79%) — actual: 1
-- ❌ K. Kaprizov 1+ point (model 68%) — actual: 0
+**5-leg A · 5F Game script** — model 30.4% · break-even +283 → **LOST**
+- ❌ Z. Werenski 2+ SOG (model 82%) — actual: 1
+- ✅ CBJ +1.5 puck line (model 71%) — actual: 1
+- ❌ CBJ team total over 2.5 (model 62%) — actual: 2
+- ❌ Z. Werenski 1+ point (model 66%) — actual: 0
+- ✅ Z. Werenski 1+ blocked shot (model 80%) — actual: 3
 
-**5-leg B · 5F Game script** — model 40.6% · break-even +163 → **LOST**
-- ✅ MIN +1.5 puck line (model 85%) — actual: -1
-- ❌ M. Boldy 2+ SOG (model 84%) — actual: 1
-- ❌ M. Boldy 1+ point (model 73%) — actual: 0
-- ❌ MIN team total over 2.5 (model 69%) — actual: 2
-- ✅ J. Eriksson Ek 2+ SOG (model 81%) — actual: 3
+**5-leg B · 5D High-tempo matchup** — model 18.2% · break-even +518 → **LOST**
+- ✅ F. Forsberg 2+ SOG (model 75%) — actual: 5
+- ❌ R. Josi 2+ SOG (model 72%) — actual: 1
+- ❌ S. Stamkos 2+ SOG (model 72%) — actual: 1
+- ✅ A. Fantilli 2+ SOG (model 71%) — actual: 2
+- ❌ J. Marchessault 2+ SOG (model 64%) — actual: 1
 
-**5-leg C · 5E Balanced cross-team structure** — model 29.8% · break-even +292 → **LOST**
-- ✅ J. Brodin 1+ blocked shot (model 81%) — actual: 4
-- ✅ I. Cole 1+ blocked shot (model 81%) — actual: 3
-- ❌ K. Kaprizov 2+ SOG (model 79%) — actual: 1
-- ❌ J. Spurgeon 1+ blocked shot (model 77%) — actual: 0
-- ✅ A. Vlasic 1+ blocked shot (model 76%) — actual: 3
+**5-leg C · 5F Game script** — model 24.9% · break-even +342 → **LOST**
+- ✅ CBJ +1.5 puck line (model 71%) — actual: 1
+- ❌ CBJ team total over 2.5 (model 62%) — actual: 2
+- ❌ Z. Werenski 1+ point (model 66%) — actual: 0
+- ✅ B. Skjei 1+ blocked shot (model 76%) — actual: 1
+- ✅ D. Fabbro 1+ blocked shot (model 75%) — actual: 2
 
-**8-leg A · 8B Concentrated offensive production** — model 3.1% · break-even +5124 → **LOST**
-- ❌ K. Kaprizov 1+ point (model 68%) — actual: 0
-- ❌ M. Boldy 3+ SOG (model 66%) — actual: 1
-- ❌ B. Faber 2+ SOG (model 64%) — actual: 1
-- ❌ B. Faber 1+ point (model 55%) — actual: 0
-- ❌ M. Boldy 1+ assist (model 57%) — actual: 0
-- ❌ K. Kaprizov 3+ SOG (model 58%) — actual: 1
-- ❌ F. Nazar 2+ SOG (model 61%) — actual: 1
-- ✅ S. Rinzel 2+ SOG (model 56%) — actual: 2
+**8-leg A · 8G Game script** — model 11.1% · break-even +925 → **LOST**
+- ✅ NSH +1.5 puck line (model 70%) — actual: -1
+- ❌ NSH team total over 2.5 (model 61%) — actual: 1
+- ✅ S. Stamkos 1+ point (model 59%) — actual: 1
+- ❌ S. Stamkos 2+ SOG (model 72%) — actual: 1
+- ❌ R. O'Reilly 1+ point (model 62%) — actual: 0
+- ✅ F. Forsberg 1+ point (model 60%) — actual: 1
+- ✅ R. Josi 1+ point (model 58%) — actual: 1
+- ❌ R. Josi 2+ SOG (model 72%) — actual: 1
 
-**8-leg B · 8A Shot-dominant game** — model 2.3% · break-even +8939 → **LOST**
-- ❌ M. Boldy 3+ SOG (model 66%) — actual: 1
-- ✅ B. Coleman 2+ SOG (model 64%) — actual: 3
-- ❌ B. Faber 2+ SOG (model 64%) — actual: 1
-- ❌ R. Kantserov 2+ SOG (model 62%) — actual: 1
-- ✅ J. Eriksson Ek 3+ SOG (model 60%) — actual: 3
-- ❌ F. Nazar 2+ SOG (model 61%) — actual: 1
-- ❌ K. Kaprizov 3+ SOG (model 58%) — actual: 1
-- ✅ S. Rinzel 2+ SOG (model 56%) — actual: 2
+**8-leg B · 8G Game script** — model 10.6% · break-even +976 → **LOST**
+- ✅ NSH +1.5 puck line (model 70%) — actual: -1
+- ❌ NSH team total over 2.5 (model 61%) — actual: 1
+- ✅ S. Stamkos 1+ point (model 59%) — actual: 1
+- ❌ S. Stamkos 2+ SOG (model 72%) — actual: 1
+- ❌ R. O'Reilly 1+ point (model 62%) — actual: 0
+- ✅ F. Forsberg 1+ point (model 60%) — actual: 1
+- ✅ R. Josi 1+ point (model 58%) — actual: 1
+- ✅ B. Skjei 1+ blocked shot (model 76%) — actual: 1
 
-**8-leg C · 8F Cross-team high-event scenario** — model 2.6% · break-even +6655 → **LOST**
-- ❌ M. Boldy 3+ SOG (model 66%) — actual: 1
-- ❌ J. Eriksson Ek 1+ point (model 61%) — actual: 0
-- ✅ J. Eriksson Ek 3+ SOG (model 60%) — actual: 3
-- ❌ B. Faber 2+ SOG (model 64%) — actual: 1
-- ✅ B. Coleman 2+ SOG (model 64%) — actual: 3
-- ❌ R. Kantserov 2+ SOG (model 62%) — actual: 1
-- ❌ F. Nazar 2+ SOG (model 61%) — actual: 1
-- ✅ S. Rinzel 2+ SOG (model 56%) — actual: 2
+**8-leg C · 8D Multi-line production** — model 7.9% · break-even +1412 → **LOST**
+- ✅ B. Skjei 1+ blocked shot (model 76%) — actual: 1
+- ✅ D. Fabbro 1+ blocked shot (model 75%) — actual: 2
+- ❌ I. Provorov 1+ blocked shot (model 74%) — actual: 0
+- ❌ N. Perbix 1+ blocked shot (model 73%) — actual: 0
+- ✅ R. Josi 1+ blocked shot (model 73%) — actual: 3
+- ✅ A. Fantilli 2+ SOG (model 71%) — actual: 2
+- ❌ D. Severson 1+ blocked shot (model 71%) — actual: 0
+- ❌ E. Gudbranson 1+ blocked shot (model 70%) — actual: 0
 
