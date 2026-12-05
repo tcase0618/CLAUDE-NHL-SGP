@@ -1,0 +1,652 @@
+{
+ "generated_at": "2026-12-05T01:02:19.932Z",
+ "model_version": "v20261106-224110",
+ "data_through": "2026-12-04 03:00:00+00:00",
+ "sims": 50000,
+ "games": [
+  {
+   "game_id": 2026020462,
+   "start_utc": "2026-12-05 02:00:00+00:00",
+   "away": "BUF",
+   "home": "VAN",
+   "sizes": {
+    "3": {
+     "evaluated": 11466,
+     "verified": 96,
+     "finalists": 96,
+     "exposureCap": 2,
+     "picks": [
+      {
+       "family": "3E Game script",
+       "legs": [
+        {
+         "text": "BUF +1.5 puck line",
+         "p": 0.80192,
+         "player_id": "TEAM:BUF",
+         "stat": "PL",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "T. Thompson 2+ SOG",
+         "p": 0.79518,
+         "player_id": 8479420,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "F. Hronek 1+ blocked shot",
+         "p": 0.797,
+         "player_id": 8479425,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        }
+       ],
+       "pJoint": 0.51272,
+       "pLower": 0.4716245450485358,
+       "verified": true,
+       "pIndep": 0.50767502874712,
+       "lift": 1.0099374028014148,
+       "breakEven": 112,
+       "mcHits": 25636,
+       "scenario": {
+        "n": 25636,
+        "shots": 54.23568419410204,
+        "goals": 6.106256826337963,
+        "ppg": 1.241262287408332,
+        "margin": -1.7367764081760024,
+        "pace": 1.0021363832631969
+       }
+      },
+      {
+       "family": "3D Cross-team scenario",
+       "legs": [
+        {
+         "text": "F. Hronek 1+ blocked shot",
+         "p": 0.797,
+         "player_id": 8479425,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "T. Thompson 2+ SOG",
+         "p": 0.79518,
+         "player_id": 8479420,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "M. Samuelsson 1+ blocked shot",
+         "p": 0.7787,
+         "player_id": 8480807,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        }
+       ],
+       "pJoint": 0.49296,
+       "pLower": 0.45186454504853585,
+       "verified": true,
+       "pIndep": 0.49195063697416,
+       "lift": 1.002051756721057,
+       "breakEven": 121,
+       "mcHits": 24648,
+       "scenario": {
+        "n": 24648,
+        "shots": 54.44226712106459,
+        "goals": 6.151574164232392,
+        "ppg": 1.2624959428756897,
+        "margin": -0.8674131775397598,
+        "pace": 1.0023549286354212
+       }
+      },
+      {
+       "family": "3A Shot-volume structure",
+       "legs": [
+        {
+         "text": "J. Quinn 2+ SOG",
+         "p": 0.75726,
+         "player_id": 8482097,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "J. DeBrusk 2+ SOG",
+         "p": 0.70658,
+         "player_id": 8478498,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "R. Dahlin 2+ SOG",
+         "p": 0.66028,
+         "player_id": 8480839,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        }
+       ],
+       "pJoint": 0.35564,
+       "pLower": 0.3299265681170497,
+       "verified": true,
+       "pIndep": 0.353913467620608,
+       "lift": 1.0048784025965434,
+       "breakEven": 203,
+       "mcHits": 17782,
+       "scenario": {
+        "n": 17782,
+        "shots": 56.45647283770104,
+        "goals": 6.387189292543021,
+        "ppg": 1.3324148014846473,
+        "margin": -0.9101900798560342,
+        "pace": 1.0070347450350954
+       }
+      }
+     ]
+    },
+    "5": {
+     "evaluated": 16443,
+     "verified": 113,
+     "finalists": 113,
+     "exposureCap": 3,
+     "picks": [
+      {
+       "family": "5F Game script",
+       "legs": [
+        {
+         "text": "BUF +1.5 puck line",
+         "p": 0.80192,
+         "player_id": "TEAM:BUF",
+         "stat": "PL",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "BUF team total over 2.5",
+         "p": 0.68452,
+         "player_id": "TEAM:BUF",
+         "stat": "TT",
+         "line": 2.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "R. Dahlin 1+ point",
+         "p": 0.67848,
+         "player_id": 8480839,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "J. Quinn 2+ SOG",
+         "p": 0.75726,
+         "player_id": 8482097,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "M. Samuelsson 1+ blocked shot",
+         "p": 0.7787,
+         "player_id": 8480807,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        }
+       ],
+       "pJoint": 0.31326,
+       "pLower": 0.2704576673702255,
+       "verified": true,
+       "pIndep": 0.22157009460826785,
+       "lift": 1.4138189567226493,
+       "breakEven": 270,
+       "mcHits": 15663,
+       "scenario": {
+        "n": 15663,
+        "shots": 55.631807444295475,
+        "goals": 7.050309646938645,
+        "ppg": 1.4686203153929642,
+        "margin": -2.286598991253272,
+        "pace": 1.0049945664217073
+       }
+      },
+      {
+       "family": "5F Game script",
+       "legs": [
+        {
+         "text": "BUF +1.5 puck line",
+         "p": 0.80192,
+         "player_id": "TEAM:BUF",
+         "stat": "PL",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "T. Thompson 2+ SOG",
+         "p": 0.79518,
+         "player_id": 8479420,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "BUF team total over 2.5",
+         "p": 0.68452,
+         "player_id": "TEAM:BUF",
+         "stat": "TT",
+         "line": 2.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "R. Dahlin 1+ point",
+         "p": 0.67848,
+         "player_id": 8480839,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "F. Hronek 1+ blocked shot",
+         "p": 0.797,
+         "player_id": 8479425,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        }
+       ],
+       "pJoint": 0.33846,
+       "pLower": 0.313031997284063,
+       "verified": true,
+       "pIndep": 0.2392646405339504,
+       "lift": 1.4145842830962492,
+       "breakEven": 219,
+       "mcHits": 16923,
+       "scenario": {
+        "n": 16923,
+        "shots": 55.48372038054718,
+        "goals": 7.033741062459375,
+        "ppg": 1.4639248360219819,
+        "margin": -2.282928558766176,
+        "pace": 1.0046951666809822
+       }
+      },
+      {
+       "family": "5F Game script",
+       "legs": [
+        {
+         "text": "BUF team total over 2.5",
+         "p": 0.68452,
+         "player_id": "TEAM:BUF",
+         "stat": "TT",
+         "line": 2.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "R. Dahlin 1+ point",
+         "p": 0.67848,
+         "player_id": 8480839,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "BUF moneyline",
+         "p": 0.61226,
+         "player_id": "TEAM:BUF",
+         "stat": "ML",
+         "line": 0,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "M. Samuelsson 1+ blocked shot",
+         "p": 0.7787,
+         "player_id": 8480807,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "T. Thompson 1+ point",
+         "p": 0.58468,
+         "player_id": 8479420,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        }
+       ],
+       "pJoint": 0.25884,
+       "pLower": 0.23555209772814031,
+       "verified": true,
+       "pIndep": 0.13450550274309606,
+       "lift": 1.9243822350850686,
+       "breakEven": 325,
+       "mcHits": 12942,
+       "scenario": {
+        "n": 12942,
+        "shots": 55.031679802194404,
+        "goals": 7.121464997681966,
+        "ppg": 1.570081903878844,
+        "margin": -2.8267655694637615,
+        "pace": 1.0040700965641713
+       }
+      }
+     ]
+    },
+    "8": {
+     "evaluated": 12579,
+     "verified": 70,
+     "finalists": 70,
+     "exposureCap": 3,
+     "picks": [
+      {
+       "family": "8B Concentrated offensive production",
+       "legs": [
+        {
+         "text": "R. Dahlin 2+ SOG",
+         "p": 0.66028,
+         "player_id": 8480839,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "B. Boeser 2+ SOG",
+         "p": 0.61842,
+         "player_id": 8478444,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "B. Boeser 1+ point",
+         "p": 0.5809,
+         "player_id": 8478444,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "F. Hronek 1+ point",
+         "p": 0.55092,
+         "player_id": 8479425,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "Z. Benson 2+ SOG",
+         "p": 0.63262,
+         "player_id": 8484145,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "Z. Benson 1+ point",
+         "p": 0.5623,
+         "player_id": 8484145,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "R. Dahlin 1+ assist",
+         "p": 0.5942,
+         "player_id": 8480839,
+         "stat": "A",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "F. Hronek 2+ SOG",
+         "p": 0.5822,
+         "player_id": 8479425,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        }
+       ],
+       "pJoint": 0.02986,
+       "pLower": 0.018263157190886184,
+       "verified": true,
+       "pIndep": 0.01624701331242368,
+       "lift": 1.8378762561342161,
+       "breakEven": 5376,
+       "mcHits": 1493,
+       "scenario": {
+        "n": 1493,
+        "shots": 60.43536503683858,
+        "goals": 8.768251841929002,
+        "ppg": 1.9966510381781648,
+        "margin": -0.855324849296718,
+        "pace": 1.0146494077422519
+       }
+      },
+      {
+       "family": "8A Shot-dominant game",
+       "legs": [
+        {
+         "text": "J. Quinn 2+ SOG",
+         "p": 0.75726,
+         "player_id": 8482097,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "J. DeBrusk 2+ SOG",
+         "p": 0.70658,
+         "player_id": 8478498,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "R. Dahlin 2+ SOG",
+         "p": 0.66028,
+         "player_id": 8480839,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "Z. Benson 2+ SOG",
+         "p": 0.63262,
+         "player_id": 8484145,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "B. Boeser 2+ SOG",
+         "p": 0.61842,
+         "player_id": 8478444,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "T. Thompson 3+ SOG",
+         "p": 0.58482,
+         "player_id": 8479420,
+         "stat": "SOG",
+         "line": 2.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "F. Hronek 2+ SOG",
+         "p": 0.5822,
+         "player_id": 8479425,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "J. Doan 2+ SOG",
+         "p": 0.57938,
+         "player_id": 8482659,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        }
+       ],
+       "pJoint": 0.03096,
+       "pLower": 0.01936315719088618,
+       "verified": true,
+       "pIndep": 0.027122269068121076,
+       "lift": 1.1414974138867204,
+       "breakEven": 5064,
+       "mcHits": 1548,
+       "scenario": {
+        "n": 1548,
+        "shots": 62.866279069767444,
+        "goals": 7.153100775193798,
+        "ppg": 1.5652454780361758,
+        "margin": -1.1065891472868217,
+        "pace": 1.0220997512956613
+       }
+      },
+      {
+       "family": "8G Game script",
+       "legs": [
+        {
+         "text": "VAN team total under 3.5",
+         "p": 0.69254,
+         "player_id": "TEAM:VAN",
+         "stat": "TT",
+         "line": 3.5,
+         "side": "under",
+         "team": 0
+        },
+        {
+         "text": "BUF moneyline",
+         "p": 0.61226,
+         "player_id": "TEAM:BUF",
+         "stat": "ML",
+         "line": 0,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "C. Timmins 1+ blocked shot",
+         "p": 0.7576,
+         "player_id": 8479982,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "J. Oleksiak 1+ blocked shot",
+         "p": 0.72984,
+         "player_id": 8476467,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "Z. Benson 2+ SOG",
+         "p": 0.63262,
+         "player_id": 8484145,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "Z. Benson 1+ point",
+         "p": 0.5623,
+         "player_id": 8484145,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "R. Dahlin 1+ assist",
+         "p": 0.5942,
+         "player_id": 8480839,
+         "stat": "A",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "T. Thompson 1+ point",
+         "p": 0.58468,
+         "player_id": 8479420,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        }
+       ],
+       "pJoint": 0.07332,
+       "pLower": 0.05999910383622854,
+       "verified": true,
+       "pIndep": 0.030097107391286692,
+       "lift": 2.4361145091712904,
+       "breakEven": 1567,
+       "mcHits": 3666,
+       "scenario": {
+        "n": 3666,
+        "shots": 55.715220949263504,
+        "goals": 6.935624659028915,
+        "ppg": 1.5534642662302236,
+        "margin": -3.480087288597927,
+        "pace": 1.0048480340352295
+       }
+      }
+     ]
+    }
+   }
+  }
+ ]
+}
