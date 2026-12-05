@@ -1,0 +1,652 @@
+{
+ "generated_at": "2026-12-05T18:01:46.780Z",
+ "model_version": "v20261106-224110",
+ "data_through": "2026-12-05 03:00:00+00:00",
+ "sims": 50000,
+ "games": [
+  {
+   "game_id": 2026020466,
+   "start_utc": "2026-12-05 19:00:00+00:00",
+   "away": "CBJ",
+   "home": "NSH",
+   "sizes": {
+    "3": {
+     "evaluated": 12711,
+     "verified": 120,
+     "finalists": 120,
+     "exposureCap": 2,
+     "picks": [
+      {
+       "family": "3E Game script",
+       "legs": [
+        {
+         "text": "Z. Werenski 2+ SOG",
+         "p": 0.8249,
+         "player_id": 8478460,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "Z. Werenski 1+ blocked shot",
+         "p": 0.80358,
+         "player_id": 8478460,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "CBJ +1.5 puck line",
+         "p": 0.7122,
+         "player_id": "TEAM:CBJ",
+         "stat": "PL",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        }
+       ],
+       "pJoint": 0.46944,
+       "pLower": 0.42834454504853586,
+       "verified": true,
+       "pIndep": 0.4674069976564319,
+       "lift": 1.0043495333911592,
+       "breakEven": 133,
+       "mcHits": 23472,
+       "scenario": {
+        "n": 23472,
+        "shots": 56.39864519427403,
+        "goals": 6.033188479890934,
+        "ppg": 1.0769853442399455,
+        "margin": -1.3283486707566463,
+        "pace": 1.0016707679981793
+       }
+      },
+      {
+       "family": "3D Cross-team scenario",
+       "legs": [
+        {
+         "text": "Z. Werenski 2+ SOG",
+         "p": 0.8249,
+         "player_id": 8478460,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "Z. Werenski 1+ blocked shot",
+         "p": 0.80358,
+         "player_id": 8478460,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "F. Forsberg 2+ SOG",
+         "p": 0.7502,
+         "player_id": 8476887,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        }
+       ],
+       "pJoint": 0.49214,
+       "pLower": 0.45104454504853586,
+       "verified": true,
+       "pIndep": 0.4905257992154719,
+       "lift": 1.0032907561378215,
+       "breakEven": 122,
+       "mcHits": 24607,
+       "scenario": {
+        "n": 24607,
+        "shots": 57.51680416141748,
+        "goals": 6.262079895964563,
+        "ppg": 1.130084935181046,
+        "margin": -0.019059617182102653,
+        "pace": 1.00404909909675
+       }
+      },
+      {
+       "family": "3C Goalie workload structure",
+       "legs": [
+        {
+         "text": "F. Forsberg 2+ SOG",
+         "p": 0.7502,
+         "player_id": 8476887,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "R. Josi 2+ SOG",
+         "p": 0.72376,
+         "player_id": 8474600,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "C. Talbot 23+ saves",
+         "p": 0.6329919481763646,
+         "player_id": 8475660,
+         "stat": "SV",
+         "line": 22.5,
+         "side": "over",
+         "team": 1
+        }
+       ],
+       "pJoint": 0.400883766485206,
+       "pLower": 0.37349348841997215,
+       "verified": true,
+       "pIndep": 0.34308376783537603,
+       "lift": 1.1684719711879943,
+       "breakEven": 168,
+       "mcHits": 17600,
+       "scenario": {
+        "n": 17600,
+        "shots": 60.34034090909091,
+        "goals": 6.33625,
+        "ppg": 1.1488636363636364,
+        "margin": 0.12420454545454546,
+        "pace": 1.0101979524303566
+       }
+      }
+     ]
+    },
+    "5": {
+     "evaluated": 18793,
+     "verified": 96,
+     "finalists": 96,
+     "exposureCap": 3,
+     "picks": [
+      {
+       "family": "5F Game script",
+       "legs": [
+        {
+         "text": "Z. Werenski 2+ SOG",
+         "p": 0.8249,
+         "player_id": 8478460,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "CBJ +1.5 puck line",
+         "p": 0.7122,
+         "player_id": "TEAM:CBJ",
+         "stat": "PL",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "CBJ team total over 2.5",
+         "p": 0.62258,
+         "player_id": "TEAM:CBJ",
+         "stat": "TT",
+         "line": 2.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "Z. Werenski 1+ point",
+         "p": 0.66448,
+         "player_id": 8478460,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "Z. Werenski 1+ blocked shot",
+         "p": 0.80358,
+         "player_id": 8478460,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        }
+       ],
+       "pJoint": 0.30364,
+       "pLower": 0.2608376673702255,
+       "verified": true,
+       "pIndep": 0.1896918645655529,
+       "lift": 1.6007012250916508,
+       "breakEven": 283,
+       "mcHits": 15182,
+       "scenario": {
+        "n": 15182,
+        "shots": 57.76083519957845,
+        "goals": 7.047753919114741,
+        "ppg": 1.2997628770912923,
+        "margin": -1.8298643130022394,
+        "pace": 1.0047937492587133
+       }
+      },
+      {
+       "family": "5D High-tempo matchup",
+       "legs": [
+        {
+         "text": "F. Forsberg 2+ SOG",
+         "p": 0.7502,
+         "player_id": 8476887,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "R. Josi 2+ SOG",
+         "p": 0.72376,
+         "player_id": 8474600,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "S. Stamkos 2+ SOG",
+         "p": 0.71906,
+         "player_id": 8474564,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "A. Fantilli 2+ SOG",
+         "p": 0.71246,
+         "player_id": 8484166,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "J. Marchessault 2+ SOG",
+         "p": 0.6441,
+         "player_id": 8476539,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        }
+       ],
+       "pJoint": 0.18192,
+       "pLower": 0.16191309306170373,
+       "verified": true,
+       "pIndep": 0.1782763270618971,
+       "lift": 1.0204383442162672,
+       "breakEven": 518,
+       "mcHits": 9096,
+       "scenario": {
+        "n": 9096,
+        "shots": 60.90270448548813,
+        "goals": 6.697779243623571,
+        "ppg": 1.235268249780123,
+        "margin": 0.18370712401055408,
+        "pace": 1.0108816237135634
+       }
+      },
+      {
+       "family": "5F Game script",
+       "legs": [
+        {
+         "text": "CBJ +1.5 puck line",
+         "p": 0.7122,
+         "player_id": "TEAM:CBJ",
+         "stat": "PL",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "CBJ team total over 2.5",
+         "p": 0.62258,
+         "player_id": "TEAM:CBJ",
+         "stat": "TT",
+         "line": 2.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "Z. Werenski 1+ point",
+         "p": 0.66448,
+         "player_id": 8478460,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "B. Skjei 1+ blocked shot",
+         "p": 0.75724,
+         "player_id": 8476869,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "D. Fabbro 1+ blocked shot",
+         "p": 0.74588,
+         "player_id": 8479371,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        }
+       ],
+       "pJoint": 0.24938,
+       "pLower": 0.2260920977281403,
+       "verified": true,
+       "pIndep": 0.16059441464994154,
+       "lift": 1.5528559977854173,
+       "breakEven": 342,
+       "mcHits": 12469,
+       "scenario": {
+        "n": 12469,
+        "shots": 57.2639345577031,
+        "goals": 7.015478386398268,
+        "ppg": 1.293367551527789,
+        "margin": -1.8169861255914668,
+        "pace": 1.0031070577820087
+       }
+      }
+     ]
+    },
+    "8": {
+     "evaluated": 17346,
+     "verified": 120,
+     "finalists": 120,
+     "exposureCap": 3,
+     "picks": [
+      {
+       "family": "8G Game script",
+       "legs": [
+        {
+         "text": "NSH +1.5 puck line",
+         "p": 0.6994,
+         "player_id": "TEAM:NSH",
+         "stat": "PL",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "NSH team total over 2.5",
+         "p": 0.60894,
+         "player_id": "TEAM:NSH",
+         "stat": "TT",
+         "line": 2.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "S. Stamkos 1+ point",
+         "p": 0.59056,
+         "player_id": 8474564,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "S. Stamkos 2+ SOG",
+         "p": 0.71906,
+         "player_id": 8474564,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "R. O'Reilly 1+ point",
+         "p": 0.61706,
+         "player_id": 8475158,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "F. Forsberg 1+ point",
+         "p": 0.60072,
+         "player_id": 8476887,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "R. Josi 1+ point",
+         "p": 0.5803,
+         "player_id": 8474600,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "R. Josi 2+ SOG",
+         "p": 0.72376,
+         "player_id": 8474600,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        }
+       ],
+       "pJoint": 0.11092,
+       "pLower": 0.09759910383622855,
+       "verified": true,
+       "pIndep": 0.026237451712719143,
+       "lift": 4.22754470268274,
+       "breakEven": 925,
+       "mcHits": 5546,
+       "scenario": {
+        "n": 5546,
+        "shots": 59.64713306887847,
+        "goals": 7.920302921024161,
+        "ppg": 1.6703930760908763,
+        "margin": 2.286332491886044,
+        "pace": 1.0081379758916174
+       }
+      },
+      {
+       "family": "8G Game script",
+       "legs": [
+        {
+         "text": "NSH +1.5 puck line",
+         "p": 0.6994,
+         "player_id": "TEAM:NSH",
+         "stat": "PL",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "NSH team total over 2.5",
+         "p": 0.60894,
+         "player_id": "TEAM:NSH",
+         "stat": "TT",
+         "line": 2.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "S. Stamkos 1+ point",
+         "p": 0.59056,
+         "player_id": 8474564,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "S. Stamkos 2+ SOG",
+         "p": 0.71906,
+         "player_id": 8474564,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "R. O'Reilly 1+ point",
+         "p": 0.61706,
+         "player_id": 8475158,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "F. Forsberg 1+ point",
+         "p": 0.60072,
+         "player_id": 8476887,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "R. Josi 1+ point",
+         "p": 0.5803,
+         "player_id": 8474600,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "B. Skjei 1+ blocked shot",
+         "p": 0.75724,
+         "player_id": 8476869,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        }
+       ],
+       "pJoint": 0.10626,
+       "pLower": 0.09293910383622854,
+       "verified": true,
+       "pIndep": 0.02701918995620117,
+       "lift": 3.9327603889032314,
+       "breakEven": 976,
+       "mcHits": 5313,
+       "scenario": {
+        "n": 5313,
+        "shots": 58.86015433841521,
+        "goals": 7.824392998306042,
+        "ppg": 1.634669678147939,
+        "margin": 2.2569169960474307,
+        "pace": 1.0069490081281642
+       }
+      },
+      {
+       "family": "8D Multi-line production",
+       "legs": [
+        {
+         "text": "B. Skjei 1+ blocked shot",
+         "p": 0.75724,
+         "player_id": 8476869,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "D. Fabbro 1+ blocked shot",
+         "p": 0.74588,
+         "player_id": 8479371,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "I. Provorov 1+ blocked shot",
+         "p": 0.73504,
+         "player_id": 8478500,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "N. Perbix 1+ blocked shot",
+         "p": 0.72592,
+         "player_id": 8480246,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "R. Josi 1+ blocked shot",
+         "p": 0.7265,
+         "player_id": 8474600,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "A. Fantilli 2+ SOG",
+         "p": 0.71246,
+         "player_id": 8484166,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "D. Severson 1+ blocked shot",
+         "p": 0.70846,
+         "player_id": 8476923,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "E. Gudbranson 1+ blocked shot",
+         "p": 0.69568,
+         "player_id": 8475790,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        }
+       ],
+       "pJoint": 0.07944,
+       "pLower": 0.06611910383622854,
+       "verified": true,
+       "pIndep": 0.07809081509536737,
+       "lift": 1.0172771266759726,
+       "breakEven": 1412,
+       "mcHits": 3972,
+       "scenario": {
+        "n": 3972,
+        "shots": 57.75327291037261,
+        "goals": 6.329305135951661,
+        "ppg": 1.1374622356495467,
+        "margin": -0.15307150050352467,
+        "pace": 1.0048039566954337
+       }
+      }
+     ]
+    }
+   }
+  }
+ ]
+}
