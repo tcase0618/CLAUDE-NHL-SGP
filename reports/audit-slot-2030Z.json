@@ -1,33 +1,81 @@
 {
- "audited_at": "2026-12-05T23:06:42.395483+00:00",
+ "audited_at": "2026-12-06T10:48:19.024333+00:00",
  "source": "slot-2030Z.json",
  "model_version": "v20261106-224110",
  "counts": {
-  "WON": 0,
-  "LOST": 0,
-  "PENDING": 9,
+  "WON": 1,
+  "LOST": 8,
+  "PENDING": 0,
   "VOID-REPRICE": 0
  },
  "by_size": {
-  "3": null,
-  "5": null,
-  "8": null
+  "3": {
+   "n": 3,
+   "won": 1,
+   "expected_wins": 1.38308,
+   "hit_rate": 0.3333333333333333,
+   "mean_p": 0.4610266666666667,
+   "brier": 0.21094357066666666,
+   "logloss": 0.6110132519673728
+  },
+  "5": {
+   "n": 3,
+   "won": 0,
+   "expected_wins": 0.5961,
+   "hit_rate": 0.0,
+   "mean_p": 0.1987,
+   "brier": 0.0484194748,
+   "logloss": 0.22894863512486752
+  },
+  "8": {
+   "n": 3,
+   "won": 0,
+   "expected_wins": 0.30588,
+   "hit_rate": 0.0,
+   "mean_p": 0.10196,
+   "brier": 0.010600267466666665,
+   "logloss": 0.10766753405275208
+  }
  },
  "by_size_independence": {
-  "3": null,
-  "5": null,
-  "8": null
+  "3": {
+   "n": 3,
+   "won": 1,
+   "expected_wins": 1.3796347668470401,
+   "hit_rate": 0.3333333333333333,
+   "mean_p": 0.45987825561568,
+   "brier": 0.21000824732991719,
+   "logloss": 0.6088947314194829
+  },
+  "5": {
+   "n": 3,
+   "won": 0,
+   "expected_wins": 0.5544453559254814,
+   "hit_rate": 0.0,
+   "mean_p": 0.18481511864182712,
+   "brier": 0.045513870153839675,
+   "logloss": 0.21348299546163463
+  },
+  "8": {
+   "n": 3,
+   "won": 0,
+   "expected_wins": 0.23105328165655833,
+   "hit_rate": 0.0,
+   "mean_p": 0.07701776055218611,
+   "brier": 0.006185939606306274,
+   "logloss": 0.08029533143105644
+  }
  },
  "legs": {
-  "n": 23,
-  "won": 23,
-  "expected": 16.85702
+  "n": 48,
+  "won": 31,
+  "expected": 34.78
  },
  "parlays": [
   {
    "game_id": 2026020468,
    "game": "WSH@CGY",
-   "state": "CRIT",
+   "state": "OFF",
    "size": 3,
    "pick": "A",
    "family": "3E Game script",
@@ -35,7 +83,7 @@
    "pLower": 0.47646454504853586,
    "pIndep": 0.51794200942176,
    "breakEven": 110,
-   "status": "PENDING",
+   "status": "WON",
    "legs": [
     {
      "text": "M. Feh\u00e9rv\u00e1ry 1+ blocked shot",
@@ -52,15 +100,15 @@
     {
      "text": "WSH +1.5 puck line",
      "p": 0.76084,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 7
     }
    ]
   },
   {
    "game_id": 2026020468,
    "game": "WSH@CGY",
-   "state": "CRIT",
+   "state": "OFF",
    "size": 3,
    "pick": "B",
    "family": "3D Cross-team scenario",
@@ -68,7 +116,7 @@
    "pLower": 0.5184536098849942,
    "pIndep": 0.54571071523584,
    "breakEven": -108,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "M. Feh\u00e9rv\u00e1ry 1+ blocked shot",
@@ -85,7 +133,7 @@
     {
      "text": "M. Roy 1+ blocked shot",
      "p": 0.81774,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     }
    ]
@@ -93,7 +141,7 @@
   {
    "game_id": 2026020468,
    "game": "WSH@CGY",
-   "state": "CRIT",
+   "state": "OFF",
    "size": 3,
    "pick": "C",
    "family": "3A Shot-volume structure",
@@ -101,7 +149,7 @@
    "pLower": 0.29408656811704964,
    "pIndep": 0.31598204218944,
    "breakEven": 240,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "R. Leonard 2+ SOG",
@@ -112,13 +160,13 @@
     {
      "text": "M. Coronato 2+ SOG",
      "p": 0.67836,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 1
     },
     {
      "text": "C. Hutson 2+ SOG",
      "p": 0.66212,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 1
     }
    ]
@@ -126,7 +174,7 @@
   {
    "game_id": 2026020468,
    "game": "WSH@CGY",
-   "state": "CRIT",
+   "state": "OFF",
    "size": 5,
    "pick": "A",
    "family": "5D High-tempo matchup",
@@ -134,7 +182,7 @@
    "pLower": 0.11383309306170374,
    "pIndep": 0.13004497321496153,
    "breakEven": 778,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "R. Leonard 2+ SOG",
@@ -145,7 +193,7 @@
     {
      "text": "M. Coronato 2+ SOG",
      "p": 0.67836,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 1
     },
     {
@@ -157,7 +205,7 @@
     {
      "text": "C. Hutson 2+ SOG",
      "p": 0.66212,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 1
     },
     {
@@ -171,7 +219,7 @@
   {
    "game_id": 2026020468,
    "game": "WSH@CGY",
-   "state": "CRIT",
+   "state": "OFF",
    "size": 5,
    "pick": "B",
    "family": "5F Game script",
@@ -179,7 +227,7 @@
    "pLower": 0.306951997284063,
    "pIndep": 0.3337980387470232,
    "breakEven": 226,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "M. Feh\u00e9rv\u00e1ry 1+ blocked shot",
@@ -196,7 +244,7 @@
     {
      "text": "M. Roy 1+ blocked shot",
      "p": 0.81774,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     },
     {
@@ -208,15 +256,15 @@
     {
      "text": "WSH +1.5 puck line",
      "p": 0.76084,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 7
     }
    ]
   },
   {
    "game_id": 2026020468,
    "game": "WSH@CGY",
-   "state": "CRIT",
+   "state": "OFF",
    "size": 5,
    "pick": "C",
    "family": "5A Five-on-five offensive environment",
@@ -224,7 +272,7 @@
    "pLower": 0.10987309306170374,
    "pIndep": 0.09060234396349673,
    "breakEven": 810,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "R. Leonard 2+ SOG",
@@ -241,7 +289,7 @@
     {
      "text": "C. Hutson 2+ SOG",
      "p": 0.66212,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 1
     },
     {
@@ -261,7 +309,7 @@
   {
    "game_id": 2026020468,
    "game": "WSH@CGY",
-   "state": "CRIT",
+   "state": "OFF",
    "size": 8,
    "pick": "A",
    "family": "8G Game script",
@@ -269,12 +317,12 @@
    "pLower": 0.10649910383622854,
    "pIndep": 0.09868949190242136,
    "breakEven": 839,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "M. Roy 1+ blocked shot",
      "p": 0.81774,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     },
     {
@@ -286,25 +334,25 @@
     {
      "text": "WSH +1.5 puck line",
      "p": 0.76084,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 7
     },
     {
      "text": "CGY team total under 3.5",
      "p": 0.65682,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 3
     },
     {
      "text": "Y. Kuznetsov 1+ blocked shot",
      "p": 0.7699,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     },
     {
      "text": "V. Desharnais 1+ blocked shot",
      "p": 0.7748,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     },
     {
@@ -324,7 +372,7 @@
   {
    "game_id": 2026020468,
    "game": "WSH@CGY",
-   "state": "CRIT",
+   "state": "OFF",
    "size": 8,
    "pick": "B",
    "family": "8G Game script",
@@ -332,7 +380,7 @@
    "pLower": 0.08791910383622854,
    "pIndep": 0.07157246942539096,
    "breakEven": 1037,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "T. Liljegren 1+ blocked shot",
@@ -343,26 +391,26 @@
     {
      "text": "V. Desharnais 1+ blocked shot",
      "p": 0.7748,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     },
     {
      "text": "Y. Kuznetsov 1+ blocked shot",
      "p": 0.7699,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     },
     {
      "text": "WSH team total over 2.5",
      "p": 0.64936,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 10
     },
     {
      "text": "WSH moneyline",
      "p": 0.56002,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 7
     },
     {
      "text": "J. Middleton 1+ blocked shot",
@@ -379,7 +427,7 @@
     {
      "text": "S. Nemec 1+ blocked shot",
      "p": 0.72806,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     }
    ]
@@ -387,7 +435,7 @@
   {
    "game_id": 2026020468,
    "game": "WSH@CGY",
-   "state": "CRIT",
+   "state": "OFF",
    "size": 8,
    "pick": "C",
    "family": "8G Game script",
@@ -395,31 +443,31 @@
    "pLower": 0.07149910383622855,
    "pIndep": 0.06079132032874601,
    "breakEven": 1299,
-   "status": "PENDING",
+   "status": "LOST",
    "legs": [
     {
      "text": "V. Desharnais 1+ blocked shot",
      "p": 0.7748,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     },
     {
      "text": "Y. Kuznetsov 1+ blocked shot",
      "p": 0.7699,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     },
     {
      "text": "WSH team total over 2.5",
      "p": 0.64936,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 10
     },
     {
      "text": "WSH moneyline",
      "p": 0.56002,
-     "result": "PENDING",
-     "value": null
+     "result": "WON",
+     "value": 7
     },
     {
      "text": "J. Middleton 1+ blocked shot",
@@ -436,13 +484,13 @@
     {
      "text": "S. Nemec 1+ blocked shot",
      "p": 0.72806,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 0
     },
     {
      "text": "M. Coronato 2+ SOG",
      "p": 0.67836,
-     "result": "PENDING",
+     "result": "LOST",
      "value": 1
     }
    ]

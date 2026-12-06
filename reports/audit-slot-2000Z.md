@@ -1,5 +1,5 @@
 # Parlay audit — slot-2000Z.json
-Audited 2026-12-05T23:06:41.972976+00:00 against official NHL data · model v20261106-224110
+Audited 2026-12-06T10:48:18.494872+00:00 against official NHL data · model v20261106-224110
 
 **Parlays:** 4 won · 5 lost · 0 pending · 0 void/reprice (of 9)
 
@@ -13,7 +13,7 @@ Audited 2026-12-05T23:06:41.972976+00:00 against official NHL data · model v202
 
 _Small samples: a single night cannot validate or refute the model — compare against the 24,535-combination historical validation._
 
-## NJD @ PIT — NJD 7 @ PIT 4 · FINAL (REG)
+## NJD @ PIT — NJD 7 @ PIT 4 · OFF (REG)
 **3-leg A · 3E Game script** — model 48.8% · break-even +124 → **WON**
 - ✅ B. Pesce 1+ blocked shot (model 82%) — actual: 2
 - ✅ J. Hughes 2+ SOG (model 81%) — actual: 5
