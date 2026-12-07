@@ -1,0 +1,652 @@
+{
+ "generated_at": "2026-12-07T17:02:27.375Z",
+ "model_version": "v20261106-224110",
+ "data_through": "2026-12-07 01:00:00+00:00",
+ "sims": 50000,
+ "games": [
+  {
+   "game_id": 2026020482,
+   "start_utc": "2026-12-07 18:00:00+00:00",
+   "away": "COL",
+   "home": "NYI",
+   "sizes": {
+    "3": {
+     "evaluated": 15061,
+     "verified": 120,
+     "finalists": 120,
+     "exposureCap": 2,
+     "picks": [
+      {
+       "family": "3E Game script",
+       "legs": [
+        {
+         "text": "COL +1.5 puck line",
+         "p": 0.78992,
+         "player_id": "TEAM:COL",
+         "stat": "PL",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "A. Pelech 1+ blocked shot",
+         "p": 0.78326,
+         "player_id": 8476917,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "M. Schaefer 2+ SOG",
+         "p": 0.77356,
+         "player_id": 8485366,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        }
+       ],
+       "pJoint": 0.48076,
+       "pLower": 0.43966454504853586,
+       "verified": true,
+       "pIndep": 0.48656258743752,
+       "lift": 0.9880743246864102,
+       "breakEven": 127,
+       "mcHits": 24038,
+       "scenario": {
+        "n": 24038,
+        "shots": 59.129087278475744,
+        "goals": 6.2761877028038935,
+        "ppg": 1.418587236874948,
+        "margin": -1.605832431982694,
+        "pace": 1.002313527978392
+       }
+      },
+      {
+       "family": "3D Cross-team scenario",
+       "legs": [
+        {
+         "text": "M. Schaefer 2+ SOG",
+         "p": 0.77356,
+         "player_id": 8485366,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "I. Sorokin 23+ saves",
+         "p": 0.7539179954441914,
+         "player_id": 8478009,
+         "stat": "SV",
+         "line": 22.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "C. Makar 2+ SOG",
+         "p": 0.72592,
+         "player_id": 8480069,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        }
+       ],
+       "pJoint": 0.4526951566951567,
+       "pLower": 0.42530487862992283,
+       "verified": true,
+       "pIndep": 0.4240155618814205,
+       "lift": 1.067638071316252,
+       "breakEven": 135,
+       "mcHits": 19862,
+       "scenario": {
+        "n": 19862,
+        "shots": 62.36939885207935,
+        "goals": 6.500956600543752,
+        "ppg": 1.4708992045111269,
+        "margin": -0.7307421206323633,
+        "pace": 1.0094472076036745
+       }
+      },
+      {
+       "family": "3C Goalie workload structure",
+       "legs": [
+        {
+         "text": "I. Sorokin 23+ saves",
+         "p": 0.7539179954441914,
+         "player_id": 8478009,
+         "stat": "SV",
+         "line": 22.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "C. Makar 2+ SOG",
+         "p": 0.72592,
+         "player_id": 8480069,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "N. Kadri 2+ SOG",
+         "p": 0.69938,
+         "player_id": 8475172,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        }
+       ],
+       "pJoint": 0.4321367521367521,
+       "pLower": 0.40474647407151826,
+       "verified": true,
+       "pIndep": 0.3841841374072348,
+       "lift": 1.1248167481696092,
+       "breakEven": 147,
+       "mcHits": 18960,
+       "scenario": {
+        "n": 18960,
+        "shots": 62.114398734177215,
+        "goals": 6.522626582278481,
+        "ppg": 1.4830168776371309,
+        "margin": -0.9247362869198312,
+        "pace": 1.0089414305419107
+       }
+      }
+     ]
+    },
+    "5": {
+     "evaluated": 22290,
+     "verified": 120,
+     "finalists": 120,
+     "exposureCap": 3,
+     "picks": [
+      {
+       "family": "5F Game script",
+       "legs": [
+        {
+         "text": "COL +1.5 puck line",
+         "p": 0.78992,
+         "player_id": "TEAM:COL",
+         "stat": "PL",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "COL team total over 2.5",
+         "p": 0.69212,
+         "player_id": "TEAM:COL",
+         "stat": "TT",
+         "line": 2.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "A. Pelech 1+ blocked shot",
+         "p": 0.78326,
+         "player_id": 8476917,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "M. Necas 1+ point",
+         "p": 0.65568,
+         "player_id": 8480039,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "C. Makar 1+ point",
+         "p": 0.62134,
+         "player_id": 8480069,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        }
+       ],
+       "pJoint": 0.30138,
+       "pLower": 0.2585776673702255,
+       "verified": true,
+       "pIndep": 0.1794554800638028,
+       "lift": 1.6794137459209866,
+       "breakEven": 287,
+       "mcHits": 15069,
+       "scenario": {
+        "n": 15069,
+        "shots": 60.02143473355896,
+        "goals": 7.427500165903511,
+        "ppg": 1.7734421660362334,
+        "margin": -2.37713186011016,
+        "pace": 1.0041301552377104
+       }
+      },
+      {
+       "family": "5F Game script",
+       "legs": [
+        {
+         "text": "COL +1.5 puck line",
+         "p": 0.78992,
+         "player_id": "TEAM:COL",
+         "stat": "PL",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "COL team total over 2.5",
+         "p": 0.69212,
+         "player_id": "TEAM:COL",
+         "stat": "TT",
+         "line": 2.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "A. Pelech 1+ blocked shot",
+         "p": 0.78326,
+         "player_id": 8476917,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "M. Necas 1+ point",
+         "p": 0.65568,
+         "player_id": 8480039,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "M. Schaefer 2+ SOG",
+         "p": 0.77356,
+         "player_id": 8485366,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        }
+       ],
+       "pJoint": 0.30192,
+       "pLower": 0.2591176673702255,
+       "verified": true,
+       "pIndep": 0.21838563229539593,
+       "lift": 1.3825085323910533,
+       "breakEven": 286,
+       "mcHits": 15096,
+       "scenario": {
+        "n": 15096,
+        "shots": 60.471648118706945,
+        "goals": 7.230325914149444,
+        "ppg": 1.6766693163751987,
+        "margin": -2.137586115527292,
+        "pace": 1.0055027719632494
+       }
+      },
+      {
+       "family": "5A Five-on-five offensive environment",
+       "legs": [
+        {
+         "text": "C. Makar 2+ SOG",
+         "p": 0.72592,
+         "player_id": 8480069,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "M. Necas 2+ SOG",
+         "p": 0.6965,
+         "player_id": 8480039,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "M. Necas 1+ point",
+         "p": 0.65568,
+         "player_id": 8480039,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "C. Makar 1+ point",
+         "p": 0.62134,
+         "player_id": 8480069,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "N. Kadri 2+ SOG",
+         "p": 0.69938,
+         "player_id": 8475172,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        }
+       ],
+       "pJoint": 0.18698,
+       "pLower": 0.16697309306170374,
+       "verified": true,
+       "pIndep": 0.14489377375281945,
+       "lift": 1.2904626276003914,
+       "breakEven": 499,
+       "mcHits": 9349,
+       "scenario": {
+        "n": 9349,
+        "shots": 62.4784468927158,
+        "goals": 7.535565301101722,
+        "ppg": 1.8060755160979785,
+        "margin": -1.9360359396726923,
+        "pace": 1.0101541048486624
+       }
+      }
+     ]
+    },
+    "8": {
+     "evaluated": 15725,
+     "verified": 120,
+     "finalists": 120,
+     "exposureCap": 3,
+     "picks": [
+      {
+       "family": "8E Goaltender workload game",
+       "legs": [
+        {
+         "text": "I. Sorokin 23+ saves",
+         "p": 0.7539179954441914,
+         "player_id": 8478009,
+         "stat": "SV",
+         "line": 22.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "L. Stanley 1+ blocked shot",
+         "p": 0.74882,
+         "player_id": 8479378,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "M. Schaefer 1+ blocked shot",
+         "p": 0.74692,
+         "player_id": 8485366,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "N. Kadri 2+ SOG",
+         "p": 0.69938,
+         "player_id": 8475172,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "B. Horvat 2+ SOG",
+         "p": 0.74096,
+         "player_id": 8477500,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "M. Necas 2+ SOG",
+         "p": 0.6965,
+         "player_id": 8480039,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "B. Hutton 1+ blocked shot",
+         "p": 0.711,
+         "player_id": 8477018,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "S. Malinski 1+ blocked shot",
+         "p": 0.70522,
+         "player_id": 8484258,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        }
+       ],
+       "pJoint": 0.08629059829059829,
+       "pLower": 0.07296970212682684,
+       "verified": true,
+       "pIndep": 0.0739967279866078,
+       "lift": 1.166140728630805,
+       "breakEven": 1270,
+       "mcHits": 3786,
+       "scenario": {
+        "n": 3786,
+        "shots": 63.51743264659271,
+        "goals": 6.719756999471738,
+        "ppg": 1.5277337559429478,
+        "margin": -0.8085050184891707,
+        "pace": 1.0121404979824704
+       }
+      },
+      {
+       "family": "8D Multi-line production",
+       "legs": [
+        {
+         "text": "L. Stanley 1+ blocked shot",
+         "p": 0.74882,
+         "player_id": 8479378,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "M. Schaefer 1+ blocked shot",
+         "p": 0.74692,
+         "player_id": 8485366,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "B. Horvat 2+ SOG",
+         "p": 0.74096,
+         "player_id": 8477500,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "B. Hutton 1+ blocked shot",
+         "p": 0.711,
+         "player_id": 8477018,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "S. Malinski 1+ blocked shot",
+         "p": 0.70522,
+         "player_id": 8484258,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "B. Kulak 1+ blocked shot",
+         "p": 0.69318,
+         "player_id": 8476967,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "D. Toews 1+ blocked shot",
+         "p": 0.68822,
+         "player_id": 8478038,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "C. Makar 1+ blocked shot",
+         "p": 0.6797,
+         "player_id": 8480069,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        }
+       ],
+       "pJoint": 0.06954,
+       "pLower": 0.05621910383622855,
+       "verified": true,
+       "pIndep": 0.06857462450107765,
+       "lift": 1.0140777365672222,
+       "breakEven": 1679,
+       "mcHits": 3477,
+       "scenario": {
+        "n": 3477,
+        "shots": 60.263445498993384,
+        "goals": 6.457865976416451,
+        "ppg": 1.4843255680184066,
+        "margin": -0.5648547598504458,
+        "pace": 1.0046716062611878
+       }
+      },
+      {
+       "family": "8D Multi-line production",
+       "legs": [
+        {
+         "text": "L. Stanley 1+ blocked shot",
+         "p": 0.74882,
+         "player_id": 8479378,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "M. Schaefer 1+ blocked shot",
+         "p": 0.74692,
+         "player_id": 8485366,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "B. Horvat 2+ SOG",
+         "p": 0.74096,
+         "player_id": 8477500,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "B. Hutton 1+ blocked shot",
+         "p": 0.711,
+         "player_id": 8477018,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "S. Malinski 1+ blocked shot",
+         "p": 0.70522,
+         "player_id": 8484258,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "M. Necas 2+ SOG",
+         "p": 0.6965,
+         "player_id": 8480039,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "B. Kulak 1+ blocked shot",
+         "p": 0.69318,
+         "player_id": 8476967,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "D. Toews 1+ blocked shot",
+         "p": 0.68822,
+         "player_id": 8478038,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        }
+       ],
+       "pJoint": 0.06944,
+       "pLower": 0.05611910383622855,
+       "verified": true,
+       "pIndep": 0.0674251335324718,
+       "lift": 1.0298830178298104,
+       "breakEven": 1682,
+       "mcHits": 3472,
+       "scenario": {
+        "n": 3472,
+        "shots": 61.18519585253456,
+        "goals": 6.568836405529954,
+        "ppg": 1.5011520737327189,
+        "margin": -0.7203341013824884,
+        "pace": 1.006124290298619
+       }
+      }
+     ]
+    }
+   }
+  }
+ ]
+}
