@@ -1,495 +1,495 @@
 {
- "audited_at": "2026-11-30T10:49:04.814781+00:00",
+ "audited_at": "2026-12-07T10:48:26.756253+00:00",
  "source": "slot-2200Z.json",
  "model_version": "v20261106-224110",
  "counts": {
-  "WON": 0,
+  "WON": 3,
   "LOST": 6,
   "PENDING": 0,
-  "VOID-REPRICE": 3
+  "VOID-REPRICE": 0
  },
  "by_size": {
   "3": {
-   "n": 1,
+   "n": 3,
    "won": 0,
-   "expected_wins": 0.48844,
+   "expected_wins": 1.349,
    "hit_rate": 0.0,
-   "mean_p": 0.48844,
-   "brier": 0.23857363359999997,
-   "logloss": 0.6702903984170178
+   "mean_p": 0.44966666666666666,
+   "brier": 0.20337181946666663,
+   "logloss": 0.5991526382540983
   },
   "5": {
-   "n": 2,
-   "won": 0,
-   "expected_wins": 0.5610999999999999,
-   "hit_rate": 0.0,
-   "mean_p": 0.28054999999999997,
-   "brier": 0.0787288234,
-   "logloss": 0.3292880709736652
+   "n": 3,
+   "won": 1,
+   "expected_wins": 0.67996,
+   "hit_rate": 0.3333333333333333,
+   "mean_p": 0.22665333333333335,
+   "brier": 0.21324659386666664,
+   "logloss": 0.6078127889503394
   },
   "8": {
    "n": 3,
-   "won": 0,
-   "expected_wins": 0.1764,
-   "hit_rate": 0.0,
-   "mean_p": 0.0588,
-   "brier": 0.003877545866666667,
-   "logloss": 0.06083493410886979
+   "won": 2,
+   "expected_wins": 0.2604653081943437,
+   "hit_rate": 0.6666666666666666,
+   "mean_p": 0.08682176939811458,
+   "brier": 0.5389595402376737,
+   "logloss": 1.5429587285429793
   }
  },
  "by_size_independence": {
   "3": {
-   "n": 1,
+   "n": 3,
    "won": 0,
-   "expected_wins": 0.48616342870566404,
+   "expected_wins": 1.3466734132974558,
    "hit_rate": 0.0,
-   "mean_p": 0.48616342870566404,
-   "brier": 0.2363548794108473,
-   "logloss": 0.6658500187655585
+   "mean_p": 0.4488911377658186,
+   "brier": 0.20269955510968873,
+   "logloss": 0.597769805632963
   },
   "5": {
-   "n": 2,
-   "won": 0,
-   "expected_wins": 0.3650308147254673,
-   "hit_rate": 0.0,
-   "mean_p": 0.18251540736273364,
-   "brier": 0.033315783420078446,
-   "logloss": 0.20152614836201188
+   "n": 3,
+   "won": 1,
+   "expected_wins": 0.5119432017082378,
+   "hit_rate": 0.3333333333333333,
+   "mean_p": 0.17064773390274593,
+   "brier": 0.2350080663655041,
+   "logloss": 0.6672555011452738
   },
   "8": {
    "n": 3,
-   "won": 0,
-   "expected_wins": 0.1468052810135115,
-   "hit_rate": 0.0,
-   "mean_p": 0.0489350936711705,
-   "brier": 0.002973853020183269,
-   "logloss": 0.050489704703589385
+   "won": 2,
+   "expected_wins": 0.09979609992884336,
+   "hit_rate": 0.6666666666666666,
+   "mean_p": 0.03326536664294779,
+   "brier": 0.6336502330594428,
+   "logloss": 2.458030709950911
   }
  },
  "legs": {
-  "n": 40,
-  "won": 29,
-  "expected": 28.417
+  "n": 48,
+  "won": 39,
+  "expected": 33.14331311192692
  },
  "parlays": [
   {
-   "game_id": 2026020429,
-   "game": "VAN@BOS",
+   "game_id": 2026020477,
+   "game": "NSH@STL",
    "state": "OFF",
    "size": 3,
    "pick": "A",
    "family": "3E Game script",
-   "pJoint": 0.5459,
-   "pLower": 0.5186336098849943,
-   "pIndep": 0.5407144283474721,
-   "breakEven": -108,
-   "status": "VOID-REPRICE",
+   "pJoint": 0.45498,
+   "pLower": 0.42758972193476613,
+   "pIndep": 0.45708796090454396,
+   "breakEven": 134,
+   "status": "LOST",
    "legs": [
     {
-     "text": "D. Pastrnak 2+ SOG",
-     "p": 0.83458,
-     "result": "VOID",
-     "value": null
-    },
-    {
-     "text": "F. Hronek 1+ blocked shot",
-     "p": 0.82114,
+     "text": "C. Parayko 1+ blocked shot",
+     "p": 0.82,
      "result": "WON",
-     "value": 1
+     "value": 2
     },
     {
-     "text": "BOS +1.5 puck line",
-     "p": 0.8002,
+     "text": "B. Carlo 1+ blocked shot",
+     "p": 0.7773,
+     "result": "LOST",
+     "value": 0
+    },
+    {
+     "text": "STL +1.5 puck line",
+     "p": 0.70698,
      "result": "WON",
      "value": 1
     }
    ]
   },
   {
-   "game_id": 2026020429,
-   "game": "VAN@BOS",
+   "game_id": 2026020477,
+   "game": "NSH@STL",
    "state": "OFF",
    "size": 3,
    "pick": "B",
    "family": "3D Cross-team scenario",
-   "pJoint": 0.53292,
-   "pLower": 0.5056536098849942,
-   "pIndep": 0.5313032809256321,
-   "breakEven": -102,
-   "status": "VOID-REPRICE",
+   "pJoint": 0.48868,
+   "pLower": 0.44758454504853584,
+   "pIndep": 0.486554687181552,
+   "breakEven": 123,
+   "status": "LOST",
    "legs": [
     {
-     "text": "D. Pastrnak 2+ SOG",
-     "p": 0.83458,
-     "result": "VOID",
-     "value": null
+     "text": "C. Parayko 1+ blocked shot",
+     "p": 0.82,
+     "result": "WON",
+     "value": 2
     },
     {
-     "text": "F. Hronek 1+ blocked shot",
-     "p": 0.82114,
-     "result": "WON",
-     "value": 1
+     "text": "B. Carlo 1+ blocked shot",
+     "p": 0.7773,
+     "result": "LOST",
+     "value": 0
     },
     {
-     "text": "E. Pettersson 1+ blocked shot",
-     "p": 0.77852,
+     "text": "F. Forsberg 2+ SOG",
+     "p": 0.75542,
      "result": "WON",
-     "value": 1
+     "value": 3
     }
    ]
   },
   {
-   "game_id": 2026020429,
-   "game": "VAN@BOS",
+   "game_id": 2026020477,
+   "game": "NSH@STL",
    "state": "OFF",
    "size": 3,
    "pick": "C",
-   "family": "3E Game script",
-   "pJoint": 0.48844,
-   "pLower": 0.4473445450485358,
-   "pIndep": 0.48616342870566404,
-   "breakEven": 124,
+   "family": "3A Shot-volume structure",
+   "pJoint": 0.40534,
+   "pLower": 0.3779497219347661,
+   "pIndep": 0.40303076521136,
+   "breakEven": 165,
    "status": "LOST",
    "legs": [
     {
-     "text": "BOS +1.5 puck line",
-     "p": 0.8002,
-     "result": "WON",
-     "value": 1
-    },
-    {
-     "text": "J. Oleksiak 1+ blocked shot",
-     "p": 0.7861,
-     "result": "LOST",
-     "value": 0
-    },
-    {
-     "text": "E. Pettersson 1+ blocked shot",
-     "p": 0.77852,
-     "result": "WON",
-     "value": 1
-    }
-   ]
-  },
-  {
-   "game_id": 2026020429,
-   "game": "VAN@BOS",
-   "state": "OFF",
-   "size": 5,
-   "pick": "A",
-   "family": "5F Game script",
-   "pJoint": 0.37878,
-   "pLower": 0.353351997284063,
-   "pIndep": 0.26565519784083597,
-   "breakEven": 183,
-   "status": "VOID-REPRICE",
-   "legs": [
-    {
-     "text": "D. Pastrnak 2+ SOG",
-     "p": 0.83458,
-     "result": "VOID",
-     "value": null
-    },
-    {
-     "text": "BOS +1.5 puck line",
-     "p": 0.8002,
-     "result": "WON",
-     "value": 1
-    },
-    {
-     "text": "BOS team total over 2.5",
-     "p": 0.71016,
-     "result": "WON",
-     "value": 4
-    },
-    {
-     "text": "D. Pastrnak 1+ point",
-     "p": 0.69992,
-     "result": "VOID",
-     "value": null
-    },
-    {
-     "text": "F. Hronek 1+ blocked shot",
-     "p": 0.82114,
-     "result": "WON",
-     "value": 1
-    }
-   ]
-  },
-  {
-   "game_id": 2026020429,
-   "game": "VAN@BOS",
-   "state": "OFF",
-   "size": 5,
-   "pick": "B",
-   "family": "5F Game script",
-   "pJoint": 0.28508,
-   "pLower": 0.2422776673702255,
-   "pIndep": 0.18449265173150461,
-   "breakEven": 313,
-   "status": "LOST",
-   "legs": [
-    {
-     "text": "BOS team total over 2.5",
-     "p": 0.71016,
-     "result": "WON",
-     "value": 4
-    },
-    {
-     "text": "D. Pastrnak 1+ point",
-     "p": 0.69992,
-     "result": "VOID",
-     "value": null
-    },
-    {
-     "text": "BOS moneyline",
-     "p": 0.61916,
-     "result": "WON",
-     "value": 1
-    },
-    {
-     "text": "J. Oleksiak 1+ blocked shot",
-     "p": 0.7861,
-     "result": "LOST",
-     "value": 0
-    },
-    {
-     "text": "E. Pettersson 1+ blocked shot",
-     "p": 0.77852,
-     "result": "WON",
-     "value": 1
-    }
-   ]
-  },
-  {
-   "game_id": 2026020429,
-   "game": "VAN@BOS",
-   "state": "OFF",
-   "size": 5,
-   "pick": "C",
-   "family": "5F Game script",
-   "pJoint": 0.27602,
-   "pLower": 0.23321766737022548,
-   "pIndep": 0.1805381629939627,
-   "breakEven": 329,
-   "status": "LOST",
-   "legs": [
-    {
-     "text": "BOS team total over 2.5",
-     "p": 0.71016,
-     "result": "WON",
-     "value": 4
-    },
-    {
-     "text": "D. Pastrnak 1+ point",
-     "p": 0.69992,
-     "result": "VOID",
-     "value": null
-    },
-    {
-     "text": "BOS moneyline",
-     "p": 0.61916,
-     "result": "WON",
-     "value": 1
-    },
-    {
-     "text": "J. Oleksiak 1+ blocked shot",
-     "p": 0.7861,
-     "result": "LOST",
-     "value": 0
-    },
-    {
-     "text": "C. McAvoy 1+ blocked shot",
-     "p": 0.76524,
-     "result": "WON",
-     "value": 1
-    }
-   ]
-  },
-  {
-   "game_id": 2026020429,
-   "game": "VAN@BOS",
-   "state": "OFF",
-   "size": 8,
-   "pick": "A",
-   "family": "8G Game script",
-   "pJoint": 0.07858,
-   "pLower": 0.06525910383622854,
-   "pIndep": 0.06240357303880544,
-   "breakEven": 1432,
-   "status": "LOST",
-   "legs": [
-    {
-     "text": "VAN team total under 3.5",
-     "p": 0.6679,
+     "text": "F. Forsberg 2+ SOG",
+     "p": 0.75542,
      "result": "WON",
      "value": 3
     },
     {
-     "text": "BOS moneyline",
-     "p": 0.61916,
-     "result": "WON",
-     "value": 1
-    },
-    {
-     "text": "C. McAvoy 1+ blocked shot",
-     "p": 0.76524,
-     "result": "WON",
-     "value": 1
-    },
-    {
-     "text": "Z. Buium 1+ blocked shot",
-     "p": 0.74096,
+     "text": "D. Holloway 2+ SOG",
+     "p": 0.72732,
      "result": "LOST",
-     "value": 0
-    },
-    {
-     "text": "W. Borgen 1+ blocked shot",
-     "p": 0.73124,
-     "result": "WON",
      "value": 1
     },
     {
-     "text": "T. Willander 1+ blocked shot",
-     "p": 0.71374,
-     "result": "LOST",
-     "value": 0
-    },
-    {
-     "text": "N. Zadorov 1+ blocked shot",
-     "p": 0.71178,
+     "text": "R. Josi 2+ SOG",
+     "p": 0.72616,
      "result": "WON",
-     "value": 1
-    },
-    {
-     "text": "C. Clifton 1+ blocked shot",
-     "p": 0.69762,
-     "result": "VOID",
-     "value": null
+     "value": 8
     }
    ]
   },
   {
-   "game_id": 2026020429,
-   "game": "VAN@BOS",
+   "game_id": 2026020477,
+   "game": "NSH@STL",
    "state": "OFF",
-   "size": 8,
+   "size": 5,
+   "pick": "A",
+   "family": "5D High-tempo matchup",
+   "pJoint": 0.17146,
+   "pLower": 0.15145309306170374,
+   "pIndep": 0.16860609880367203,
+   "breakEven": 560,
+   "status": "LOST",
+   "legs": [
+    {
+     "text": "D. Holloway 2+ SOG",
+     "p": 0.72732,
+     "result": "LOST",
+     "value": 1
+    },
+    {
+     "text": "R. Josi 2+ SOG",
+     "p": 0.72616,
+     "result": "WON",
+     "value": 8
+    },
+    {
+     "text": "S. Stamkos 2+ SOG",
+     "p": 0.71172,
+     "result": "WON",
+     "value": 2
+    },
+    {
+     "text": "J. Snuggerud 2+ SOG",
+     "p": 0.6992,
+     "result": "LOST",
+     "value": 1
+    },
+    {
+     "text": "J. Marchessault 2+ SOG",
+     "p": 0.63452,
+     "result": "WON",
+     "value": 5
+    }
+   ]
+  },
+  {
+   "game_id": 2026020477,
+   "game": "NSH@STL",
+   "state": "OFF",
+   "size": 5,
    "pick": "B",
-   "family": "8D Multi-line production",
-   "pJoint": 0.06726,
-   "pLower": 0.05393910383622855,
-   "pIndep": 0.06927047698081658,
-   "breakEven": 1754,
-   "status": "LOST",
+   "family": "5F Game script",
+   "pJoint": 0.2595,
+   "pLower": 0.2362120977281403,
+   "pIndep": 0.19156798785553278,
+   "breakEven": 323,
+   "status": "WON",
    "legs": [
     {
-     "text": "C. McAvoy 1+ blocked shot",
-     "p": 0.76524,
-     "result": "WON",
-     "value": 1
-    },
-    {
-     "text": "Z. Buium 1+ blocked shot",
-     "p": 0.74096,
-     "result": "LOST",
-     "value": 0
-    },
-    {
-     "text": "W. Borgen 1+ blocked shot",
-     "p": 0.73124,
-     "result": "WON",
-     "value": 1
-    },
-    {
-     "text": "T. Willander 1+ blocked shot",
-     "p": 0.71374,
-     "result": "LOST",
-     "value": 0
-    },
-    {
-     "text": "N. Zadorov 1+ blocked shot",
-     "p": 0.71178,
-     "result": "WON",
-     "value": 1
-    },
-    {
-     "text": "C. Clifton 1+ blocked shot",
-     "p": 0.69762,
-     "result": "VOID",
-     "value": null
-    },
-    {
-     "text": "H. Lindholm 1+ blocked shot",
-     "p": 0.66762,
-     "result": "LOST",
-     "value": 0
-    },
-    {
-     "text": "L. Schenn 1+ blocked shot",
-     "p": 0.671,
-     "result": "LOST",
-     "value": 0
-    }
-   ]
-  },
-  {
-   "game_id": 2026020429,
-   "game": "VAN@BOS",
-   "state": "OFF",
-   "size": 8,
-   "pick": "C",
-   "family": "8F Cross-team high-event scenario",
-   "pJoint": 0.03056,
-   "pLower": 0.018963157190886183,
-   "pIndep": 0.015131230993889489,
-   "breakEven": 5173,
-   "status": "LOST",
-   "legs": [
-    {
-     "text": "P. Zacha 2+ SOG",
-     "p": 0.63254,
+     "text": "C. Parayko 1+ blocked shot",
+     "p": 0.82,
      "result": "WON",
      "value": 2
     },
     {
-     "text": "P. Zacha 1+ point",
-     "p": 0.58052,
+     "text": "F. Forsberg 2+ SOG",
+     "p": 0.75542,
      "result": "WON",
-     "value": 2
+     "value": 3
     },
     {
-     "text": "M. Geekie 2+ SOG",
-     "p": 0.64278,
+     "text": "NSH +1.5 puck line",
+     "p": 0.70892,
+     "result": "WON",
+     "value": -1
+    },
+    {
+     "text": "NSH team total over 2.5",
+     "p": 0.60164,
      "result": "WON",
      "value": 4
     },
     {
-     "text": "M. Geekie 1+ point",
-     "p": 0.561,
+     "text": "R. Josi 2+ SOG",
+     "p": 0.72616,
+     "result": "WON",
+     "value": 8
+    }
+   ]
+  },
+  {
+   "game_id": 2026020477,
+   "game": "NSH@STL",
+   "state": "OFF",
+   "size": 5,
+   "pick": "C",
+   "family": "5F Game script",
+   "pJoint": 0.249,
+   "pLower": 0.2257120977281403,
+   "pIndep": 0.151769115049033,
+   "breakEven": 343,
+   "status": "LOST",
+   "legs": [
+    {
+     "text": "B. Carlo 1+ blocked shot",
+     "p": 0.7773,
+     "result": "LOST",
+     "value": 0
+    },
+    {
+     "text": "STL +1.5 puck line",
+     "p": 0.70698,
+     "result": "WON",
+     "value": 1
+    },
+    {
+     "text": "STL team total over 2.5",
+     "p": 0.60284,
+     "result": "WON",
+     "value": 5
+    },
+    {
+     "text": "R. Thomas 1+ point",
+     "p": 0.61064,
      "result": "WON",
      "value": 2
     },
     {
-     "text": "C. McAvoy 1+ point",
-     "p": 0.56414,
+     "text": "D. Holloway 2+ SOG",
+     "p": 0.72732,
+     "result": "LOST",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "game_id": 2026020477,
+   "game": "NSH@STL",
+   "state": "OFF",
+   "size": 8,
+   "pick": "A",
+   "family": "8G Game script",
+   "pJoint": 0.10316,
+   "pLower": 0.08983910383622855,
+   "pIndep": 0.026086943283368576,
+   "breakEven": 1013,
+   "status": "WON",
+   "legs": [
+    {
+     "text": "NSH +1.5 puck line",
+     "p": 0.70892,
+     "result": "WON",
+     "value": -1
+    },
+    {
+     "text": "NSH team total over 2.5",
+     "p": 0.60164,
+     "result": "WON",
+     "value": 4
+    },
+    {
+     "text": "S. Stamkos 1+ point",
+     "p": 0.58226,
      "result": "WON",
      "value": 1
     },
     {
-     "text": "J. DeBrusk 2+ SOG",
-     "p": 0.63984,
+     "text": "S. Stamkos 2+ SOG",
+     "p": 0.71172,
+     "result": "WON",
+     "value": 2
+    },
+    {
+     "text": "R. O'Reilly 1+ point",
+     "p": 0.6036,
+     "result": "WON",
+     "value": 2
+    },
+    {
+     "text": "R. Josi 1+ point",
+     "p": 0.59742,
+     "result": "WON",
+     "value": 3
+    },
+    {
+     "text": "F. Forsberg 1+ point",
+     "p": 0.57326,
+     "result": "WON",
+     "value": 4
+    },
+    {
+     "text": "B. Skjei 1+ blocked shot",
+     "p": 0.74742,
+     "result": "WON",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "game_id": 2026020477,
+   "game": "NSH@STL",
+   "state": "OFF",
+   "size": 8,
+   "pick": "B",
+   "family": "8G Game script",
+   "pJoint": 0.10038,
+   "pLower": 0.08705910383622854,
+   "pIndep": 0.025270424006960647,
+   "breakEven": 1049,
+   "status": "WON",
+   "legs": [
+    {
+     "text": "NSH +1.5 puck line",
+     "p": 0.70892,
+     "result": "WON",
+     "value": -1
+    },
+    {
+     "text": "NSH team total over 2.5",
+     "p": 0.60164,
+     "result": "WON",
+     "value": 4
+    },
+    {
+     "text": "S. Stamkos 1+ point",
+     "p": 0.58226,
+     "result": "WON",
+     "value": 1
+    },
+    {
+     "text": "S. Stamkos 2+ SOG",
+     "p": 0.71172,
+     "result": "WON",
+     "value": 2
+    },
+    {
+     "text": "R. O'Reilly 1+ point",
+     "p": 0.6036,
+     "result": "WON",
+     "value": 2
+    },
+    {
+     "text": "R. Josi 1+ point",
+     "p": 0.59742,
+     "result": "WON",
+     "value": 3
+    },
+    {
+     "text": "F. Forsberg 1+ point",
+     "p": 0.57326,
+     "result": "WON",
+     "value": 4
+    },
+    {
+     "text": "R. Josi 1+ blocked shot",
+     "p": 0.72512,
+     "result": "WON",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "game_id": 2026020477,
+   "game": "NSH@STL",
+   "state": "OFF",
+   "size": 8,
+   "pick": "C",
+   "family": "8E Goaltender workload game",
+   "pJoint": 0.05692530819434373,
+   "pLower": 0.04534725996969688,
+   "pIndep": 0.04843873263851414,
+   "breakEven": 2105,
+   "status": "LOST",
+   "legs": [
+    {
+     "text": "B. Skjei 1+ blocked shot",
+     "p": 0.74742,
+     "result": "WON",
+     "value": 1
+    },
+    {
+     "text": "R. Josi 1+ blocked shot",
+     "p": 0.72512,
+     "result": "WON",
+     "value": 2
+    },
+    {
+     "text": "P. Broberg 1+ blocked shot",
+     "p": 0.7107,
+     "result": "LOST",
+     "value": 0
+    },
+    {
+     "text": "J. Snuggerud 2+ SOG",
+     "p": 0.6992,
      "result": "LOST",
      "value": 1
     },
     {
-     "text": "B. Boeser 2+ SOG",
-     "p": 0.5959,
-     "result": "LOST",
+     "text": "N. Perbix 1+ blocked shot",
+     "p": 0.6971,
+     "result": "WON",
+     "value": 2
+    },
+    {
+     "text": "J. Barron 1+ blocked shot",
+     "p": 0.69532,
+     "result": "WON",
      "value": 1
     },
     {
-     "text": "B. Boeser 1+ point",
-     "p": 0.55676,
+     "text": "J. Annunen 23+ saves",
+     "p": 0.5783531119269189,
+     "result": "WON",
+     "value": 23
+    },
+    {
+     "text": "A. Wilsby 1+ blocked shot",
+     "p": 0.65788,
      "result": "WON",
      "value": 1
     }
