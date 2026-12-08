@@ -1,0 +1,652 @@
+{
+ "generated_at": "2026-12-08T23:32:19.391Z",
+ "model_version": "v20261106-224110",
+ "data_through": "2026-12-08 02:00:00+00:00",
+ "sims": 50000,
+ "games": [
+  {
+   "game_id": 2026020489,
+   "start_utc": "2026-12-09 00:30:00+00:00",
+   "away": "CHI",
+   "home": "PIT",
+   "sizes": {
+    "3": {
+     "evaluated": 11032,
+     "verified": 96,
+     "finalists": 96,
+     "exposureCap": 2,
+     "picks": [
+      {
+       "family": "3E Game script",
+       "legs": [
+        {
+         "text": "PIT +1.5 puck line",
+         "p": 0.82828,
+         "player_id": "TEAM:PIT",
+         "stat": "PL",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "A. Vlasic 1+ blocked shot",
+         "p": 0.8209,
+         "player_id": 8481568,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "I. Cole 1+ blocked shot",
+         "p": 0.7957,
+         "player_id": 8474013,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        }
+       ],
+       "pJoint": 0.55286,
+       "pLower": 0.5255936098849943,
+       "verified": true,
+       "pIndep": 0.552179676187296,
+       "lift": 1.001232069636104,
+       "breakEven": -111,
+       "mcHits": 27643,
+       "scenario": {
+        "n": 27643,
+        "shots": 53.760554209022175,
+        "goals": 5.999023260861701,
+        "ppg": 1.2742104691965417,
+        "margin": 1.8013601996888906,
+        "pace": 1.0008600933638123
+       }
+      },
+      {
+       "family": "3D Cross-team scenario",
+       "legs": [
+        {
+         "text": "A. Vlasic 1+ blocked shot",
+         "p": 0.8209,
+         "player_id": 8481568,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "I. Cole 1+ blocked shot",
+         "p": 0.7957,
+         "player_id": 8474013,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "R. Rakell 2+ SOG",
+         "p": 0.76234,
+         "player_id": 8476483,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        }
+       ],
+       "pJoint": 0.50488,
+       "pLower": 0.46378454504853583,
+       "verified": true,
+       "pIndep": 0.503742862486656,
+       "lift": 1.0022573769238747,
+       "breakEven": 116,
+       "mcHits": 25244,
+       "scenario": {
+        "n": 25244,
+        "shots": 54.70670258279195,
+        "goals": 6.141974330533988,
+        "ppg": 1.306884804309935,
+        "margin": 1.1418951037870384,
+        "pace": 1.0030140598391488
+       }
+      },
+      {
+       "family": "3A Shot-volume structure",
+       "legs": [
+        {
+         "text": "R. Rakell 2+ SOG",
+         "p": 0.76234,
+         "player_id": 8476483,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "E. Karlsson 2+ SOG",
+         "p": 0.7042,
+         "player_id": 8474578,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "E. Malkin 2+ SOG",
+         "p": 0.69836,
+         "player_id": 8471215,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        }
+       ],
+       "pJoint": 0.3831,
+       "pLower": 0.35738656811704966,
+       "verified": true,
+       "pIndep": 0.375588693737088,
+       "lift": 1.0199987549896001,
+       "breakEven": 180,
+       "mcHits": 19155,
+       "scenario": {
+        "n": 19155,
+        "shots": 56.55578178021404,
+        "goals": 6.349203863221091,
+        "ppg": 1.366536152440616,
+        "margin": 1.34695901853302,
+        "pace": 1.0074158932265898
+       }
+      }
+     ]
+    },
+    "5": {
+     "evaluated": 16205,
+     "verified": 101,
+     "finalists": 101,
+     "exposureCap": 3,
+     "picks": [
+      {
+       "family": "5D High-tempo matchup",
+       "legs": [
+        {
+         "text": "E. Karlsson 2+ SOG",
+         "p": 0.7042,
+         "player_id": 8474578,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "E. Malkin 2+ SOG",
+         "p": 0.69836,
+         "player_id": 8471215,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "B. Rust 2+ SOG",
+         "p": 0.6737,
+         "player_id": 8475810,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "S. Crosby 2+ SOG",
+         "p": 0.66742,
+         "player_id": 8471675,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "R. Kantserov 2+ SOG",
+         "p": 0.57574,
+         "player_id": 8484390,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        }
+       ],
+       "pJoint": 0.13384,
+       "pLower": 0.11383309306170374,
+       "verified": true,
+       "pIndep": 0.12738942597873865,
+       "lift": 1.0506366519175456,
+       "breakEven": 778,
+       "mcHits": 6692,
+       "scenario": {
+        "n": 6692,
+        "shots": 59.22101016138673,
+        "goals": 6.640615660490138,
+        "ppg": 1.4823670053795577,
+        "margin": 1.3806037059175134,
+        "pace": 1.0144835617181718
+       }
+      },
+      {
+       "family": "5F Game script",
+       "legs": [
+        {
+         "text": "PIT +1.5 puck line",
+         "p": 0.82828,
+         "player_id": "TEAM:PIT",
+         "stat": "PL",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "A. Vlasic 1+ blocked shot",
+         "p": 0.8209,
+         "player_id": 8481568,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "PIT team total over 2.5",
+         "p": 0.70338,
+         "player_id": "TEAM:PIT",
+         "stat": "TT",
+         "line": 2.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "I. Cole 1+ blocked shot",
+         "p": 0.7957,
+         "player_id": 8474013,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "R. Rakell 2+ SOG",
+         "p": 0.76234,
+         "player_id": 8476483,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        }
+       ],
+       "pJoint": 0.34658,
+       "pLower": 0.321151997284063,
+       "verified": true,
+       "pIndep": 0.29666722631542164,
+       "lift": 1.1682449871679126,
+       "breakEven": 211,
+       "mcHits": 17329,
+       "scenario": {
+        "n": 17329,
+        "shots": 55.618327658837785,
+        "goals": 6.8331121241848924,
+        "ppg": 1.461884701944717,
+        "margin": 2.259968838363437,
+        "pace": 1.0049906915894382
+       }
+      },
+      {
+       "family": "5D High-tempo matchup",
+       "legs": [
+        {
+         "text": "E. Karlsson 2+ SOG",
+         "p": 0.7042,
+         "player_id": 8474578,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "E. Malkin 2+ SOG",
+         "p": 0.69836,
+         "player_id": 8471215,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "B. Rust 2+ SOG",
+         "p": 0.6737,
+         "player_id": 8475810,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "S. Crosby 2+ SOG",
+         "p": 0.66742,
+         "player_id": 8471675,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "T. Bertuzzi 2+ SOG",
+         "p": 0.57116,
+         "player_id": 8477479,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        }
+       ],
+       "pJoint": 0.13058,
+       "pLower": 0.11057309306170375,
+       "verified": true,
+       "pIndep": 0.12550592642805394,
+       "lift": 1.0404289559573487,
+       "breakEven": 804,
+       "mcHits": 6529,
+       "scenario": {
+        "n": 6529,
+        "shots": 59.299280134783274,
+        "goals": 6.639148414764895,
+        "ppg": 1.4682187164956348,
+        "margin": 1.3553377240006126,
+        "pace": 1.0134457332796882
+       }
+      }
+     ]
+    },
+    "8": {
+     "evaluated": 13358,
+     "verified": 72,
+     "finalists": 72,
+     "exposureCap": 3,
+     "picks": [
+      {
+       "family": "8D Multi-line production",
+       "legs": [
+        {
+         "text": "S. Crosby 2+ SOG",
+         "p": 0.66742,
+         "player_id": 8471675,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "S. Crosby 1+ point",
+         "p": 0.5962,
+         "player_id": 8471675,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "E. Karlsson 1+ point",
+         "p": 0.6314,
+         "player_id": 8474578,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "E. Malkin 1+ point",
+         "p": 0.62622,
+         "player_id": 8471215,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "B. Rust 2+ SOG",
+         "p": 0.6737,
+         "player_id": 8475810,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "B. Rust 1+ point",
+         "p": 0.56502,
+         "player_id": 8475810,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "R. Rakell 1+ point",
+         "p": 0.5853,
+         "player_id": 8476483,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "W. Kaiser 1+ blocked shot",
+         "p": 0.6883,
+         "player_id": 8482176,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        }
+       ],
+       "pJoint": 0.05594,
+       "pLower": 0.044361951775353146,
+       "verified": true,
+       "pIndep": 0.023317918214856497,
+       "lift": 2.399013474726018,
+       "breakEven": 2154,
+       "mcHits": 2797,
+       "scenario": {
+        "n": 2797,
+        "shots": 58.51376474794423,
+        "goals": 8.336074365391491,
+        "ppg": 2.043618162316768,
+        "margin": 3.32213085448695,
+        "pace": 1.0125588448421845
+       }
+      },
+      {
+       "family": "8D Multi-line production",
+       "legs": [
+        {
+         "text": "E. Karlsson 1+ point",
+         "p": 0.6314,
+         "player_id": 8474578,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "E. Malkin 1+ point",
+         "p": 0.62622,
+         "player_id": 8471215,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "S. Crosby 1+ point",
+         "p": 0.5962,
+         "player_id": 8471675,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "R. Rakell 1+ point",
+         "p": 0.5853,
+         "player_id": 8476483,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "B. Rust 1+ point",
+         "p": 0.56502,
+         "player_id": 8475810,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "W. Kaiser 1+ blocked shot",
+         "p": 0.6883,
+         "player_id": 8482176,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "T. van Riemsdyk 1+ blocked shot",
+         "p": 0.68076,
+         "player_id": 8477845,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "S. Girard 1+ blocked shot",
+         "p": 0.67614,
+         "player_id": 8479398,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        }
+       ],
+       "pJoint": 0.04676,
+       "pLower": 0.03518195177535315,
+       "verified": true,
+       "pIndep": 0.024400109356555292,
+       "lift": 1.9163848537194175,
+       "breakEven": 2742,
+       "mcHits": 2338,
+       "scenario": {
+        "n": 2338,
+        "shots": 57.06415739948674,
+        "goals": 8.199743370402054,
+        "ppg": 2.0124037639007697,
+        "margin": 3.1133447390932423,
+        "pace": 1.0089777145659036
+       }
+      },
+      {
+       "family": "8D Multi-line production",
+       "legs": [
+        {
+         "text": "E. Karlsson 1+ point",
+         "p": 0.6314,
+         "player_id": 8474578,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "E. Malkin 1+ point",
+         "p": 0.62622,
+         "player_id": 8471215,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "S. Crosby 1+ point",
+         "p": 0.5962,
+         "player_id": 8471675,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "R. Rakell 1+ point",
+         "p": 0.5853,
+         "player_id": 8476483,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "B. Rust 1+ point",
+         "p": 0.56502,
+         "player_id": 8475810,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "W. Kaiser 1+ blocked shot",
+         "p": 0.6883,
+         "player_id": 8482176,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "S. Rinzel 1+ blocked shot",
+         "p": 0.67564,
+         "player_id": 8483506,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "S. Girard 1+ blocked shot",
+         "p": 0.67614,
+         "player_id": 8479398,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        }
+       ],
+       "pJoint": 0.0454,
+       "pLower": 0.03382195177535315,
+       "verified": true,
+       "pIndep": 0.02364926026080639,
+       "lift": 1.91972177984953,
+       "breakEven": 2857,
+       "mcHits": 2270,
+       "scenario": {
+        "n": 2270,
+        "shots": 57.14140969162995,
+        "goals": 8.187224669603523,
+        "ppg": 2.0361233480176213,
+        "margin": 3.1555066079295155,
+        "pace": 1.0102907348571895
+       }
+      }
+     ]
+    }
+   }
+  }
+ ]
+}
