@@ -1,82 +1,82 @@
 # Parlay audit — slot-0030Z.json
-Audited 2026-12-09T10:47:52.708884+00:00 against official NHL data · model v20261106-224110
+Audited 2026-12-10T10:47:49.718553+00:00 against official NHL data · model v20261106-224110
 
-**Parlays:** 3 won · 6 lost · 0 pending · 0 void/reprice (of 9)
+**Parlays:** 6 won · 3 lost · 0 pending · 0 void/reprice (of 9)
 
 | Size | Settled | Won | Expected wins (model) | Hit rate | Mean model P | Brier joint | Brier indep |
 |---|---|---|---|---|---|---|---|
-| 3 | 3 | 2 | 1.44 | 67% | 48.0% | 0.197 | 0.196 |
-| 5 | 3 | 1 | 0.61 | 33% | 20.4% | 0.154 | 0.176 |
-| 8 | 3 | 0 | 0.15 | 0% | 4.9% | 0.002 | 0.001 |
+| 3 | 3 | 3 | 1.51 | 100% | 50.4% | 0.255 | 0.275 |
+| 5 | 3 | 3 | 0.89 | 100% | 29.8% | 0.498 | 0.639 |
+| 8 | 3 | 0 | 0.27 | 0% | 9.1% | 0.010 | 0.002 |
 
-**Settled legs:** 22/48 won vs 32.7 expected by the model.
+**Settled legs:** 36/48 won vs 34.2 expected by the model.
 
 _Small samples: a single night cannot validate or refute the model — compare against the 24,535-combination historical validation._
 
-## CHI @ PIT — CHI 3 @ PIT 5 · OFF (REG)
-**3-leg A · 3E Game script** — model 55.3% · break-even -111 → **WON**
-- ✅ PIT +1.5 puck line (model 83%) — actual: 2
-- ✅ A. Vlasic 1+ blocked shot (model 82%) — actual: 2
-- ✅ I. Cole 1+ blocked shot (model 80%) — actual: 2
+## TOR @ DAL — TOR 0 @ DAL 3 · OFF (REG)
+**3-leg A · 3E Game script** — model 54.7% · break-even -108 → **WON**
+- ✅ J. McCabe 1+ blocked shot (model 88%) — actual: 2
+- ✅ J. Robertson 2+ SOG (model 83%) — actual: 2
+- ✅ DAL +1.5 puck line (model 74%) — actual: 3
 
-**3-leg B · 3D Cross-team scenario** — model 50.5% · break-even +116 → **WON**
-- ✅ A. Vlasic 1+ blocked shot (model 82%) — actual: 2
-- ✅ I. Cole 1+ blocked shot (model 80%) — actual: 2
-- ✅ R. Rakell 2+ SOG (model 76%) — actual: 2
+**3-leg B · 3D Cross-team scenario** — model 59.0% · break-even -129 → **WON**
+- ✅ J. McCabe 1+ blocked shot (model 88%) — actual: 2
+- ✅ J. Robertson 2+ SOG (model 83%) — actual: 2
+- ✅ E. Lindell 1+ blocked shot (model 80%) — actual: 2
 
-**3-leg C · 3A Shot-volume structure** — model 38.3% · break-even +180 → **LOST**
-- ✅ R. Rakell 2+ SOG (model 76%) — actual: 2
-- ❌ E. Karlsson 2+ SOG (model 70%) — actual: 0
-- ✅ E. Malkin 2+ SOG (model 70%) — actual: 3
+**3-leg C · 3B Team offensive scenario** — model 37.5% · break-even +186 → **WON**
+- ✅ W. Johnston 2+ SOG (model 74%) — actual: 2
+- ✅ J. Robertson 1+ point (model 70%) — actual: 1
+- ✅ M. Rantanen 1+ point (model 67%) — actual: 1
 
-**5-leg A · 5D High-tempo matchup** — model 13.4% · break-even +778 → **LOST**
-- ❌ E. Karlsson 2+ SOG (model 70%) — actual: 0
-- ✅ E. Malkin 2+ SOG (model 70%) — actual: 3
-- ❌ B. Rust 2+ SOG (model 67%) — actual: 0
-- ❌ S. Crosby 2+ SOG (model 67%) — actual: 1
-- ❌ R. Kantserov 2+ SOG (model 58%) — actual: 1
+**5-leg A · 5A Five-on-five offensive environment** — model 20.5% · break-even +449 → **WON**
+- ✅ W. Johnston 2+ SOG (model 74%) — actual: 2
+- ✅ J. Robertson 1+ point (model 70%) — actual: 1
+- ✅ M. Rantanen 1+ point (model 67%) — actual: 1
+- ✅ W. Johnston 1+ point (model 61%) — actual: 1
+- ✅ M. Rantanen 2+ SOG (model 68%) — actual: 2
 
-**5-leg B · 5F Game script** — model 34.7% · break-even +211 → **WON**
-- ✅ PIT +1.5 puck line (model 83%) — actual: 2
-- ✅ A. Vlasic 1+ blocked shot (model 82%) — actual: 2
-- ✅ PIT team total over 2.5 (model 70%) — actual: 5
-- ✅ I. Cole 1+ blocked shot (model 80%) — actual: 2
-- ✅ R. Rakell 2+ SOG (model 76%) — actual: 2
+**5-leg B · 5F Game script** — model 37.9% · break-even +183 → **WON**
+- ✅ J. McCabe 1+ blocked shot (model 88%) — actual: 2
+- ✅ J. Robertson 2+ SOG (model 83%) — actual: 2
+- ✅ DAL +1.5 puck line (model 74%) — actual: 3
+- ✅ DAL team total over 2.5 (model 68%) — actual: 3
+- ✅ J. Robertson 1+ point (model 70%) — actual: 1
 
-**5-leg C · 5D High-tempo matchup** — model 13.1% · break-even +804 → **LOST**
-- ❌ E. Karlsson 2+ SOG (model 70%) — actual: 0
-- ✅ E. Malkin 2+ SOG (model 70%) — actual: 3
-- ❌ B. Rust 2+ SOG (model 67%) — actual: 0
-- ❌ S. Crosby 2+ SOG (model 67%) — actual: 1
-- ✅ T. Bertuzzi 2+ SOG (model 57%) — actual: 5
+**5-leg C · 5F Game script** — model 31.0% · break-even +274 → **WON**
+- ✅ DAL +1.5 puck line (model 74%) — actual: 3
+- ✅ DAL team total over 2.5 (model 68%) — actual: 3
+- ✅ M. Rantanen 1+ point (model 67%) — actual: 1
+- ✅ T. Harley 1+ blocked shot (model 81%) — actual: 1
+- ✅ E. Lindell 1+ blocked shot (model 80%) — actual: 2
 
-**8-leg A · 8D Multi-line production** — model 5.6% · break-even +2154 → **LOST**
-- ❌ S. Crosby 2+ SOG (model 67%) — actual: 1
-- ❌ S. Crosby 1+ point (model 60%) — actual: 0
-- ❌ E. Karlsson 1+ point (model 63%) — actual: 0
-- ✅ E. Malkin 1+ point (model 63%) — actual: 1
-- ❌ B. Rust 2+ SOG (model 67%) — actual: 0
-- ❌ B. Rust 1+ point (model 57%) — actual: 0
-- ❌ R. Rakell 1+ point (model 59%) — actual: 0
-- ❌ W. Kaiser 1+ blocked shot (model 69%) — actual: 0
+**8-leg A · 8B Concentrated offensive production** — model 3.9% · break-even +3515 → **LOST**
+- ✅ A. Matthews 2+ SOG (model 72%) — actual: 2
+- ✅ D. Raddysh 2+ SOG (model 68%) — actual: 3
+- ❌ A. Matthews 1+ point (model 62%) — actual: 0
+- ❌ D. Raddysh 1+ point (model 60%) — actual: 0
+- ✅ M. Rantanen 2+ SOG (model 68%) — actual: 2
+- ❌ M. Heiskanen 2+ SOG (model 64%) — actual: 1
+- ❌ M. Heiskanen 1+ point (model 57%) — actual: 0
+- ✅ T. Harley 2+ SOG (model 56%) — actual: 2
 
-**8-leg B · 8D Multi-line production** — model 4.7% · break-even +2742 → **LOST**
-- ❌ E. Karlsson 1+ point (model 63%) — actual: 0
-- ✅ E. Malkin 1+ point (model 63%) — actual: 1
-- ❌ S. Crosby 1+ point (model 60%) — actual: 0
-- ❌ R. Rakell 1+ point (model 59%) — actual: 0
-- ❌ B. Rust 1+ point (model 57%) — actual: 0
-- ❌ W. Kaiser 1+ blocked shot (model 69%) — actual: 0
-- ✅ T. van Riemsdyk 1+ blocked shot (model 68%) — actual: 3
-- ✅ S. Girard 1+ blocked shot (model 68%) — actual: 3
+**8-leg B · 8G Game script** — model 12.0% · break-even +838 → **LOST**
+- ✅ T. Harley 1+ blocked shot (model 81%) — actual: 1
+- ✅ E. Lindell 1+ blocked shot (model 80%) — actual: 2
+- ✅ DAL team total over 2.5 (model 68%) — actual: 3
+- ❌ Game total over 5.5 (model 64%) — actual: 3
+- ✅ W. Johnston 2+ SOG (model 74%) — actual: 2
+- ✅ W. Johnston 1+ point (model 61%) — actual: 1
+- ❌ T. Stecher 1+ blocked shot (model 77%) — actual: 0
+- ❌ M. Heiskanen 1+ point (model 57%) — actual: 0
 
-**8-leg C · 8D Multi-line production** — model 4.5% · break-even +2857 → **LOST**
-- ❌ E. Karlsson 1+ point (model 63%) — actual: 0
-- ✅ E. Malkin 1+ point (model 63%) — actual: 1
-- ❌ S. Crosby 1+ point (model 60%) — actual: 0
-- ❌ R. Rakell 1+ point (model 59%) — actual: 0
-- ❌ B. Rust 1+ point (model 57%) — actual: 0
-- ❌ W. Kaiser 1+ blocked shot (model 69%) — actual: 0
-- ❌ S. Rinzel 1+ blocked shot (model 68%) — actual: 0
-- ✅ S. Girard 1+ blocked shot (model 68%) — actual: 3
+**8-leg C · 8G Game script** — model 11.4% · break-even +892 → **LOST**
+- ✅ T. Harley 1+ blocked shot (model 81%) — actual: 1
+- ❌ TOR +1.5 puck line (model 66%) — actual: -3
+- ❌ TOR team total over 2.5 (model 61%) — actual: 0
+- ❌ A. Matthews 1+ point (model 62%) — actual: 0
+- ✅ A. Matthews 2+ SOG (model 72%) — actual: 2
+- ❌ D. Raddysh 1+ point (model 60%) — actual: 0
+- ❌ T. Stecher 1+ blocked shot (model 77%) — actual: 0
+- ✅ M. Rielly 1+ blocked shot (model 75%) — actual: 2
 
