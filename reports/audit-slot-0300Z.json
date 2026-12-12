@@ -1,497 +1,497 @@
 {
- "audited_at": "2026-12-09T10:47:53.830378+00:00",
+ "audited_at": "2026-12-12T10:52:14.939683+00:00",
  "source": "slot-0300Z.json",
  "model_version": "v20261106-224110",
  "counts": {
-  "WON": 1,
-  "LOST": 8,
+  "WON": 6,
+  "LOST": 3,
   "PENDING": 0,
   "VOID-REPRICE": 0
  },
  "by_size": {
   "3": {
    "n": 3,
-   "won": 1,
-   "expected_wins": 1.57632,
-   "hit_rate": 0.3333333333333333,
-   "mean_p": 0.52544,
-   "brier": 0.2478636152,
-   "logloss": 0.6888540480642673
+   "won": 3,
+   "expected_wins": 1.55594,
+   "hit_rate": 1.0,
+   "mean_p": 0.5186466666666667,
+   "brier": 0.23446394386666666,
+   "logloss": 0.6615895233503463
   },
   "5": {
    "n": 3,
-   "won": 0,
-   "expected_wins": 0.86702,
-   "hit_rate": 0.0,
-   "mean_p": 0.2890066666666667,
-   "brier": 0.0867849068,
-   "logloss": 0.3444547028990083
+   "won": 3,
+   "expected_wins": 0.8146,
+   "hit_rate": 1.0,
+   "mean_p": 0.27153333333333335,
+   "brier": 0.5338929778666667,
+   "logloss": 1.324022595337485
   },
   "8": {
    "n": 3,
    "won": 0,
-   "expected_wins": 0.11428,
+   "expected_wins": 0.22998,
    "hit_rate": 0.0,
-   "mean_p": 0.03809333333333333,
-   "brier": 0.0019386760000000003,
-   "logloss": 0.03910428835937485
+   "mean_p": 0.07665999999999999,
+   "brier": 0.010339044399999999,
+   "logloss": 0.08247427885060715
   }
  },
  "by_size_independence": {
   "3": {
    "n": 3,
-   "won": 1,
-   "expected_wins": 1.4783325207941118,
-   "hit_rate": 0.3333333333333333,
-   "mean_p": 0.4927775069313706,
-   "brier": 0.2540600167984284,
-   "logloss": 0.7012509005372957
+   "won": 3,
+   "expected_wins": 1.434260607873264,
+   "hit_rate": 1.0,
+   "mean_p": 0.478086869291088,
+   "brier": 0.2783927830600265,
+   "logloss": 0.7503568001006914
   },
   "5": {
    "n": 3,
-   "won": 0,
-   "expected_wins": 0.7510307968474277,
-   "hit_rate": 0.0,
-   "mean_p": 0.25034359894914254,
-   "brier": 0.06268238438810143,
-   "logloss": 0.2881496030281409
+   "won": 3,
+   "expected_wins": 0.648895757398669,
+   "hit_rate": 1.0,
+   "mean_p": 0.21629858579955633,
+   "brier": 0.616688810906934,
+   "logloss": 1.5558039066661038
   },
   "8": {
    "n": 3,
    "won": 0,
-   "expected_wins": 0.10235668790576719,
+   "expected_wins": 0.167180196719595,
    "hit_rate": 0.0,
-   "mean_p": 0.03411889596858906,
-   "brier": 0.0016989935836619393,
-   "logloss": 0.03500456791567747
+   "mean_p": 0.055726732239865,
+   "brier": 0.004895842775295061,
+   "logloss": 0.05836604372218584
   }
  },
  "legs": {
-  "n": 48,
-  "won": 35,
-  "expected": 33.92236
+  "n": 46,
+  "won": 40,
+  "expected": 33.12324
  },
  "parlays": [
   {
-   "game_id": 2026020495,
-   "game": "SEA@SJS",
+   "game_id": 2026020513,
+   "game": "LAK@SJS",
    "state": "OFF",
    "size": 3,
    "pick": "A",
    "family": "3E Game script",
-   "pJoint": 0.54296,
-   "pLower": 0.5156936098849942,
-   "pIndep": 0.4847138467348479,
-   "breakEven": -106,
+   "pJoint": 0.50642,
+   "pLower": 0.4653245450485358,
+   "pIndep": 0.4141334574917281,
+   "breakEven": 115,
    "status": "WON",
    "legs": [
     {
      "text": "M. Celebrini 2+ SOG",
-     "p": 0.84972,
+     "p": 0.84866,
      "result": "WON",
-     "value": 5
-    },
-    {
-     "text": "SJS +1.5 puck line",
-     "p": 0.77746,
-     "result": "WON",
-     "value": 1
+     "value": 2
     },
     {
      "text": "M. Celebrini 1+ point",
-     "p": 0.72958,
-     "result": "WON",
-     "value": 3
-    }
-   ]
-  },
-  {
-   "game_id": 2026020495,
-   "game": "SEA@SJS",
-   "state": "OFF",
-   "size": 3,
-   "pick": "B",
-   "family": "3D Cross-team scenario",
-   "pJoint": 0.53654,
-   "pLower": 0.5092736098849943,
-   "pIndep": 0.535675748806656,
-   "breakEven": -104,
-   "status": "LOST",
-   "legs": [
-    {
-     "text": "M. Celebrini 2+ SOG",
-     "p": 0.84972,
-     "result": "WON",
-     "value": 5
-    },
-    {
-     "text": "D. Nurse 1+ blocked shot",
-     "p": 0.81058,
-     "result": "LOST",
-     "value": 0
-    },
-    {
-     "text": "A. Larsson 1+ blocked shot",
-     "p": 0.7804,
-     "result": "WON",
-     "value": 3
-    }
-   ]
-  },
-  {
-   "game_id": 2026020495,
-   "game": "SEA@SJS",
-   "state": "OFF",
-   "size": 3,
-   "pick": "C",
-   "family": "3E Game script",
-   "pJoint": 0.49682,
-   "pLower": 0.4557245450485358,
-   "pIndep": 0.457942925252608,
-   "breakEven": 119,
-   "status": "LOST",
-   "legs": [
-    {
-     "text": "D. Nurse 1+ blocked shot",
-     "p": 0.81058,
-     "result": "LOST",
-     "value": 0
-    },
-    {
-     "text": "SJS +1.5 puck line",
-     "p": 0.77746,
-     "result": "WON",
-     "value": 1
-    },
-    {
-     "text": "M. Celebrini 1+ point",
-     "p": 0.72958,
-     "result": "WON",
-     "value": 3
-    }
-   ]
-  },
-  {
-   "game_id": 2026020495,
-   "game": "SEA@SJS",
-   "state": "OFF",
-   "size": 5,
-   "pick": "A",
-   "family": "5F Game script",
-   "pJoint": 0.36968,
-   "pLower": 0.344251997284063,
-   "pIndep": 0.2527553739656456,
-   "breakEven": 190,
-   "status": "LOST",
-   "legs": [
-    {
-     "text": "M. Celebrini 2+ SOG",
-     "p": 0.84972,
-     "result": "WON",
-     "value": 5
-    },
-    {
-     "text": "SJS +1.5 puck line",
-     "p": 0.77746,
-     "result": "WON",
-     "value": 1
-    },
-    {
-     "text": "M. Celebrini 1+ point",
-     "p": 0.72958,
+     "p": 0.73296,
      "result": "WON",
      "value": 3
     },
     {
      "text": "SJS team total over 2.5",
-     "p": 0.65158,
+     "p": 0.65838,
      "result": "WON",
      "value": 5
+    }
+   ]
+  },
+  {
+   "game_id": 2026020513,
+   "game": "LAK@SJS",
+   "state": "OFF",
+   "size": 3,
+   "pick": "B",
+   "family": "3D Cross-team scenario",
+   "pJoint": 0.58826,
+   "pLower": 0.5609936098849942,
+   "pIndep": 0.587080920119616,
+   "breakEven": -128,
+   "status": "WON",
+   "legs": [
+    {
+     "text": "M. Celebrini 2+ SOG",
+     "p": 0.84866,
+     "result": "WON",
+     "value": 2
+    },
+    {
+     "text": "B. Clarke 1+ blocked shot",
+     "p": 0.8381,
+     "result": "WON",
+     "value": 1
     },
     {
      "text": "D. Nurse 1+ blocked shot",
-     "p": 0.81058,
-     "result": "LOST",
-     "value": 0
+     "p": 0.8313,
+     "result": "WON",
+     "value": 1
     }
    ]
   },
   {
-   "game_id": 2026020495,
-   "game": "SEA@SJS",
+   "game_id": 2026020513,
+   "game": "LAK@SJS",
+   "state": "OFF",
+   "size": 3,
+   "pick": "C",
+   "family": "3B Team offensive scenario",
+   "pJoint": 0.46126,
+   "pLower": 0.42016454504853584,
+   "pIndep": 0.43304623026191996,
+   "breakEven": 138,
+   "status": "WON",
+   "legs": [
+    {
+     "text": "A. Laferriere 2+ SOG",
+     "p": 0.79876,
+     "result": "WON",
+     "value": 3
+    },
+    {
+     "text": "A. Panarin 2+ SOG",
+     "p": 0.75806,
+     "result": "WON",
+     "value": 6
+    },
+    {
+     "text": "A. Panarin 1+ point",
+     "p": 0.72146,
+     "result": "WON",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "game_id": 2026020513,
+   "game": "LAK@SJS",
+   "state": "OFF",
+   "size": 5,
+   "pick": "A",
+   "family": "5A Five-on-five offensive environment",
+   "pJoint": 0.23286,
+   "pLower": 0.2095720977281403,
+   "pIndep": 0.18062318545224443,
+   "breakEven": 377,
+   "status": "WON",
+   "legs": [
+    {
+     "text": "A. Laferriere 2+ SOG",
+     "p": 0.79876,
+     "result": "WON",
+     "value": 3
+    },
+    {
+     "text": "A. Panarin 2+ SOG",
+     "p": 0.75806,
+     "result": "WON",
+     "value": 6
+    },
+    {
+     "text": "A. Panarin 1+ point",
+     "p": 0.72146,
+     "result": "WON",
+     "value": 2
+    },
+    {
+     "text": "A. Kempe 2+ SOG",
+     "p": 0.71462,
+     "result": "WON",
+     "value": 2
+    },
+    {
+     "text": "A. Kempe 1+ point",
+     "p": 0.57558,
+     "result": "WON",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "game_id": 2026020513,
+   "game": "LAK@SJS",
    "state": "OFF",
    "size": 5,
    "pick": "B",
-   "family": "5E Balanced cross-team structure",
-   "pJoint": 0.25166,
-   "pLower": 0.2283720977281403,
-   "pIndep": 0.25250487432539986,
-   "breakEven": 338,
-   "status": "LOST",
+   "family": "5F Game script",
+   "pJoint": 0.35188,
+   "pLower": 0.32645199728406304,
+   "pIndep": 0.2870211211179128,
+   "breakEven": 206,
+   "status": "WON",
    "legs": [
     {
-     "text": "J. Trouba 1+ blocked shot",
-     "p": 0.79426,
-     "result": "WON",
-     "value": 1
-    },
-    {
-     "text": "A. Larsson 1+ blocked shot",
-     "p": 0.7804,
-     "result": "WON",
-     "value": 3
-    },
-    {
-     "text": "R. Evans 1+ blocked shot",
-     "p": 0.76008,
+     "text": "M. Celebrini 2+ SOG",
+     "p": 0.84866,
      "result": "WON",
      "value": 2
     },
     {
-     "text": "B. Montour 1+ blocked shot",
-     "p": 0.75484,
-     "result": "LOST",
-     "value": 0
+     "text": "B. Clarke 1+ blocked shot",
+     "p": 0.8381,
+     "result": "WON",
+     "value": 1
     },
     {
-     "text": "L. Cagnoni 1+ blocked shot",
-     "p": 0.70064,
-     "result": "LOST",
-     "value": 0
+     "text": "D. Nurse 1+ blocked shot",
+     "p": 0.8313,
+     "result": "WON",
+     "value": 1
+    },
+    {
+     "text": "M. Celebrini 1+ point",
+     "p": 0.73296,
+     "result": "WON",
+     "value": 3
+    },
+    {
+     "text": "SJS team total over 2.5",
+     "p": 0.65838,
+     "result": "WON",
+     "value": 5
     }
    ]
   },
   {
-   "game_id": 2026020495,
-   "game": "SEA@SJS",
+   "game_id": 2026020513,
+   "game": "LAK@SJS",
    "state": "OFF",
    "size": 5,
    "pick": "C",
-   "family": "5E Balanced cross-team structure",
-   "pJoint": 0.24568,
-   "pLower": 0.2223920977281403,
-   "pIndep": 0.24577054855638214,
-   "breakEven": 350,
-   "status": "LOST",
+   "family": "5A Five-on-five offensive environment",
+   "pJoint": 0.22986,
+   "pLower": 0.2065720977281403,
+   "pIndep": 0.1812514508285118,
+   "breakEven": 384,
+   "status": "WON",
    "legs": [
     {
-     "text": "J. Trouba 1+ blocked shot",
-     "p": 0.79426,
-     "result": "WON",
-     "value": 1
-    },
-    {
-     "text": "A. Larsson 1+ blocked shot",
-     "p": 0.7804,
+     "text": "A. Laferriere 2+ SOG",
+     "p": 0.79876,
      "result": "WON",
      "value": 3
     },
     {
-     "text": "R. Evans 1+ blocked shot",
-     "p": 0.76008,
+     "text": "A. Panarin 2+ SOG",
+     "p": 0.75806,
+     "result": "WON",
+     "value": 6
+    },
+    {
+     "text": "A. Panarin 1+ point",
+     "p": 0.72146,
      "result": "WON",
      "value": 2
     },
     {
-     "text": "B. Montour 1+ blocked shot",
-     "p": 0.75484,
-     "result": "LOST",
-     "value": 0
+     "text": "A. Kempe 2+ SOG",
+     "p": 0.71462,
+     "result": "WON",
+     "value": 2
     },
     {
-     "text": "S. Dickinson 1+ blocked shot",
-     "p": 0.6924,
-     "result": "LOST",
-     "value": 0
+     "text": "A. Laferriere 1+ point",
+     "p": 0.57758,
+     "result": "WON",
+     "value": 2
     }
    ]
   },
   {
-   "game_id": 2026020495,
-   "game": "SEA@SJS",
+   "game_id": 2026020513,
+   "game": "LAK@SJS",
    "state": "OFF",
    "size": 8,
    "pick": "A",
-   "family": "8D Multi-line production",
-   "pJoint": 0.06932,
-   "pLower": 0.05599910383622855,
-   "pIndep": 0.06682333545696544,
-   "breakEven": 1686,
+   "family": "8G Game script",
+   "pJoint": 0.17104,
+   "pLower": 0.12708957590262268,
+   "pIndep": 0.11544571347871811,
+   "breakEven": 687,
    "status": "LOST",
    "legs": [
     {
-     "text": "J. Trouba 1+ blocked shot",
-     "p": 0.79426,
+     "text": "B. Clarke 1+ blocked shot",
+     "p": 0.8381,
      "result": "WON",
      "value": 1
     },
     {
-     "text": "R. Evans 1+ blocked shot",
-     "p": 0.76008,
+     "text": "D. Nurse 1+ blocked shot",
+     "p": 0.8313,
      "result": "WON",
-     "value": 2
+     "value": 1
     },
     {
-     "text": "B. Montour 1+ blocked shot",
-     "p": 0.75484,
+     "text": "M. Anderson 1+ blocked shot",
+     "p": 0.8247,
      "result": "LOST",
      "value": 0
     },
     {
-     "text": "L. Cagnoni 1+ blocked shot",
-     "p": 0.70064,
-     "result": "LOST",
-     "value": 0
-    },
-    {
-     "text": "S. Dickinson 1+ blocked shot",
-     "p": 0.6924,
-     "result": "LOST",
-     "value": 0
-    },
-    {
-     "text": "M. Celebrini 3+ SOG",
-     "p": 0.67192,
-     "result": "WON",
-     "value": 5
-    },
-    {
-     "text": "V. Dunn 1+ blocked shot",
-     "p": 0.66848,
+     "text": "M. Celebrini 1+ point",
+     "p": 0.73296,
      "result": "WON",
      "value": 3
     },
     {
-     "text": "R. Lindgren 1+ blocked shot",
-     "p": 0.64212,
+     "text": "SJS team total over 2.5",
+     "p": 0.65838,
      "result": "WON",
-     "value": 2
+     "value": 5
+    },
+    {
+     "text": "SJS +1.5 puck line",
+     "p": 0.685,
+     "result": "WON",
+     "value": 3
+    },
+    {
+     "text": "J. Trouba 1+ blocked shot",
+     "p": 0.81346,
+     "result": "WON",
+     "value": 3
+    },
+    {
+     "text": "D. Doughty 1+ blocked shot",
+     "p": 0.73656,
+     "result": "WON",
+     "value": 1
     }
    ]
   },
   {
-   "game_id": 2026020495,
-   "game": "SEA@SJS",
+   "game_id": 2026020513,
+   "game": "LAK@SJS",
    "state": "OFF",
    "size": 8,
    "pick": "B",
-   "family": "8F Cross-team high-event scenario",
-   "pJoint": 0.02266,
-   "pLower": 0.01106315719088618,
-   "pIndep": 0.018162290472312638,
-   "breakEven": 8939,
+   "family": "8A Shot-dominant game",
+   "pJoint": 0.03304,
+   "pLower": 0.02144315719088618,
+   "pIndep": 0.02915260211623039,
+   "breakEven": 4563,
    "status": "LOST",
    "legs": [
     {
-     "text": "M. Celebrini 3+ SOG",
-     "p": 0.67192,
-     "result": "WON",
-     "value": 5
-    },
-    {
-     "text": "W. Smith 2+ SOG",
-     "p": 0.6612,
-     "result": "WON",
-     "value": 6
-    },
-    {
-     "text": "K. Sherwood 2+ SOG",
-     "p": 0.63394,
-     "result": "WON",
-     "value": 3
-    },
-    {
-     "text": "W. Smith 1+ point",
-     "p": 0.56228,
+     "text": "A. Kempe 2+ SOG",
+     "p": 0.71462,
      "result": "WON",
      "value": 2
     },
     {
-     "text": "B. Montour 2+ SOG",
-     "p": 0.6129,
+     "text": "M. Celebrini 3+ SOG",
+     "p": 0.67168,
      "result": "LOST",
-     "value": 0
+     "value": 2
     },
     {
-     "text": "J. Eberle 2+ SOG",
-     "p": 0.58624,
+     "text": "K. Fiala 2+ SOG",
+     "p": 0.6672,
+     "result": "WON",
+     "value": 2
+    },
+    {
+     "text": "W. Smith 2+ SOG",
+     "p": 0.65656,
+     "result": "WON",
+     "value": 3
+    },
+    {
+     "text": "K. Sherwood 2+ SOG",
+     "p": 0.63708,
      "result": "LOST",
      "value": 1
     },
     {
-     "text": "M. Beniers 2+ SOG",
-     "p": 0.582,
-     "result": "WON",
-     "value": 2
+     "text": "Q. Byfield 2+ SOG",
+     "p": 0.61672,
+     "result": "VOID",
+     "value": null
     },
     {
-     "text": "V. Dunn 2+ SOG",
-     "p": 0.56772,
-     "result": "WON",
-     "value": 4
-    }
-   ]
-  },
-  {
-   "game_id": 2026020495,
-   "game": "SEA@SJS",
-   "state": "OFF",
-   "size": 8,
-   "pick": "C",
-   "family": "8F Cross-team high-event scenario",
-   "pJoint": 0.0223,
-   "pLower": 0.010703157190886181,
-   "pIndep": 0.017371061976489115,
-   "breakEven": 9243,
-   "status": "LOST",
-   "legs": [
-    {
-     "text": "M. Celebrini 3+ SOG",
-     "p": 0.67192,
+     "text": "I. Stenberg 2+ SOG",
+     "p": 0.6028,
      "result": "WON",
      "value": 5
     },
     {
-     "text": "W. Smith 2+ SOG",
-     "p": 0.6612,
+     "text": "A. Laferriere 3+ SOG",
+     "p": 0.58926,
      "result": "WON",
-     "value": 6
+     "value": 3
+    }
+   ]
+  },
+  {
+   "game_id": 2026020513,
+   "game": "LAK@SJS",
+   "state": "OFF",
+   "size": 8,
+   "pick": "C",
+   "family": "8A Shot-dominant game",
+   "pJoint": 0.0259,
+   "pLower": 0.01430315719088618,
+   "pIndep": 0.022581881124646506,
+   "breakEven": 6891,
+   "status": "LOST",
+   "legs": [
+    {
+     "text": "M. Celebrini 3+ SOG",
+     "p": 0.67168,
+     "result": "LOST",
+     "value": 2
     },
     {
-     "text": "K. Sherwood 2+ SOG",
-     "p": 0.63394,
+     "text": "K. Fiala 2+ SOG",
+     "p": 0.6672,
+     "result": "WON",
+     "value": 2
+    },
+    {
+     "text": "W. Smith 2+ SOG",
+     "p": 0.65656,
      "result": "WON",
      "value": 3
     },
     {
-     "text": "W. Smith 1+ point",
-     "p": 0.56228,
-     "result": "WON",
-     "value": 2
-    },
-    {
-     "text": "B. Montour 2+ SOG",
-     "p": 0.6129,
+     "text": "K. Sherwood 2+ SOG",
+     "p": 0.63708,
      "result": "LOST",
-     "value": 0
+     "value": 1
     },
     {
-     "text": "M. Beniers 2+ SOG",
-     "p": 0.582,
-     "result": "WON",
-     "value": 2
-    },
-    {
-     "text": "V. Dunn 2+ SOG",
-     "p": 0.56772,
-     "result": "WON",
-     "value": 4
+     "text": "Q. Byfield 2+ SOG",
+     "p": 0.61672,
+     "result": "VOID",
+     "value": null
     },
     {
      "text": "I. Stenberg 2+ SOG",
-     "p": 0.56126,
+     "p": 0.6028,
      "result": "WON",
-     "value": 4
+     "value": 5
+    },
+    {
+     "text": "A. Laferriere 3+ SOG",
+     "p": 0.58926,
+     "result": "WON",
+     "value": 3
+    },
+    {
+     "text": "T. Toffoli 2+ SOG",
+     "p": 0.5543,
+     "result": "LOST",
+     "value": 0
     }
    ]
   }
