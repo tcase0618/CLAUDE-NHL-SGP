@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13T17:04:16.706486+00:00",
+ "updated_at": "2026-12-13T22:04:32.224318+00:00",
  "nights": [
   "2026-11-07",
   "2026-11-08",
@@ -37,77 +37,77 @@
   "2026-12-13"
  ],
  "all": {
-  "n": 2105,
-  "won": 594,
-  "lost": 1511,
-  "win_pct": 0.2821852731591449,
-  "expected": 584.4832883768189,
-  "brier_joint": 0.17245160794921113,
-  "brier_indep": 0.17688521601491225,
-  "fair_pnl_2": 228.83245891668025
+  "n": 2114,
+  "won": 597,
+  "lost": 1517,
+  "win_pct": 0.28240302743614004,
+  "expected": 587.0828755679787,
+  "brier_joint": 0.17217208829751346,
+  "brier_indep": 0.1765786239455105,
+  "fair_pnl_2": 222.41205820899026
  },
  "by_size": {
   "3": {
-   "n": 696,
-   "won": 335,
+   "n": 699,
+   "won": 338,
    "lost": 361,
-   "win_pct": 0.4813218390804598,
-   "expected": 341.2707127774545,
-   "brier_joint": 0.24674235441658435,
-   "brier_indep": 0.24817139028205687,
-   "fair_pnl_2": -19.406066710435546
+   "win_pct": 0.48354792560801146,
+   "expected": 342.83014695626287,
+   "brier_joint": 0.24667658074402235,
+   "brier_indep": 0.24819543138749922,
+   "fair_pnl_2": -13.826467418125532
   },
   "5": {
-   "n": 702,
+   "n": 705,
    "won": 204,
-   "lost": 498,
-   "win_pct": 0.2905982905982906,
-   "expected": 184.2648,
-   "brier_joint": 0.20069001436581196,
-   "brier_indep": 0.21235886082578653,
-   "fair_pnl_2": 177.75134696030008
+   "lost": 501,
+   "win_pct": 0.28936170212765955,
+   "expected": 185.07868,
+   "brier_joint": 0.2001898866439716,
+   "brier_indep": 0.2116979677176035,
+   "fair_pnl_2": 171.75134696030008
   },
   "8": {
-   "n": 707,
+   "n": 710,
    "won": 55,
-   "lost": 652,
-   "win_pct": 0.07779349363507779,
-   "expected": 58.94777559936439,
-   "brier_joint": 0.07127802825225849,
-   "brier_indep": 0.071485391478609,
-   "fair_pnl_2": 70.48717866681574
+   "lost": 655,
+   "win_pct": 0.07746478873239436,
+   "expected": 59.17404861171586,
+   "brier_joint": 0.07100140089700256,
+   "brier_indep": 0.0711993482254039,
+   "fair_pnl_2": 64.48717866681574
   }
  },
  "voids": 54,
  "legs": {
-  "n": 5115,
-  "won": 3598,
-  "expected": 3568.4413399803025
+  "n": 5135,
+  "won": 3611,
+  "expected": 3582.731494712451
  },
  "bands": [
   {
    "band": "0\u201310%",
-   "n": 465,
-   "pred": 0.05971473300529344,
-   "actual": 0.06666666666666667
+   "n": 468,
+   "pred": 0.059815435597890855,
+   "actual": 0.06623931623931624
   },
   {
    "band": "10\u201325%",
-   "n": 547,
-   "pred": 0.15602483501261966,
-   "actual": 0.15722120658135283
+   "n": 548,
+   "pred": 0.15598340283193968,
+   "actual": 0.15693430656934307
   },
   {
    "band": "25\u201340%",
-   "n": 483,
-   "pred": 0.3281672719107686,
-   "actual": 0.36853002070393376
+   "n": 485,
+   "pred": 0.32821722130495107,
+   "actual": 0.3670103092783505
   },
   {
    "band": "40\u201360%",
-   "n": 592,
-   "pred": 0.5091028723725561,
-   "actual": 0.49324324324324326
+   "n": 595,
+   "pred": 0.5091568649132128,
+   "actual": 0.4957983193277311
   },
   {
    "band": "60\u2013100%",
@@ -103728,6 +103728,438 @@
     {
      "text": "J. Struble 1+ blocked shot",
      "p": 0.61298,
+     "result": "LOST",
+     "value": 0
+    }
+   ]
+  },
+  {
+   "game_id": 2026020527,
+   "game": "BOS@CAR",
+   "date": "2026-12-13",
+   "source": "reports/slots/2026-12-13/slot-1800Z.json",
+   "size": 3,
+   "pick": "A",
+   "family": "3E Game script",
+   "pJoint": 0.548,
+   "pIndep": 0.547802500071216,
+   "pLower": 0.5207336098849943,
+   "breakEven": -109,
+   "status": "WON",
+   "legs": [
+    {
+     "text": "CAR +1.5 puck line",
+     "p": 0.83434,
+     "result": "WON",
+     "value": 3
+    },
+    {
+     "text": "C. Clifton 1+ blocked shot",
+     "p": 0.80618,
+     "result": "WON",
+     "value": 3
+    },
+    {
+     "text": "C. McAvoy 1+ blocked shot",
+     "p": 0.80416,
+     "result": "WON",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "game_id": 2026020527,
+   "game": "BOS@CAR",
+   "date": "2026-12-13",
+   "source": "reports/slots/2026-12-13/slot-1800Z.json",
+   "size": 3,
+   "pick": "B",
+   "family": "3D Cross-team scenario",
+   "pJoint": 0.531369328241995,
+   "pIndep": 0.5061052077913999,
+   "pLower": 0.5041029381269893,
+   "breakEven": -102,
+   "status": "WON",
+   "legs": [
+    {
+     "text": "M. DiPietro 23+ saves",
+     "p": 0.8302007552322233,
+     "result": "WON",
+     "value": 32
+    },
+    {
+     "text": "C. Clifton 1+ blocked shot",
+     "p": 0.80618,
+     "result": "WON",
+     "value": 3
+    },
+    {
+     "text": "S. Jarvis 2+ SOG",
+     "p": 0.74786,
+     "result": "WON",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "game_id": 2026020527,
+   "game": "BOS@CAR",
+   "date": "2026-12-13",
+   "source": "reports/slots/2026-12-13/slot-1800Z.json",
+   "size": 3,
+   "pick": "C",
+   "family": "3C Goalie workload structure",
+   "pJoint": 0.4800648505663758,
+   "pIndep": 0.44062154239034185,
+   "pLower": 0.43896939561491166,
+   "breakEven": 128,
+   "status": "WON",
+   "legs": [
+    {
+     "text": "M. DiPietro 23+ saves",
+     "p": 0.8302007552322233,
+     "result": "WON",
+     "value": 32
+    },
+    {
+     "text": "S. Jarvis 2+ SOG",
+     "p": 0.74786,
+     "result": "WON",
+     "value": 3
+    },
+    {
+     "text": "S. Aho 2+ SOG",
+     "p": 0.71222,
+     "result": "WON",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "game_id": 2026020527,
+   "game": "BOS@CAR",
+   "date": "2026-12-13",
+   "source": "reports/slots/2026-12-13/slot-1800Z.json",
+   "size": 5,
+   "pick": "A",
+   "family": "5F Game script",
+   "pJoint": 0.33238,
+   "pIndep": 0.24726352641056748,
+   "pLower": 0.306951997284063,
+   "breakEven": 226,
+   "status": "LOST",
+   "legs": [
+    {
+     "text": "CAR +1.5 puck line",
+     "p": 0.83434,
+     "result": "WON",
+     "value": 3
+    },
+    {
+     "text": "CAR team total over 2.5",
+     "p": 0.71982,
+     "result": "WON",
+     "value": 4
+    },
+    {
+     "text": "C. McAvoy 1+ blocked shot",
+     "p": 0.80416,
+     "result": "WON",
+     "value": 1
+    },
+    {
+     "text": "W. Borgen 1+ blocked shot",
+     "p": 0.78668,
+     "result": "LOST",
+     "value": 0
+    },
+    {
+     "text": "S. Aho 1+ point",
+     "p": 0.67268,
+     "result": "WON",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "game_id": 2026020527,
+   "game": "BOS@CAR",
+   "date": "2026-12-13",
+   "source": "reports/slots/2026-12-13/slot-1800Z.json",
+   "size": 5,
+   "pick": "B",
+   "family": "5D High-tempo matchup",
+   "pJoint": 0.13332,
+   "pIndep": 0.12850212215543905,
+   "pLower": 0.11331309306170374,
+   "breakEven": 783,
+   "status": "LOST",
+   "legs": [
+    {
+     "text": "S. Aho 2+ SOG",
+     "p": 0.71222,
+     "result": "WON",
+     "value": 3
+    },
+    {
+     "text": "L. Stankoven 2+ SOG",
+     "p": 0.6875,
+     "result": "LOST",
+     "value": 1
+    },
+    {
+     "text": "A. Svechnikov 2+ SOG",
+     "p": 0.68928,
+     "result": "LOST",
+     "value": 1
+    },
+    {
+     "text": "J. Blake 2+ SOG",
+     "p": 0.66334,
+     "result": "WON",
+     "value": 3
+    },
+    {
+     "text": "J. Peterka 2+ SOG",
+     "p": 0.58362,
+     "result": "WON",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "game_id": 2026020527,
+   "game": "BOS@CAR",
+   "date": "2026-12-13",
+   "source": "reports/slots/2026-12-13/slot-1800Z.json",
+   "size": 5,
+   "pick": "C",
+   "family": "5F Game script",
+   "pJoint": 0.34818,
+   "pIndep": 0.30576934822982593,
+   "pLower": 0.322751997284063,
+   "breakEven": 210,
+   "status": "LOST",
+   "legs": [
+    {
+     "text": "CAR +1.5 puck line",
+     "p": 0.83434,
+     "result": "WON",
+     "value": 3
+    },
+    {
+     "text": "CAR team total over 2.5",
+     "p": 0.71982,
+     "result": "WON",
+     "value": 4
+    },
+    {
+     "text": "C. Clifton 1+ blocked shot",
+     "p": 0.80618,
+     "result": "WON",
+     "value": 3
+    },
+    {
+     "text": "C. McAvoy 1+ blocked shot",
+     "p": 0.80416,
+     "result": "WON",
+     "value": 1
+    },
+    {
+     "text": "W. Borgen 1+ blocked shot",
+     "p": 0.78668,
+     "result": "LOST",
+     "value": 0
+    }
+   ]
+  },
+  {
+   "game_id": 2026020527,
+   "game": "BOS@CAR",
+   "date": "2026-12-13",
+   "source": "reports/slots/2026-12-13/slot-1800Z.json",
+   "size": 8,
+   "pick": "A",
+   "family": "8A Shot-dominant game",
+   "pJoint": 0.06666382234358001,
+   "pIndep": 0.049460017109581075,
+   "pLower": 0.053342926179808556,
+   "breakEven": 1775,
+   "status": "LOST",
+   "legs": [
+    {
+     "text": "M. DiPietro 23+ saves",
+     "p": 0.8302007552322233,
+     "result": "WON",
+     "value": 32
+    },
+    {
+     "text": "S. Jarvis 2+ SOG",
+     "p": 0.74786,
+     "result": "WON",
+     "value": 3
+    },
+    {
+     "text": "S. Aho 2+ SOG",
+     "p": 0.71222,
+     "result": "WON",
+     "value": 3
+    },
+    {
+     "text": "A. Svechnikov 2+ SOG",
+     "p": 0.68928,
+     "result": "LOST",
+     "value": 1
+    },
+    {
+     "text": "L. Stankoven 2+ SOG",
+     "p": 0.6875,
+     "result": "LOST",
+     "value": 1
+    },
+    {
+     "text": "J. Blake 2+ SOG",
+     "p": 0.66334,
+     "result": "WON",
+     "value": 3
+    },
+    {
+     "text": "T. Hall 2+ SOG",
+     "p": 0.61906,
+     "result": "LOST",
+     "value": 0
+    },
+    {
+     "text": "S. Gostisbehere 2+ SOG",
+     "p": 0.58304,
+     "result": "LOST",
+     "value": 0
+    }
+   ]
+  },
+  {
+   "game_id": 2026020527,
+   "game": "BOS@CAR",
+   "date": "2026-12-13",
+   "source": "reports/slots/2026-12-13/slot-1800Z.json",
+   "size": 8,
+   "pick": "B",
+   "family": "8E Goaltender workload game",
+   "pJoint": 0.09091878746506815,
+   "pIndep": 0.07582851254609323,
+   "pLower": 0.0775978913012967,
+   "breakEven": 1189,
+   "status": "LOST",
+   "legs": [
+    {
+     "text": "W. Borgen 1+ blocked shot",
+     "p": 0.78668,
+     "result": "LOST",
+     "value": 0
+    },
+    {
+     "text": "F. Brunet 1+ blocked shot",
+     "p": 0.77226,
+     "result": "WON",
+     "value": 4
+    },
+    {
+     "text": "M. DiPietro 25+ saves",
+     "p": 0.7338339769163484,
+     "result": "WON",
+     "value": 32
+    },
+    {
+     "text": "H. Lindholm 1+ blocked shot",
+     "p": 0.73698,
+     "result": "VOID",
+     "value": null
+    },
+    {
+     "text": "A. Svechnikov 2+ SOG",
+     "p": 0.68928,
+     "result": "LOST",
+     "value": 1
+    },
+    {
+     "text": "L. Stankoven 2+ SOG",
+     "p": 0.6875,
+     "result": "LOST",
+     "value": 1
+    },
+    {
+     "text": "M. Lohrei 1+ blocked shot",
+     "p": 0.70536,
+     "result": "WON",
+     "value": 1
+    },
+    {
+     "text": "S. Walker 1+ blocked shot",
+     "p": 0.68552,
+     "result": "LOST",
+     "value": 0
+    }
+   ]
+  },
+  {
+   "game_id": 2026020527,
+   "game": "BOS@CAR",
+   "date": "2026-12-13",
+   "source": "reports/slots/2026-12-13/slot-1800Z.json",
+   "size": 8,
+   "pick": "C",
+   "family": "8E Goaltender workload game",
+   "pJoint": 0.06869040254282484,
+   "pIndep": 0.0562957196665981,
+   "pLower": 0.055369506379053385,
+   "breakEven": 1706,
+   "status": "LOST",
+   "legs": [
+    {
+     "text": "F. Brunet 1+ blocked shot",
+     "p": 0.77226,
+     "result": "WON",
+     "value": 4
+    },
+    {
+     "text": "M. DiPietro 25+ saves",
+     "p": 0.7338339769163484,
+     "result": "WON",
+     "value": 32
+    },
+    {
+     "text": "H. Lindholm 1+ blocked shot",
+     "p": 0.73698,
+     "result": "VOID",
+     "value": null
+    },
+    {
+     "text": "J. Blake 2+ SOG",
+     "p": 0.66334,
+     "result": "WON",
+     "value": 3
+    },
+    {
+     "text": "M. Lohrei 1+ blocked shot",
+     "p": 0.70536,
+     "result": "WON",
+     "value": 1
+    },
+    {
+     "text": "S. Walker 1+ blocked shot",
+     "p": 0.68552,
+     "result": "LOST",
+     "value": 0
+    },
+    {
+     "text": "T. Hall 2+ SOG",
+     "p": 0.61906,
+     "result": "LOST",
+     "value": 0
+    },
+    {
+     "text": "J. Slavin 1+ blocked shot",
+     "p": 0.6532,
      "result": "LOST",
      "value": 0
     }
