@@ -1,149 +1,82 @@
 # Parlay audit — slot-0200Z.json
-Audited 2026-12-11T10:52:16.431477+00:00 against official NHL data · model v20261106-224110
+Audited 2026-12-13T10:52:21.342454+00:00 against official NHL data · model v20261106-224110
 
-**Parlays:** 4 won · 14 lost · 0 pending · 0 void/reprice (of 18)
+**Parlays:** 1 won · 8 lost · 0 pending · 0 void/reprice (of 9)
 
 | Size | Settled | Won | Expected wins (model) | Hit rate | Mean model P | Brier joint | Brier indep |
 |---|---|---|---|---|---|---|---|
-| 3 | 6 | 3 | 2.91 | 50% | 48.4% | 0.299 | 0.298 |
-| 5 | 6 | 1 | 1.51 | 17% | 25.2% | 0.135 | 0.122 |
-| 8 | 6 | 0 | 0.39 | 0% | 6.6% | 0.005 | 0.003 |
+| 3 | 3 | 1 | 1.42 | 33% | 47.4% | 0.223 | 0.217 |
+| 5 | 3 | 0 | 0.69 | 0% | 23.0% | 0.062 | 0.052 |
+| 8 | 3 | 0 | 0.22 | 0% | 7.4% | 0.007 | 0.004 |
 
-**Settled legs:** 72/96 won vs 68.0 expected by the model.
+**Settled legs:** 28/48 won vs 34.2 expected by the model.
 
 _Small samples: a single night cannot validate or refute the model — compare against the 24,535-combination historical validation._
 
-## STL @ UTA — STL 1 @ UTA 3 · OFF (REG)
-**3-leg A · 3E Game script** — model 57.0% · break-even -119 → **LOST**
-- ✅ C. Parayko 1+ blocked shot (model 86%) — actual: 1
-- ❌ M. Weegar 1+ blocked shot (model 84%) — actual: 0
-- ✅ UTA +1.5 puck line (model 78%) — actual: 2
+## WSH @ COL — WSH 2 @ COL 0 · OFF (REG)
+**3-leg A · 3E Game script** — model 54.5% · break-even -107 → **LOST**
+- ✅ M. Roy 1+ blocked shot (model 84%) — actual: 2
+- ✅ M. Fehérváry 1+ blocked shot (model 83%) — actual: 1
+- ❌ COL +1.5 puck line (model 78%) — actual: -2
 
-**3-leg B · 3D Cross-team scenario** — model 58.1% · break-even -124 → **LOST**
-- ✅ C. Parayko 1+ blocked shot (model 86%) — actual: 1
-- ❌ M. Weegar 1+ blocked shot (model 84%) — actual: 0
-- ✅ B. Carlo 1+ blocked shot (model 81%) — actual: 1
+**3-leg B · 3D Cross-team scenario** — model 51.2% · break-even +112 → **WON**
+- ✅ M. Roy 1+ blocked shot (model 84%) — actual: 2
+- ✅ M. Fehérváry 1+ blocked shot (model 83%) — actual: 1
+- ✅ C. Makar 2+ SOG (model 73%) — actual: 2
 
-**3-leg C · 3B Team offensive scenario** — model 42.8% · break-even +150 → **LOST**
-- ✅ C. Keller 2+ SOG (model 76%) — actual: 3
-- ❌ D. Guenther 2+ SOG (model 74%) — actual: 1
-- ✅ C. Keller 1+ point (model 71%) — actual: 1
+**3-leg C · 3B Team offensive scenario** — model 36.5% · break-even +194 → **LOST**
+- ✅ C. Makar 2+ SOG (model 73%) — actual: 2
+- ✅ M. Necas 2+ SOG (model 71%) — actual: 2
+- ❌ M. Necas 1+ point (model 64%) — actual: 0
 
-**5-leg A · 5A Five-on-five offensive environment** — model 20.7% · break-even +443 → **LOST**
-- ✅ C. Keller 2+ SOG (model 76%) — actual: 3
-- ❌ D. Guenther 2+ SOG (model 74%) — actual: 1
-- ✅ C. Keller 1+ point (model 71%) — actual: 1
-- ✅ D. Guenther 1+ point (model 60%) — actual: 1
-- ✅ L. Cooley 1+ point (model 59%) — actual: 3
+**5-leg A · 5A Five-on-five offensive environment** — model 15.7% · break-even +632 → **LOST**
+- ✅ M. Necas 2+ SOG (model 71%) — actual: 2
+- ❌ M. Necas 1+ point (model 64%) — actual: 0
+- ✅ B. Nelson 2+ SOG (model 66%) — actual: 2
+- ❌ C. Makar 1+ point (model 59%) — actual: 0
+- ❌ B. Nelson 1+ point (model 55%) — actual: 0
 
-**5-leg B · 5F Game script** — model 38.0% · break-even +182 → **LOST**
-- ✅ C. Parayko 1+ blocked shot (model 86%) — actual: 1
-- ✅ UTA +1.5 puck line (model 78%) — actual: 2
-- ✅ UTA team total over 2.5 (model 66%) — actual: 3
-- ✅ C. Keller 1+ point (model 71%) — actual: 1
-- ❌ M. Weegar 1+ blocked shot (model 84%) — actual: 0
+**5-leg B · 5F Game script** — model 36.1% · break-even +198 → **LOST**
+- ✅ M. Roy 1+ blocked shot (model 84%) — actual: 2
+- ✅ M. Fehérváry 1+ blocked shot (model 83%) — actual: 1
+- ✅ R. Sandin 1+ blocked shot (model 81%) — actual: 1
+- ✅ T. Liljegren 1+ blocked shot (model 81%) — actual: 2
+- ❌ COL +1.5 puck line (model 78%) — actual: -2
 
-**5-leg C · 5D High-tempo matchup** — model 15.3% · break-even +649 → **LOST**
-- ✅ C. Keller 2+ SOG (model 76%) — actual: 3
-- ❌ D. Guenther 2+ SOG (model 74%) — actual: 1
-- ✅ D. Holloway 2+ SOG (model 65%) — actual: 3
-- ✅ L. Cooley 2+ SOG (model 64%) — actual: 3
-- ✅ J. Snuggerud 2+ SOG (model 63%) — actual: 2
+**5-leg C · 5A Five-on-five offensive environment** — model 17.3% · break-even +552 → **LOST**
+- ✅ C. Makar 2+ SOG (model 73%) — actual: 2
+- ✅ M. Necas 2+ SOG (model 71%) — actual: 2
+- ❌ M. Necas 1+ point (model 64%) — actual: 0
+- ❌ C. Makar 1+ point (model 59%) — actual: 0
+- ✅ N. Kadri 2+ SOG (model 66%) — actual: 3
 
-**8-leg A · 8G Game script** — model 10.5% · break-even +993 → **LOST**
-- ✅ B. Carlo 1+ blocked shot (model 81%) — actual: 1
-- ✅ UTA +1.5 puck line (model 78%) — actual: 2
-- ✅ UTA team total over 2.5 (model 66%) — actual: 3
-- ✅ A. Peeke 1+ blocked shot (model 75%) — actual: 3
-- ❌ J. Barron 1+ blocked shot (model 73%) — actual: 0
-- ✅ D. Guenther 1+ point (model 60%) — actual: 1
-- ✅ L. Cooley 1+ point (model 59%) — actual: 3
-- ❌ V. Trocheck 1+ point (model 59%) — actual: 0
+**8-leg A · 8G Game script** — model 11.8% · break-even +851 → **LOST**
+- ✅ R. Sandin 1+ blocked shot (model 81%) — actual: 1
+- ✅ T. Liljegren 1+ blocked shot (model 81%) — actual: 2
+- ❌ COL +1.5 puck line (model 78%) — actual: -2
+- ❌ COL team total over 2.5 (model 67%) — actual: 0
+- ✅ V. Desharnais 1+ blocked shot (model 78%) — actual: 3
+- ❌ C. Makar 1+ point (model 59%) — actual: 0
+- ❌ C. Makar 1+ blocked shot (model 70%) — actual: 0
+- ❌ S. Malinski 1+ blocked shot (model 70%) — actual: 0
 
-**8-leg B · 8D Multi-line production** — model 6.2% · break-even +1895 → **LOST**
-- ✅ B. Carlo 1+ blocked shot (model 81%) — actual: 1
-- ✅ A. Peeke 1+ blocked shot (model 75%) — actual: 3
-- ❌ J. Barron 1+ blocked shot (model 73%) — actual: 0
-- ❌ P. Broberg 1+ blocked shot (model 73%) — actual: 0
-- ✅ L. Cooley 2+ SOG (model 64%) — actual: 3
-- ✅ L. Cooley 1+ point (model 59%) — actual: 3
-- ✅ D. Guenther 1+ point (model 60%) — actual: 1
-- ✅ C. Keller 1+ assist (model 55%) — actual: 1
+**8-leg B · 8D Multi-line production** — model 7.8% · break-even +1454 → **LOST**
+- ✅ R. Sandin 1+ blocked shot (model 81%) — actual: 1
+- ✅ T. Liljegren 1+ blocked shot (model 81%) — actual: 2
+- ✅ V. Desharnais 1+ blocked shot (model 78%) — actual: 3
+- ❌ B. Kulak 1+ blocked shot (model 72%) — actual: 0
+- ❌ C. Makar 1+ blocked shot (model 70%) — actual: 0
+- ✅ D. Toews 1+ blocked shot (model 70%) — actual: 1
+- ❌ S. Malinski 1+ blocked shot (model 70%) — actual: 0
+- ❌ B. Burns 1+ blocked shot (model 63%) — actual: 0
 
-**8-leg C · 8D Multi-line production** — model 4.9% · break-even +2569 → **LOST**
-- ✅ A. Peeke 1+ blocked shot (model 75%) — actual: 3
-- ❌ J. Barron 1+ blocked shot (model 73%) — actual: 0
-- ❌ P. Broberg 1+ blocked shot (model 73%) — actual: 0
-- ✅ D. Simashev 1+ blocked shot (model 68%) — actual: 1
-- ❌ C. Fowler 1+ blocked shot (model 67%) — actual: 0
-- ❌ L. Mailloux 1+ blocked shot (model 66%) — actual: 0
-- ✅ D. Holloway 2+ SOG (model 65%) — actual: 3
-- ✅ L. Cooley 2+ SOG (model 64%) — actual: 3
-
-## NSH @ VAN — NSH 5 @ VAN 1 · OFF (REG)
-**3-leg A · 3E Game script** — model 48.8% · break-even +124 → **WON**
-- ✅ F. Hronek 1+ blocked shot (model 82%) — actual: 1
-- ✅ F. Forsberg 2+ SOG (model 77%) — actual: 2
-- ✅ NSH +1.5 puck line (model 76%) — actual: 4
-
-**3-leg B · 3D Cross-team scenario** — model 48.3% · break-even +127 → **WON**
-- ✅ F. Hronek 1+ blocked shot (model 82%) — actual: 1
-- ✅ F. Forsberg 2+ SOG (model 77%) — actual: 2
-- ✅ R. Josi 2+ SOG (model 76%) — actual: 3
-
-**3-leg C · 3A Shot-volume structure** — model 35.5% · break-even +204 → **WON**
-- ✅ R. Josi 2+ SOG (model 76%) — actual: 3
-- ✅ S. Stamkos 2+ SOG (model 69%) — actual: 5
-- ✅ J. Marchessault 2+ SOG (model 66%) — actual: 4
-
-**5-leg A · 5F Game script** — model 30.2% · break-even +286 → **WON**
-- ✅ F. Hronek 1+ blocked shot (model 82%) — actual: 1
-- ✅ NSH +1.5 puck line (model 76%) — actual: 4
-- ✅ VAN team total under 3.5 (model 69%) — actual: 1
-- ✅ F. Forsberg 2+ SOG (model 77%) — actual: 2
-- ✅ R. Josi 2+ SOG (model 76%) — actual: 3
-
-**5-leg B · 5F Game script** — model 25.6% · break-even +329 → **LOST**
-- ✅ NSH +1.5 puck line (model 76%) — actual: 4
-- ✅ NSH team total over 2.5 (model 61%) — actual: 5
-- ✅ R. O'Reilly 1+ point (model 61%) — actual: 3
-- ✅ R. Josi 1+ point (model 60%) — actual: 2
-- ❌ F. Forsberg 1+ point (model 61%) — actual: 0
-
-**5-leg C · 5E Balanced cross-team structure** — model 21.5% · break-even +423 → **LOST**
-- ❌ E. Pettersson 1+ blocked shot (model 75%) — actual: 0
-- ✅ J. Oleksiak 1+ blocked shot (model 75%) — actual: 2
-- ✅ K. Kudryavtsev 1+ blocked shot (model 73%) — actual: 2
-- ✅ B. Skjei 1+ blocked shot (model 71%) — actual: 1
-- ❌ R. Josi 1+ blocked shot (model 70%) — actual: 0
-
-**8-leg A · 8D Multi-line production** — model 7.1% · break-even +1628 → **LOST**
-- ❌ E. Pettersson 1+ blocked shot (model 75%) — actual: 0
-- ✅ J. Oleksiak 1+ blocked shot (model 75%) — actual: 2
-- ✅ K. Kudryavtsev 1+ blocked shot (model 73%) — actual: 2
-- ✅ B. Skjei 1+ blocked shot (model 71%) — actual: 1
-- ✅ S. Stamkos 2+ SOG (model 69%) — actual: 5
-- ❌ R. Josi 1+ blocked shot (model 70%) — actual: 0
-- ✅ T. Willander 1+ blocked shot (model 69%) — actual: 1
-- ✅ J. Marchessault 2+ SOG (model 66%) — actual: 4
-
-**8-leg B · 8D Multi-line production** — model 7.0% · break-even +1668 → **LOST**
-- ❌ E. Pettersson 1+ blocked shot (model 75%) — actual: 0
-- ✅ J. Oleksiak 1+ blocked shot (model 75%) — actual: 2
-- ✅ K. Kudryavtsev 1+ blocked shot (model 73%) — actual: 2
-- ✅ B. Skjei 1+ blocked shot (model 71%) — actual: 1
-- ✅ S. Stamkos 2+ SOG (model 69%) — actual: 5
-- ❌ R. Josi 1+ blocked shot (model 70%) — actual: 0
-- ✅ T. Willander 1+ blocked shot (model 69%) — actual: 1
-- ✅ L. Schenn 1+ blocked shot (model 66%) — actual: 2
-
-**8-leg C · 8F Cross-team high-event scenario** — model 3.8% · break-even +3716 → **LOST**
-- ✅ R. O'Reilly 1+ point (model 61%) — actual: 3
-- ❌ F. Forsberg 1+ point (model 61%) — actual: 0
-- ✅ R. Josi 1+ point (model 60%) — actual: 2
-- ✅ S. Stamkos 1+ point (model 56%) — actual: 3
-- ✅ J. Marchessault 2+ SOG (model 66%) — actual: 4
-- ❌ B. Boeser 2+ SOG (model 63%) — actual: 1
-- ❌ B. Boeser 1+ point (model 62%) — actual: 0
-- ✅ F. Hronek 2+ SOG (model 59%) — actual: 4
+**8-leg C · 8A Shot-dominant game** — model 2.6% · break-even +6757 → **LOST**
+- ✅ B. Nelson 2+ SOG (model 66%) — actual: 2
+- ✅ N. Kadri 2+ SOG (model 66%) — actual: 3
+- ✅ C. Hutson 2+ SOG (model 62%) — actual: 2
+- ✅ R. Leonard 2+ SOG (model 62%) — actual: 5
+- ❌ A. Tuch 2+ SOG (model 61%) — actual: 1
+- ✅ A. Lehkonen 2+ SOG (model 61%) — actual: 3
+- ❌ T. Hughes 2+ SOG (model 62%) — actual: 1
+- ❌ G. Landeskog 2+ SOG (model 56%) — actual: 1
 
