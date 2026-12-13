@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T23:04:30.618351+00:00",
+ "updated_at": "2026-12-13T00:03:27.188247+00:00",
  "nights": [
   "2026-11-07",
   "2026-11-08",
@@ -36,77 +36,77 @@
   "2026-12-12"
  ],
  "all": {
-  "n": 2011,
-  "won": 580,
-  "lost": 1431,
-  "win_pct": 0.28841372451516656,
-  "expected": 559.8339283768189,
-  "brier_joint": 0.17464708765603654,
-  "brier_indep": 0.17942462719041047,
-  "fair_pnl_2": 342.50067157126387
+  "n": 2026,
+  "won": 581,
+  "lost": 1445,
+  "win_pct": 0.2867719644619941,
+  "expected": 563.4298283768188,
+  "brier_joint": 0.1741858149713176,
+  "brier_indep": 0.17884773403317727,
+  "fair_pnl_2": 319.8568581241548
  },
  "by_size": {
   "3": {
-   "n": 667,
+   "n": 671,
    "won": 327,
-   "lost": 340,
-   "win_pct": 0.49025487256371814,
-   "expected": 327.2198327774545,
-   "brier_joint": 0.24704789781040884,
-   "brier_indep": 0.24876667939748456,
-   "fair_pnl_2": 5.791113198442385
+   "lost": 344,
+   "win_pct": 0.4873323397913562,
+   "expected": 329.00773277745446,
+   "brier_joint": 0.24679380485118138,
+   "brier_indep": 0.248458094158218,
+   "fair_pnl_2": -2.208886801557615
   },
   "5": {
-   "n": 670,
-   "won": 198,
-   "lost": 472,
-   "win_pct": 0.2955223880597015,
-   "expected": 176.18326,
-   "brier_joint": 0.2033777749367164,
-   "brier_indep": 0.21562674639140517,
-   "fair_pnl_2": 200.22237970600574
+   "n": 675,
+   "won": 199,
+   "lost": 476,
+   "win_pct": 0.2948148148148148,
+   "expected": 177.48686,
+   "brier_joint": 0.2030842153511111,
+   "brier_indep": 0.21508273407025147,
+   "fair_pnl_2": 197.57856625889673
   },
   "8": {
-   "n": 674,
+   "n": 680,
    "won": 55,
-   "lost": 619,
-   "win_pct": 0.08160237388724036,
-   "expected": 56.43083559936439,
-   "brier_joint": 0.07443803594828895,
-   "brier_indep": 0.07481547483613023,
-   "fair_pnl_2": 136.48717866681574
+   "lost": 625,
+   "win_pct": 0.08088235294117647,
+   "expected": 56.93523559936439,
+   "brier_joint": 0.07385290105109815,
+   "brier_indep": 0.07419012128475463,
+   "fair_pnl_2": 124.48717866681574
   }
  },
- "voids": 49,
+ "voids": 52,
  "legs": {
-  "n": 4873,
-  "won": 3443,
-  "expected": 3400.6685799803026
+  "n": 4914,
+  "won": 3470,
+  "expected": 3429.1863999803027
  },
  "bands": [
   {
    "band": "0\u201310%",
-   "n": 440,
-   "pred": 0.05948157010786693,
-   "actual": 0.07045454545454545
+   "n": 444,
+   "pred": 0.05952606046725552,
+   "actual": 0.06981981981981981
   },
   {
    "band": "10\u201325%",
-   "n": 521,
-   "pred": 0.15542903023397878,
-   "actual": 0.16314779270633398
+   "n": 525,
+   "pred": 0.15544061857505323,
+   "actual": 0.1619047619047619
   },
   {
    "band": "25\u201340%",
-   "n": 466,
-   "pred": 0.3278875371950671,
-   "actual": 0.36909871244635195
+   "n": 470,
+   "pred": 0.32777109007000266,
+   "actual": 0.3680851063829787
   },
   {
    "band": "40\u201360%",
-   "n": 566,
-   "pred": 0.5095605308207655,
-   "actual": 0.5035335689045937
+   "n": 569,
+   "pred": 0.5094285772312008,
+   "actual": 0.5008787346221442
   },
   {
    "band": "60\u2013100%",
@@ -98977,6 +98977,870 @@
      "p": 0.72112,
      "result": "LOST",
      "value": 0
+    }
+   ]
+  },
+  {
+   "game_id": 2026020516,
+   "game": "PIT@TBL",
+   "date": "2026-12-12",
+   "source": "reports/slots/2026-12-12/slot-2030Z.json",
+   "size": 3,
+   "pick": "A",
+   "family": "3E Game script",
+   "pJoint": 0.4602,
+   "pIndep": 0.4622991897619201,
+   "pLower": 0.41910454504853584,
+   "breakEven": 139,
+   "status": "VOID",
+   "legs": [
+    {
+     "text": "T. van Riemsdyk 1+ blocked shot",
+     "p": 0.7944,
+     "result": "VOID",
+     "value": null
+    },
+    {
+     "text": "S. Girard 1+ blocked shot",
+     "p": 0.77568,
+     "result": "WON",
+     "value": 2
+    },
+    {
+     "text": "PIT +1.5 puck line",
+     "p": 0.7552,
+     "result": "WON",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "game_id": 2026020516,
+   "game": "PIT@TBL",
+   "date": "2026-12-12",
+   "source": "reports/slots/2026-12-12/slot-2030Z.json",
+   "size": 3,
+   "pick": "B",
+   "family": "3D Cross-team scenario",
+   "pJoint": 0.45534,
+   "pIndep": 0.453135730019328,
+   "pLower": 0.42794972193476616,
+   "breakEven": 134,
+   "status": "LOST",
+   "legs": [
+    {
+     "text": "T. van Riemsdyk 1+ blocked shot",
+     "p": 0.7944,
+     "result": "VOID",
+     "value": null
+    },
+    {
+     "text": "E. Cernak 1+ blocked shot",
+     "p": 0.76796,
+     "result": "WON",
+     "value": 2
+    },
+    {
+     "text": "J. Guentzel 2+ SOG",
+     "p": 0.75126,
+     "result": "LOST",
+     "value": 0
+    }
+   ]
+  },
+  {
+   "game_id": 2026020516,
+   "game": "PIT@TBL",
+   "date": "2026-12-12",
+   "source": "reports/slots/2026-12-12/slot-2030Z.json",
+   "size": 3,
+   "pick": "C",
+   "family": "3B Team offensive scenario",
+   "pJoint": 0.3343,
+   "pIndep": 0.30904921364736004,
+   "pLower": 0.30858656811704965,
+   "breakEven": 224,
+   "status": "LOST",
+   "legs": [
+    {
+     "text": "J. Guentzel 2+ SOG",
+     "p": 0.75126,
+     "result": "LOST",
+     "value": 0
+    },
+    {
+     "text": "J. Guentzel 1+ point",
+     "p": 0.66992,
+     "result": "LOST",
+     "value": 0
+    },
+    {
+     "text": "J. Carlson 2+ SOG",
+     "p": 0.62828,
+     "result": "WON",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "game_id": 2026020516,
+   "game": "PIT@TBL",
+   "date": "2026-12-12",
+   "source": "reports/slots/2026-12-12/slot-2030Z.json",
+   "size": 5,
+   "pick": "A",
+   "family": "5F Game script",
+   "pJoint": 0.27188,
+   "pIndep": 0.23457028507253733,
+   "pLower": 0.2290776673702255,
+   "breakEven": 337,
+   "status": "WON",
+   "legs": [
+    {
+     "text": "PIT +1.5 puck line",
+     "p": 0.7552,
+     "result": "WON",
+     "value": 1
+    },
+    {
+     "text": "TBL team total under 3.5",
+     "p": 0.70492,
+     "result": "WON",
+     "value": 1
+    },
+    {
+     "text": "S. Girard 1+ blocked shot",
+     "p": 0.77568,
+     "result": "WON",
+     "value": 2
+    },
+    {
+     "text": "E. Cernak 1+ blocked shot",
+     "p": 0.76796,
+     "result": "WON",
+     "value": 2
+    },
+    {
+     "text": "K. Korczak 1+ blocked shot",
+     "p": 0.73864,
+     "result": "WON",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "game_id": 2026020516,
+   "game": "PIT@TBL",
+   "date": "2026-12-12",
+   "source": "reports/slots/2026-12-12/slot-2030Z.json",
+   "size": 5,
+   "pick": "B",
+   "family": "5F Game script",
+   "pJoint": 0.29068,
+   "pIndep": 0.2497836475385347,
+   "pLower": 0.24787766737022549,
+   "breakEven": 303,
+   "status": "VOID",
+   "legs": [
+    {
+     "text": "PIT +1.5 puck line",
+     "p": 0.7552,
+     "result": "WON",
+     "value": 1
+    },
+    {
+     "text": "TBL team total under 3.5",
+     "p": 0.70492,
+     "result": "WON",
+     "value": 1
+    },
+    {
+     "text": "T. van Riemsdyk 1+ blocked shot",
+     "p": 0.7944,
+     "result": "VOID",
+     "value": null
+    },
+    {
+     "text": "S. Girard 1+ blocked shot",
+     "p": 0.77568,
+     "result": "WON",
+     "value": 2
+    },
+    {
+     "text": "E. Cernak 1+ blocked shot",
+     "p": 0.76796,
+     "result": "WON",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "game_id": 2026020516,
+   "game": "PIT@TBL",
+   "date": "2026-12-12",
+   "source": "reports/slots/2026-12-12/slot-2030Z.json",
+   "size": 5,
+   "pick": "C",
+   "family": "5A Five-on-five offensive environment",
+   "pJoint": 0.14532,
+   "pIndep": 0.10270012688039824,
+   "pLower": 0.12531309306170374,
+   "breakEven": 698,
+   "status": "LOST",
+   "legs": [
+    {
+     "text": "J. Guentzel 2+ SOG",
+     "p": 0.75126,
+     "result": "LOST",
+     "value": 0
+    },
+    {
+     "text": "J. Guentzel 1+ point",
+     "p": 0.66992,
+     "result": "LOST",
+     "value": 0
+    },
+    {
+     "text": "B. Point 1+ point",
+     "p": 0.5452,
+     "result": "LOST",
+     "value": 0
+    },
+    {
+     "text": "B. Point 2+ SOG",
+     "p": 0.61286,
+     "result": "WON",
+     "value": 4
+    },
+    {
+     "text": "J. Carlson 2+ SOG",
+     "p": 0.62828,
+     "result": "WON",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "game_id": 2026020516,
+   "game": "PIT@TBL",
+   "date": "2026-12-12",
+   "source": "reports/slots/2026-12-12/slot-2030Z.json",
+   "size": 8,
+   "pick": "A",
+   "family": "8D Multi-line production",
+   "pJoint": 0.0777,
+   "pIndep": 0.076101615904858,
+   "pLower": 0.06437910383622855,
+   "breakEven": 1453,
+   "status": "LOST",
+   "legs": [
+    {
+     "text": "D. Carlile 1+ blocked shot",
+     "p": 0.74016,
+     "result": "WON",
+     "value": 2
+    },
+    {
+     "text": "K. Korczak 1+ blocked shot",
+     "p": 0.73864,
+     "result": "WON",
+     "value": 3
+    },
+    {
+     "text": "J. Carlson 1+ blocked shot",
+     "p": 0.73266,
+     "result": "LOST",
+     "value": 0
+    },
+    {
+     "text": "K. Letang 1+ blocked shot",
+     "p": 0.72596,
+     "result": "WON",
+     "value": 3
+    },
+    {
+     "text": "J. Moser 1+ blocked shot",
+     "p": 0.7302,
+     "result": "WON",
+     "value": 1
+    },
+    {
+     "text": "M. Crozier 1+ blocked shot",
+     "p": 0.71894,
+     "result": "WON",
+     "value": 1
+    },
+    {
+     "text": "R. McDonagh 1+ blocked shot",
+     "p": 0.7164,
+     "result": "WON",
+     "value": 2
+    },
+    {
+     "text": "C. D'Astous 1+ blocked shot",
+     "p": 0.69904,
+     "result": "LOST",
+     "value": 0
+    }
+   ]
+  },
+  {
+   "game_id": 2026020516,
+   "game": "PIT@TBL",
+   "date": "2026-12-12",
+   "source": "reports/slots/2026-12-12/slot-2030Z.json",
+   "size": 8,
+   "pick": "B",
+   "family": "8D Multi-line production",
+   "pJoint": 0.07528,
+   "pIndep": 0.07405090155745483,
+   "pLower": 0.061959103836228546,
+   "breakEven": 1514,
+   "status": "LOST",
+   "legs": [
+    {
+     "text": "D. Carlile 1+ blocked shot",
+     "p": 0.74016,
+     "result": "WON",
+     "value": 2
+    },
+    {
+     "text": "K. Korczak 1+ blocked shot",
+     "p": 0.73864,
+     "result": "WON",
+     "value": 3
+    },
+    {
+     "text": "J. Carlson 1+ blocked shot",
+     "p": 0.73266,
+     "result": "LOST",
+     "value": 0
+    },
+    {
+     "text": "K. Letang 1+ blocked shot",
+     "p": 0.72596,
+     "result": "WON",
+     "value": 3
+    },
+    {
+     "text": "J. Moser 1+ blocked shot",
+     "p": 0.7302,
+     "result": "WON",
+     "value": 1
+    },
+    {
+     "text": "M. Crozier 1+ blocked shot",
+     "p": 0.71894,
+     "result": "WON",
+     "value": 1
+    },
+    {
+     "text": "R. McDonagh 1+ blocked shot",
+     "p": 0.7164,
+     "result": "WON",
+     "value": 2
+    },
+    {
+     "text": "R. Rakell 2+ SOG",
+     "p": 0.67978,
+     "result": "LOST",
+     "value": 0
+    }
+   ]
+  },
+  {
+   "game_id": 2026020516,
+   "game": "PIT@TBL",
+   "date": "2026-12-12",
+   "source": "reports/slots/2026-12-12/slot-2030Z.json",
+   "size": 8,
+   "pick": "C",
+   "family": "8D Multi-line production",
+   "pJoint": 0.07146,
+   "pIndep": 0.06916676502840165,
+   "pLower": 0.05813910383622854,
+   "breakEven": 1620,
+   "status": "LOST",
+   "legs": [
+    {
+     "text": "D. Carlile 1+ blocked shot",
+     "p": 0.74016,
+     "result": "WON",
+     "value": 2
+    },
+    {
+     "text": "J. Carlson 1+ blocked shot",
+     "p": 0.73266,
+     "result": "LOST",
+     "value": 0
+    },
+    {
+     "text": "J. Moser 1+ blocked shot",
+     "p": 0.7302,
+     "result": "WON",
+     "value": 1
+    },
+    {
+     "text": "K. Letang 1+ blocked shot",
+     "p": 0.72596,
+     "result": "WON",
+     "value": 3
+    },
+    {
+     "text": "M. Crozier 1+ blocked shot",
+     "p": 0.71894,
+     "result": "WON",
+     "value": 1
+    },
+    {
+     "text": "R. McDonagh 1+ blocked shot",
+     "p": 0.7164,
+     "result": "WON",
+     "value": 2
+    },
+    {
+     "text": "C. D'Astous 1+ blocked shot",
+     "p": 0.69904,
+     "result": "LOST",
+     "value": 0
+    },
+    {
+     "text": "R. Rakell 2+ SOG",
+     "p": 0.67978,
+     "result": "LOST",
+     "value": 0
+    }
+   ]
+  },
+  {
+   "game_id": 2026020517,
+   "game": "WPG@MIN",
+   "date": "2026-12-12",
+   "source": "reports/slots/2026-12-12/slot-2030Z.json",
+   "size": 3,
+   "pick": "A",
+   "family": "3E Game script",
+   "pJoint": 0.48604,
+   "pIndep": 0.47625412209631995,
+   "pLower": 0.44494454504853587,
+   "breakEven": 125,
+   "status": "LOST",
+   "legs": [
+    {
+     "text": "M. Ferraro 1+ blocked shot",
+     "p": 0.79324,
+     "result": "LOST",
+     "value": 0
+    },
+    {
+     "text": "M. Boldy 2+ SOG",
+     "p": 0.78724,
+     "result": "WON",
+     "value": 3
+    },
+    {
+     "text": "MIN +1.5 puck line",
+     "p": 0.75268,
+     "result": "WON",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "game_id": 2026020517,
+   "game": "WPG@MIN",
+   "date": "2026-12-12",
+   "source": "reports/slots/2026-12-12/slot-2030Z.json",
+   "size": 3,
+   "pick": "B",
+   "family": "3D Cross-team scenario",
+   "pJoint": 0.51222,
+   "pIndep": 0.51023977398096,
+   "pLower": 0.47112454504853585,
+   "breakEven": 112,
+   "status": "LOST",
+   "legs": [
+    {
+     "text": "K. Connor 2+ SOG",
+     "p": 0.80566,
+     "result": "WON",
+     "value": 5
+    },
+    {
+     "text": "M. Ferraro 1+ blocked shot",
+     "p": 0.79324,
+     "result": "LOST",
+     "value": 0
+    },
+    {
+     "text": "M. Boldy 2+ SOG",
+     "p": 0.78724,
+     "result": "WON",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "game_id": 2026020517,
+   "game": "WPG@MIN",
+   "date": "2026-12-12",
+   "source": "reports/slots/2026-12-12/slot-2030Z.json",
+   "size": 3,
+   "pick": "C",
+   "family": "3A Shot-volume structure",
+   "pJoint": 0.42826,
+   "pIndep": 0.42541772149773605,
+   "pLower": 0.4008697219347661,
+   "breakEven": 149,
+   "status": "VOID",
+   "legs": [
+    {
+     "text": "K. Connor 2+ SOG",
+     "p": 0.80566,
+     "result": "WON",
+     "value": 5
+    },
+    {
+     "text": "K. Kaprizov 2+ SOG",
+     "p": 0.73268,
+     "result": "VOID",
+     "value": null
+    },
+    {
+     "text": "J. Eriksson Ek 2+ SOG",
+     "p": 0.72248,
+     "result": "WON",
+     "value": 6
+    }
+   ]
+  },
+  {
+   "game_id": 2026020517,
+   "game": "WPG@MIN",
+   "date": "2026-12-12",
+   "source": "reports/slots/2026-12-12/slot-2030Z.json",
+   "size": 5,
+   "pick": "A",
+   "family": "5F Game script",
+   "pJoint": 0.31506,
+   "pIndep": 0.17961767074031165,
+   "pLower": 0.2722576673702255,
+   "breakEven": 267,
+   "status": "LOST",
+   "legs": [
+    {
+     "text": "MIN +1.5 puck line",
+     "p": 0.75268,
+     "result": "WON",
+     "value": 2
+    },
+    {
+     "text": "MIN team total over 2.5",
+     "p": 0.6557,
+     "result": "WON",
+     "value": 3
+    },
+    {
+     "text": "K. Kaprizov 1+ point",
+     "p": 0.68734,
+     "result": "VOID",
+     "value": null
+    },
+    {
+     "text": "M. Boldy 1+ point",
+     "p": 0.67188,
+     "result": "LOST",
+     "value": 0
+    },
+    {
+     "text": "D. Samberg 1+ blocked shot",
+     "p": 0.7974,
+     "result": "WON",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "game_id": 2026020517,
+   "game": "WPG@MIN",
+   "date": "2026-12-12",
+   "source": "reports/slots/2026-12-12/slot-2030Z.json",
+   "size": 5,
+   "pick": "B",
+   "family": "5F Game script",
+   "pJoint": 0.33558,
+   "pIndep": 0.17936297776784924,
+   "pLower": 0.310151997284063,
+   "breakEven": 222,
+   "status": "LOST",
+   "legs": [
+    {
+     "text": "MIN +1.5 puck line",
+     "p": 0.75268,
+     "result": "WON",
+     "value": 2
+    },
+    {
+     "text": "MIN team total over 2.5",
+     "p": 0.6557,
+     "result": "WON",
+     "value": 3
+    },
+    {
+     "text": "M. Boldy 1+ point",
+     "p": 0.67188,
+     "result": "LOST",
+     "value": 0
+    },
+    {
+     "text": "M. Boldy 2+ SOG",
+     "p": 0.78724,
+     "result": "WON",
+     "value": 3
+    },
+    {
+     "text": "K. Kaprizov 1+ point",
+     "p": 0.68734,
+     "result": "VOID",
+     "value": null
+    }
+   ]
+  },
+  {
+   "game_id": 2026020517,
+   "game": "WPG@MIN",
+   "date": "2026-12-12",
+   "source": "reports/slots/2026-12-12/slot-2030Z.json",
+   "size": 5,
+   "pick": "C",
+   "family": "5B Top-6 usage cluster",
+   "pJoint": 0.23576,
+   "pIndep": 0.22374508974982427,
+   "pLower": 0.2124720977281403,
+   "breakEven": 371,
+   "status": "LOST",
+   "legs": [
+    {
+     "text": "K. Connor 2+ SOG",
+     "p": 0.80566,
+     "result": "WON",
+     "value": 5
+    },
+    {
+     "text": "D. Samberg 1+ blocked shot",
+     "p": 0.7974,
+     "result": "WON",
+     "value": 2
+    },
+    {
+     "text": "N. Pionk 1+ blocked shot",
+     "p": 0.75028,
+     "result": "LOST",
+     "value": 0
+    },
+    {
+     "text": "J. Morrissey 1+ blocked shot",
+     "p": 0.73518,
+     "result": "WON",
+     "value": 3
+    },
+    {
+     "text": "K. Connor 1+ point",
+     "p": 0.63646,
+     "result": "WON",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "game_id": 2026020517,
+   "game": "WPG@MIN",
+   "date": "2026-12-12",
+   "source": "reports/slots/2026-12-12/slot-2030Z.json",
+   "size": 8,
+   "pick": "A",
+   "family": "8G Game script",
+   "pJoint": 0.13724,
+   "pIndep": 0.06433718473288837,
+   "pLower": 0.09328957590262268,
+   "breakEven": 972,
+   "status": "LOST",
+   "legs": [
+    {
+     "text": "D. Samberg 1+ blocked shot",
+     "p": 0.7974,
+     "result": "WON",
+     "value": 2
+    },
+    {
+     "text": "M. Ferraro 1+ blocked shot",
+     "p": 0.79324,
+     "result": "LOST",
+     "value": 0
+    },
+    {
+     "text": "B. Faber 1+ blocked shot",
+     "p": 0.77898,
+     "result": "LOST",
+     "value": 0
+    },
+    {
+     "text": "K. Kaprizov 2+ SOG",
+     "p": 0.73268,
+     "result": "VOID",
+     "value": null
+    },
+    {
+     "text": "K. Kaprizov 1+ point",
+     "p": 0.68734,
+     "result": "VOID",
+     "value": null
+    },
+    {
+     "text": "MIN team total over 2.5",
+     "p": 0.6557,
+     "result": "WON",
+     "value": 3
+    },
+    {
+     "text": "M. Boldy 1+ point",
+     "p": 0.67188,
+     "result": "LOST",
+     "value": 0
+    },
+    {
+     "text": "Game total over 5.5",
+     "p": 0.58706,
+     "result": "LOST",
+     "value": 4
+    }
+   ]
+  },
+  {
+   "game_id": 2026020517,
+   "game": "WPG@MIN",
+   "date": "2026-12-12",
+   "source": "reports/slots/2026-12-12/slot-2030Z.json",
+   "size": 8,
+   "pick": "B",
+   "family": "8A Shot-dominant game",
+   "pJoint": 0.03324,
+   "pIndep": 0.029033362044375732,
+   "pLower": 0.021643157190886178,
+   "breakEven": 4520,
+   "status": "LOST",
+   "legs": [
+    {
+     "text": "K. Kaprizov 2+ SOG",
+     "p": 0.73268,
+     "result": "VOID",
+     "value": null
+    },
+    {
+     "text": "J. Eriksson Ek 2+ SOG",
+     "p": 0.72248,
+     "result": "WON",
+     "value": 6
+    },
+    {
+     "text": "Q. Hughes 2+ SOG",
+     "p": 0.69082,
+     "result": "WON",
+     "value": 2
+    },
+    {
+     "text": "C. Perfetti 2+ SOG",
+     "p": 0.62082,
+     "result": "LOST",
+     "value": 1
+    },
+    {
+     "text": "M. Scheifele 2+ SOG",
+     "p": 0.61208,
+     "result": "WON",
+     "value": 3
+    },
+    {
+     "text": "K. Connor 3+ SOG",
+     "p": 0.60518,
+     "result": "WON",
+     "value": 5
+    },
+    {
+     "text": "B. Coleman 2+ SOG",
+     "p": 0.59752,
+     "result": "WON",
+     "value": 2
+    },
+    {
+     "text": "B. Faber 2+ SOG",
+     "p": 0.58204,
+     "result": "WON",
+     "value": 6
+    }
+   ]
+  },
+  {
+   "game_id": 2026020517,
+   "game": "WPG@MIN",
+   "date": "2026-12-12",
+   "source": "reports/slots/2026-12-12/slot-2030Z.json",
+   "size": 8,
+   "pick": "C",
+   "family": "8G Game script",
+   "pJoint": 0.10948,
+   "pIndep": 0.05109981684039506,
+   "pLower": 0.09615910383622854,
+   "breakEven": 940,
+   "status": "LOST",
+   "legs": [
+    {
+     "text": "WPG +1.5 puck line",
+     "p": 0.65678,
+     "result": "LOST",
+     "value": -2
+    },
+    {
+     "text": "WPG team total over 2.5",
+     "p": 0.5773,
+     "result": "LOST",
+     "value": 1
+    },
+    {
+     "text": "K. Connor 1+ point",
+     "p": 0.63646,
+     "result": "WON",
+     "value": 1
+    },
+    {
+     "text": "M. Scheifele 1+ point",
+     "p": 0.63412,
+     "result": "WON",
+     "value": 1
+    },
+    {
+     "text": "B. Faber 1+ blocked shot",
+     "p": 0.77898,
+     "result": "LOST",
+     "value": 0
+    },
+    {
+     "text": "J. Spurgeon 1+ blocked shot",
+     "p": 0.77386,
+     "result": "WON",
+     "value": 1
+    },
+    {
+     "text": "N. Pionk 1+ blocked shot",
+     "p": 0.75028,
+     "result": "LOST",
+     "value": 0
+    },
+    {
+     "text": "J. Morrissey 1+ blocked shot",
+     "p": 0.73518,
+     "result": "WON",
+     "value": 3
     }
    ]
   }
