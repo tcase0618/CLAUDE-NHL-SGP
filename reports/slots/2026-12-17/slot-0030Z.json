@@ -1,0 +1,652 @@
+{
+ "generated_at": "2026-12-16T23:32:18.397Z",
+ "model_version": "v20261106-224110",
+ "data_through": "2026-12-16 02:30:00+00:00",
+ "sims": 50000,
+ "games": [
+  {
+   "game_id": 2026020547,
+   "start_utc": "2026-12-17 00:30:00+00:00",
+   "away": "NYR",
+   "home": "PHI",
+   "sizes": {
+    "3": {
+     "evaluated": 12714,
+     "verified": 120,
+     "finalists": 120,
+     "exposureCap": 2,
+     "picks": [
+      {
+       "family": "3E Game script",
+       "legs": [
+        {
+         "text": "M. Pettersson 1+ blocked shot",
+         "p": 0.80604,
+         "player_id": 8477969,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "T. Sanheim 1+ blocked shot",
+         "p": 0.79906,
+         "player_id": 8477948,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "PHI +1.5 puck line",
+         "p": 0.7618,
+         "player_id": "TEAM:PHI",
+         "stat": "PL",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        }
+       ],
+       "pJoint": 0.47806,
+       "pLower": 0.4369645450485358,
+       "verified": true,
+       "pIndep": 0.476666709286752,
+       "lift": 1.0029229872489582,
+       "breakEven": 129,
+       "mcHits": 23903,
+       "scenario": {
+        "n": 23903,
+        "shots": 52.15286784085679,
+        "goals": 6.093377400326319,
+        "ppg": 1.3231393548926913,
+        "margin": 1.4928670041417396,
+        "pace": 1.000588466631081
+       }
+      },
+      {
+       "family": "3D Cross-team scenario",
+       "legs": [
+        {
+         "text": "M. Pettersson 1+ blocked shot",
+         "p": 0.80604,
+         "player_id": 8477969,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "T. Sanheim 1+ blocked shot",
+         "p": 0.79906,
+         "player_id": 8477948,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "C. York 1+ blocked shot",
+         "p": 0.75442,
+         "player_id": 8481546,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        }
+       ],
+       "pJoint": 0.47802,
+       "pLower": 0.43692454504853584,
+       "verified": true,
+       "pIndep": 0.47782812310329603,
+       "lift": 1.0004015604930447,
+       "breakEven": 129,
+       "mcHits": 23901,
+       "scenario": {
+        "n": 23901,
+        "shots": 52.32023764696038,
+        "goals": 6.1815405213171,
+        "ppg": 1.3579766536964981,
+        "margin": 0.44228274967574577,
+        "pace": 1.0010575325233377
+       }
+      },
+      {
+       "family": "3C Goalie workload structure",
+       "legs": [
+        {
+         "text": "T. Konecny 2+ SOG",
+         "p": 0.6823,
+         "player_id": 8478439,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "D. Garand 23+ saves",
+         "p": 0.6453887374259659,
+         "player_id": 8482193,
+         "stat": "SV",
+         "line": 22.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "O. Tippett 2+ SOG",
+         "p": 0.64842,
+         "player_id": 8480015,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        }
+       ],
+       "pJoint": 0.3422732178891548,
+       "pLower": 0.3165597860062045,
+       "verified": true,
+       "pIndep": 0.28642426791301134,
+       "lift": 1.194986794879773,
+       "breakEven": 216,
+       "mcHits": 14587,
+       "scenario": {
+        "n": 14587,
+        "shots": 56.58606978816755,
+        "goals": 6.4571193528484265,
+        "ppg": 1.4319599643518202,
+        "margin": 0.7098101048879139,
+        "pace": 1.0111693819734389
+       }
+      }
+     ]
+    },
+    "5": {
+     "evaluated": 15654,
+     "verified": 110,
+     "finalists": 110,
+     "exposureCap": 2,
+     "picks": [
+      {
+       "family": "5A Five-on-five offensive environment",
+       "legs": [
+        {
+         "text": "T. Konecny 2+ SOG",
+         "p": 0.6823,
+         "player_id": 8478439,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "O. Tippett 2+ SOG",
+         "p": 0.64842,
+         "player_id": 8480015,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "M. Michkov 2+ SOG",
+         "p": 0.63316,
+         "player_id": 8484387,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "M. Michkov 1+ point",
+         "p": 0.56964,
+         "player_id": 8484387,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "T. Konecny 1+ point",
+         "p": 0.5299,
+         "player_id": 8478439,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        }
+       ],
+       "pJoint": 0.12594,
+       "pLower": 0.10593309306170375,
+       "verified": true,
+       "pIndep": 0.08766050553094541,
+       "lift": 1.4366789152903228,
+       "breakEven": 844,
+       "mcHits": 6297,
+       "scenario": {
+        "n": 6297,
+        "shots": 56.337303477846596,
+        "goals": 7.557408289661744,
+        "ppg": 1.7613149118627918,
+        "margin": 1.8070509766555503,
+        "pace": 1.0102817243444593
+       }
+      },
+      {
+       "family": "5A Five-on-five offensive environment",
+       "legs": [
+        {
+         "text": "M. Zibanejad 1+ point",
+         "p": 0.57596,
+         "player_id": 8476459,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "J. Miller 1+ point",
+         "p": 0.5696,
+         "player_id": 8476468,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "A. Fox 1+ point",
+         "p": 0.53452,
+         "player_id": 8479323,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "A. Lafrenière 1+ point",
+         "p": 0.5093,
+         "player_id": 8482109,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "A. Lafrenière 2+ SOG",
+         "p": 0.5846,
+         "player_id": 8482109,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        }
+       ],
+       "pJoint": 0.10968,
+       "pLower": 0.08940881012198232,
+       "verified": true,
+       "pIndep": 0.052415862547867224,
+       "lift": 2.092496329710076,
+       "breakEven": 1018,
+       "mcHits": 5484,
+       "scenario": {
+        "n": 5484,
+        "shots": 55.37490882567469,
+        "goals": 8.061998541210794,
+        "ppg": 2.071115973741794,
+        "margin": -1.4821298322392413,
+        "pace": 1.008750709726113
+       }
+      },
+      {
+       "family": "5A Five-on-five offensive environment",
+       "legs": [
+        {
+         "text": "M. Zibanejad 1+ point",
+         "p": 0.57596,
+         "player_id": 8476459,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "J. Miller 1+ point",
+         "p": 0.5696,
+         "player_id": 8476468,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "A. Fox 1+ point",
+         "p": 0.53452,
+         "player_id": 8479323,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "A. Lafrenière 1+ point",
+         "p": 0.5093,
+         "player_id": 8482109,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "M. Zibanejad 2+ SOG",
+         "p": 0.56536,
+         "player_id": 8476459,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        }
+       ],
+       "pJoint": 0.10448,
+       "pLower": 0.08420881012198232,
+       "verified": true,
+       "pIndep": 0.050444469487438595,
+       "lift": 2.0711883990774655,
+       "breakEven": 1088,
+       "mcHits": 5224,
+       "scenario": {
+        "n": 5224,
+        "shots": 55.47549770290965,
+        "goals": 8.082695252679938,
+        "ppg": 2.062978560490046,
+        "margin": -1.484303215926493,
+        "pace": 1.0079521250099537
+       }
+      }
+     ]
+    },
+    "8": {
+     "evaluated": 11827,
+     "verified": 120,
+     "finalists": 120,
+     "exposureCap": 3,
+     "picks": [
+      {
+       "family": "8G Game script",
+       "legs": [
+        {
+         "text": "M. Pettersson 1+ blocked shot",
+         "p": 0.80604,
+         "player_id": 8477969,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "T. Sanheim 1+ blocked shot",
+         "p": 0.79906,
+         "player_id": 8477948,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "PHI +1.5 puck line",
+         "p": 0.7618,
+         "player_id": "TEAM:PHI",
+         "stat": "PL",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "PHI team total over 2.5",
+         "p": 0.66234,
+         "player_id": "TEAM:PHI",
+         "stat": "TT",
+         "line": 2.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "C. York 1+ blocked shot",
+         "p": 0.75442,
+         "player_id": 8481546,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "A. Fox 1+ blocked shot",
+         "p": 0.73972,
+         "player_id": 8479323,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "V. Gavrikov 1+ blocked shot",
+         "p": 0.73592,
+         "player_id": 8478882,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "S. Durzi 1+ blocked shot",
+         "p": 0.73156,
+         "player_id": 8480434,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        }
+       ],
+       "pJoint": 0.11806,
+       "pLower": 0.10473910383622854,
+       "verified": true,
+       "pIndep": 0.0965102532957927,
+       "lift": 1.2232897124221593,
+       "breakEven": 855,
+       "mcHits": 5903,
+       "scenario": {
+        "n": 5903,
+        "shots": 53.720989327460615,
+        "goals": 6.892088768422836,
+        "ppg": 1.5088937828222937,
+        "margin": 1.8770116889717092,
+        "pace": 1.0046099900856031
+       }
+      },
+      {
+       "family": "8A Shot-dominant game",
+       "legs": [
+        {
+         "text": "T. Konecny 2+ SOG",
+         "p": 0.6823,
+         "player_id": 8478439,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "D. Garand 23+ saves",
+         "p": 0.6453887374259659,
+         "player_id": 8482193,
+         "stat": "SV",
+         "line": 22.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "O. Tippett 2+ SOG",
+         "p": 0.64842,
+         "player_id": 8480015,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "M. Michkov 2+ SOG",
+         "p": 0.63316,
+         "player_id": 8484387,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "T. Foerster 2+ SOG",
+         "p": 0.61804,
+         "player_id": 8482159,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "T. Zegras 2+ SOG",
+         "p": 0.55602,
+         "player_id": 8481533,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "A. Lafrenière 2+ SOG",
+         "p": 0.5846,
+         "player_id": 8482109,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "C. Dvorak 2+ SOG",
+         "p": 0.55376,
+         "player_id": 8477989,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        }
+       ],
+       "pJoint": 0.03306114787179126,
+       "pLower": 0.021464305062677443,
+       "verified": true,
+       "pIndep": 0.0202019312703105,
+       "lift": 1.6365340238722197,
+       "breakEven": 4559,
+       "mcHits": 1409,
+       "scenario": {
+        "n": 1409,
+        "shots": 61.143364088005676,
+        "goals": 7.11568488289567,
+        "ppg": 1.652235628105039,
+        "margin": 0.9964513839602555,
+        "pace": 1.0220071558752661
+       }
+      },
+      {
+       "family": "8G Game script",
+       "legs": [
+        {
+         "text": "PHI +1.5 puck line",
+         "p": 0.7618,
+         "player_id": "TEAM:PHI",
+         "stat": "PL",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "PHI team total over 2.5",
+         "p": 0.66234,
+         "player_id": "TEAM:PHI",
+         "stat": "TT",
+         "line": 2.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "C. York 1+ blocked shot",
+         "p": 0.75442,
+         "player_id": 8481546,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "A. Fox 1+ blocked shot",
+         "p": 0.73972,
+         "player_id": 8479323,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "V. Gavrikov 1+ blocked shot",
+         "p": 0.73592,
+         "player_id": 8478882,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "S. Durzi 1+ blocked shot",
+         "p": 0.73156,
+         "player_id": 8480434,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "R. Ristolainen 1+ blocked shot",
+         "p": 0.72786,
+         "player_id": 8477499,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "M. Michkov 1+ point",
+         "p": 0.56964,
+         "player_id": 8484387,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        }
+       ],
+       "pJoint": 0.09996,
+       "pLower": 0.08663910383622854,
+       "verified": true,
+       "pIndep": 0.06615510645711291,
+       "lift": 1.5109944697134174,
+       "breakEven": 1054,
+       "mcHits": 4998,
+       "scenario": {
+        "n": 4998,
+        "shots": 54.088235294117645,
+        "goals": 7.177470988395358,
+        "ppg": 1.6162464985994398,
+        "margin": 2.0778311324529812,
+        "pace": 1.0061592439524218
+       }
+      }
+     ]
+    }
+   }
+  }
+ ]
+}
