@@ -20,7 +20,7 @@ def gaps(src):
                 out[cur] = (t, p, mk)
     cache[md] = out
     return out
-rows = [r for r in L["parlays"] if r["status"] in ("WON", "LOST")]
+rows = [r for r in L["parlays"] if r["status"] in ("WON", "LOST") and (not os.environ.get("BT_DATE") or r["date"] == os.environ["BT_DATE"])]
 B = collections.defaultdict(lambda: [0, 0, 0.0, 0.0, set()])  # n, won, exp, var, games
 for r in rows:
     a, h = r["game"].split("@")
