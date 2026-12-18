@@ -1,0 +1,652 @@
+{
+ "generated_at": "2026-12-18T00:01:45.766Z",
+ "model_version": "v20261106-224110",
+ "data_through": "2026-12-17 03:00:00+00:00",
+ "sims": 50000,
+ "games": [
+  {
+   "game_id": 2026020557,
+   "start_utc": "2026-12-18 01:00:00+00:00",
+   "away": "DAL",
+   "home": "EDM",
+   "sizes": {
+    "3": {
+     "evaluated": 11762,
+     "verified": 96,
+     "finalists": 96,
+     "exposureCap": 2,
+     "picks": [
+      {
+       "family": "3E Game script",
+       "legs": [
+        {
+         "text": "C. Murphy 1+ blocked shot",
+         "p": 0.83968,
+         "player_id": 8476473,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "E. Lindell 1+ blocked shot",
+         "p": 0.8184,
+         "player_id": 8476902,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "EDM +1.5 puck line",
+         "p": 0.72756,
+         "player_id": "TEAM:EDM",
+         "stat": "PL",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        }
+       ],
+       "pJoint": 0.50622,
+       "pLower": 0.46512454504853584,
+       "verified": true,
+       "pIndep": 0.505172892676,
+       "lift": 1.0020727702122996,
+       "breakEven": 115,
+       "mcHits": 25311,
+       "scenario": {
+        "n": 25311,
+        "shots": 51.815416222195886,
+        "goals": 5.922523803879736,
+        "ppg": 1.2827624353048082,
+        "margin": 1.3084824779740034,
+        "pace": 0.9998088645862528
+       }
+      },
+      {
+       "family": "3D Cross-team scenario",
+       "legs": [
+        {
+         "text": "C. Murphy 1+ blocked shot",
+         "p": 0.83968,
+         "player_id": 8476473,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "E. Lindell 1+ blocked shot",
+         "p": 0.8184,
+         "player_id": 8476902,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "T. Harley 1+ blocked shot",
+         "p": 0.80932,
+         "player_id": 8481581,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        }
+       ],
+       "pJoint": 0.55936,
+       "pLower": 0.5320936098849942,
+       "verified": true,
+       "pIndep": 0.560146775681728,
+       "lift": 0.9985954115673156,
+       "breakEven": -114,
+       "mcHits": 27968,
+       "scenario": {
+        "n": 27968,
+        "shots": 52.18943077803203,
+        "goals": 6.06024742562929,
+        "ppg": 1.3484339244851258,
+        "margin": 0.1676558924485126,
+        "pace": 1.0009187152566605
+       }
+      },
+      {
+       "family": "3A Shot-volume structure",
+       "legs": [
+        {
+         "text": "L. Draisaitl 2+ SOG",
+         "p": 0.7992,
+         "player_id": 8477934,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "J. Robertson 2+ SOG",
+         "p": 0.78622,
+         "player_id": 8480027,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "C. McDavid 2+ SOG",
+         "p": 0.76258,
+         "player_id": 8478402,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        }
+       ],
+       "pJoint": 0.48068,
+       "pLower": 0.43958454504853584,
+       "verified": true,
+       "pIndep": 0.47919182772499197,
+       "lift": 1.0031055877602781,
+       "breakEven": 127,
+       "mcHits": 24034,
+       "scenario": {
+        "n": 24034,
+        "shots": 54.261046850295415,
+        "goals": 6.300074893900308,
+        "ppg": 1.4301406341016893,
+        "margin": 0.24107514354664225,
+        "pace": 1.0062281699082196
+       }
+      }
+     ]
+    },
+    "5": {
+     "evaluated": 17431,
+     "verified": 111,
+     "finalists": 111,
+     "exposureCap": 3,
+     "picks": [
+      {
+       "family": "5A Five-on-five offensive environment",
+       "legs": [
+        {
+         "text": "L. Draisaitl 2+ SOG",
+         "p": 0.7992,
+         "player_id": 8477934,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "L. Draisaitl 1+ point",
+         "p": 0.73558,
+         "player_id": 8477934,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "C. McDavid 1+ point",
+         "p": 0.71768,
+         "player_id": 8478402,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "C. McDavid 2+ SOG",
+         "p": 0.76258,
+         "player_id": 8478402,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "E. Bouchard 1+ point",
+         "p": 0.6386,
+         "player_id": 8480803,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        }
+       ],
+       "pJoint": 0.28388,
+       "pLower": 0.2410776673702255,
+       "verified": true,
+       "pIndep": 0.20694973371469286,
+       "lift": 1.3717340675169245,
+       "breakEven": 315,
+       "mcHits": 14194,
+       "scenario": {
+        "n": 14194,
+        "shots": 54.74242637734254,
+        "goals": 7.314639988727631,
+        "ppg": 1.7105819360293082,
+        "margin": 1.4170776384387769,
+        "pace": 1.0069197193071575
+       }
+      },
+      {
+       "family": "5F Game script",
+       "legs": [
+        {
+         "text": "L. Draisaitl 1+ point",
+         "p": 0.73558,
+         "player_id": 8477934,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "EDM +1.5 puck line",
+         "p": 0.72756,
+         "player_id": "TEAM:EDM",
+         "stat": "PL",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "EDM team total over 2.5",
+         "p": 0.62108,
+         "player_id": "TEAM:EDM",
+         "stat": "TT",
+         "line": 2.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "C. McDavid 1+ point",
+         "p": 0.71768,
+         "player_id": 8478402,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "T. Harley 1+ blocked shot",
+         "p": 0.80932,
+         "player_id": 8481581,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        }
+       ],
+       "pJoint": 0.34804,
+       "pLower": 0.32261199728406303,
+       "verified": true,
+       "pIndep": 0.19184950297051817,
+       "lift": 1.8141303188754359,
+       "breakEven": 210,
+       "mcHits": 17402,
+       "scenario": {
+        "n": 17402,
+        "shots": 53.30209171359614,
+        "goals": 7.068095621192966,
+        "ppg": 1.5617170440179289,
+        "margin": 1.9023675439604644,
+        "pace": 1.0032371336695052
+       }
+      },
+      {
+       "family": "5F Game script",
+       "legs": [
+        {
+         "text": "L. Draisaitl 1+ point",
+         "p": 0.73558,
+         "player_id": 8477934,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "EDM +1.5 puck line",
+         "p": 0.72756,
+         "player_id": "TEAM:EDM",
+         "stat": "PL",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "EDM team total over 2.5",
+         "p": 0.62108,
+         "player_id": "TEAM:EDM",
+         "stat": "TT",
+         "line": 2.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "C. McDavid 1+ point",
+         "p": 0.71768,
+         "player_id": 8478402,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "C. Murphy 1+ blocked shot",
+         "p": 0.83968,
+         "player_id": 8476473,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        }
+       ],
+       "pJoint": 0.3602,
+       "pLower": 0.33477199728406304,
+       "verified": true,
+       "pIndep": 0.199628338569812,
+       "lift": 1.8043530421610685,
+       "breakEven": 199,
+       "mcHits": 18010,
+       "scenario": {
+        "n": 18010,
+        "shots": 53.32759578012215,
+        "goals": 7.073348139922265,
+        "ppg": 1.5642420877290395,
+        "margin": 1.8887840088839534,
+        "pace": 1.003116853117347
+       }
+      }
+     ]
+    },
+    "8": {
+     "evaluated": 14912,
+     "verified": 107,
+     "finalists": 107,
+     "exposureCap": 3,
+     "picks": [
+      {
+       "family": "8A Shot-dominant game",
+       "legs": [
+        {
+         "text": "L. Draisaitl 2+ SOG",
+         "p": 0.7992,
+         "player_id": 8477934,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "J. Robertson 2+ SOG",
+         "p": 0.78622,
+         "player_id": 8480027,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "C. McDavid 2+ SOG",
+         "p": 0.76258,
+         "player_id": 8478402,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "W. Johnston 2+ SOG",
+         "p": 0.71702,
+         "player_id": 8482740,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "E. Bouchard 2+ SOG",
+         "p": 0.68756,
+         "player_id": 8480803,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "M. Rantanen 2+ SOG",
+         "p": 0.63082,
+         "player_id": 8478420,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "V. Podkolzin 2+ SOG",
+         "p": 0.5694,
+         "player_id": 8481617,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "M. Heiskanen 2+ SOG",
+         "p": 0.57064,
+         "player_id": 8480036,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        }
+       ],
+       "pJoint": 0.05214,
+       "pLower": 0.04056195177535315,
+       "verified": true,
+       "pIndep": 0.04873857388686509,
+       "lift": 1.0697892006653806,
+       "breakEven": 2365,
+       "mcHits": 2607,
+       "scenario": {
+        "n": 2607,
+        "shots": 60.19754507096279,
+        "goals": 6.971998465669352,
+        "ppg": 1.614499424626007,
+        "margin": 0.08131952435749903,
+        "pace": 1.0195865083755915
+       }
+      },
+      {
+       "family": "8G Game script",
+       "legs": [
+        {
+         "text": "E. Lindell 1+ blocked shot",
+         "p": 0.8184,
+         "player_id": 8476902,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "J. Robertson 2+ SOG",
+         "p": 0.78622,
+         "player_id": 8480027,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "DAL +1.5 puck line",
+         "p": 0.68506,
+         "player_id": "TEAM:DAL",
+         "stat": "PL",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "DAL team total over 2.5",
+         "p": 0.5846,
+         "player_id": "TEAM:DAL",
+         "stat": "TT",
+         "line": 2.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "J. Robertson 1+ point",
+         "p": 0.6179,
+         "player_id": 8480027,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "T. Harley 1+ blocked shot",
+         "p": 0.80932,
+         "player_id": 8481581,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "W. Johnston 2+ SOG",
+         "p": 0.71702,
+         "player_id": 8482740,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "M. Ekholm 1+ blocked shot",
+         "p": 0.72654,
+         "player_id": 8475218,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        }
+       ],
+       "pJoint": 0.11926,
+       "pLower": 0.10593910383622855,
+       "verified": true,
+       "pIndep": 0.0667289430067936,
+       "lift": 1.7872304674128925,
+       "breakEven": 844,
+       "mcHits": 5963,
+       "scenario": {
+        "n": 5963,
+        "shots": 55.05534127117223,
+        "goals": 7.086365923193024,
+        "ppg": 1.7167533120912293,
+        "margin": -1.74677175918162,
+        "pace": 1.007889282737385
+       }
+      },
+      {
+       "family": "8A Shot-dominant game",
+       "legs": [
+        {
+         "text": "W. Johnston 2+ SOG",
+         "p": 0.71702,
+         "player_id": 8482740,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "E. Bouchard 2+ SOG",
+         "p": 0.68756,
+         "player_id": 8480803,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "M. Rantanen 2+ SOG",
+         "p": 0.63082,
+         "player_id": 8478420,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "L. Draisaitl 3+ SOG",
+         "p": 0.5938,
+         "player_id": 8477934,
+         "stat": "SOG",
+         "line": 2.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "M. Heiskanen 2+ SOG",
+         "p": 0.57064,
+         "player_id": 8480036,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "V. Podkolzin 2+ SOG",
+         "p": 0.5694,
+         "player_id": 8481617,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "R. Nugent-Hopkins 2+ SOG",
+         "p": 0.5502,
+         "player_id": 8476454,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "J. Robertson 3+ SOG",
+         "p": 0.57426,
+         "player_id": 8480027,
+         "stat": "SOG",
+         "line": 2.5,
+         "side": "over",
+         "team": 1
+        }
+       ],
+       "pJoint": 0.02028,
+       "pLower": 0.00868315719088618,
+       "verified": true,
+       "pIndep": 0.0190031043256268,
+       "lift": 1.0671940569547487,
+       "breakEven": 11417,
+       "mcHits": 1014,
+       "scenario": {
+        "n": 1014,
+        "shots": 62.324457593688365,
+        "goals": 7.300788954635109,
+        "ppg": 1.7268244575936884,
+        "margin": 0.15285996055226825,
+        "pace": 1.0245382979776732
+       }
+      }
+     ]
+    }
+   }
+  }
+ ]
+}
