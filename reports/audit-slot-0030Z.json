@@ -1,497 +1,497 @@
 {
- "audited_at": "2026-12-17T10:52:14.950863+00:00",
+ "audited_at": "2026-12-18T10:52:22.976100+00:00",
  "source": "slot-0030Z.json",
  "model_version": "v20261106-224110",
  "counts": {
-  "WON": 2,
-  "LOST": 7,
+  "WON": 1,
+  "LOST": 8,
   "PENDING": 0,
   "VOID-REPRICE": 0
  },
  "by_size": {
   "3": {
    "n": 3,
-   "won": 0,
-   "expected_wins": 1.2983532178891548,
-   "hit_rate": 0.0,
-   "mean_p": 0.4327844059630516,
-   "brier": 0.19139847989473227,
-   "logloss": 0.5730981016288088
+   "won": 1,
+   "expected_wins": 1.6690800000000001,
+   "hit_rate": 0.3333333333333333,
+   "mean_p": 0.5563600000000001,
+   "brier": 0.24064158346666664,
+   "logloss": 0.6745375704873057
   },
   "5": {
    "n": 3,
-   "won": 2,
-   "expected_wins": 0.3401,
-   "hit_rate": 0.6666666666666666,
-   "mean_p": 0.11336666666666667,
-   "brier": 0.5368288854666666,
-   "logloss": 1.5345180376598027
+   "won": 0,
+   "expected_wins": 1.02946,
+   "hit_rate": 0.0,
+   "mean_p": 0.34315333333333337,
+   "brier": 0.12727347026666666,
+   "logloss": 0.43204836794294804
   },
   "8": {
    "n": 3,
    "won": 0,
-   "expected_wins": 0.25108114787179125,
+   "expected_wins": 0.2381,
    "hit_rate": 0.0,
-   "mean_p": 0.08369371595726376,
-   "brier": 0.008341068232866814,
-   "logloss": 0.0881891149478277
+   "mean_p": 0.07936666666666667,
+   "brier": 0.006598620933333334,
+   "logloss": 0.08287032473846044
   }
  },
  "by_size_independence": {
   "3": {
    "n": 3,
-   "won": 0,
-   "expected_wins": 1.2409191003030593,
-   "hit_rate": 0.0,
-   "mean_p": 0.41363970010101975,
-   "brier": 0.179189909406728,
-   "logloss": 0.5449206453259451
+   "won": 1,
+   "expected_wins": 1.631469564194496,
+   "hit_rate": 0.3333333333333333,
+   "mean_p": 0.543823188064832,
+   "brier": 0.23017809057441316,
+   "logloss": 0.6531073834534968
   },
   "5": {
    "n": 3,
-   "won": 2,
-   "expected_wins": 0.19052083756625124,
-   "hit_rate": 0.6666666666666666,
-   "mean_p": 0.06350694585541708,
-   "brier": 0.6024185891026118,
-   "logloss": 2.0090570934620113
+   "won": 0,
+   "expected_wins": 0.8671191338550549,
+   "hit_rate": 0.0,
+   "mean_p": 0.2890397112850183,
+   "brier": 0.086306904543957,
+   "logloss": 0.34396244505749113
   },
   "8": {
    "n": 3,
    "won": 0,
-   "expected_wins": 0.1828672910232161,
+   "expected_wins": 0.17484146156863595,
    "hit_rate": 0.0,
-   "mean_p": 0.06095576367440537,
-   "brier": 0.004699615042873452,
-   "logloss": 0.06344807323758121
+   "mean_p": 0.058280487189545316,
+   "brier": 0.0035333069438095947,
+   "logloss": 0.060125324012308086
   }
  },
  "legs": {
   "n": 48,
-  "won": 35,
-  "expected": 31.89047747485193
+  "won": 30,
+  "expected": 35.725139999999996
  },
  "parlays": [
   {
-   "game_id": 2026020547,
-   "game": "NYR@PHI",
+   "game_id": 2026020553,
+   "game": "TOR@NJD",
    "state": "OFF",
    "size": 3,
    "pick": "A",
    "family": "3E Game script",
-   "pJoint": 0.47806,
-   "pLower": 0.4369645450485358,
-   "pIndep": 0.476666709286752,
-   "breakEven": 129,
-   "status": "LOST",
+   "pJoint": 0.6116,
+   "pLower": 0.5843336098849943,
+   "pIndep": 0.608239039441344,
+   "breakEven": -141,
+   "status": "WON",
    "legs": [
     {
-     "text": "M. Pettersson 1+ blocked shot",
-     "p": 0.80604,
-     "result": "LOST",
-     "value": 0
-    },
-    {
-     "text": "T. Sanheim 1+ blocked shot",
-     "p": 0.79906,
-     "result": "WON",
-     "value": 3
-    },
-    {
-     "text": "PHI +1.5 puck line",
-     "p": 0.7618,
+     "text": "J. McCabe 1+ blocked shot",
+     "p": 0.87442,
      "result": "WON",
      "value": 2
+    },
+    {
+     "text": "J. Hughes 2+ SOG",
+     "p": 0.86888,
+     "result": "WON",
+     "value": 2
+    },
+    {
+     "text": "NJD +1.5 puck line",
+     "p": 0.80226,
+     "result": "WON",
+     "value": 1
     }
    ]
   },
   {
-   "game_id": 2026020547,
-   "game": "NYR@PHI",
+   "game_id": 2026020553,
+   "game": "TOR@NJD",
    "state": "OFF",
    "size": 3,
    "pick": "B",
    "family": "3D Cross-team scenario",
-   "pJoint": 0.47802,
-   "pLower": 0.43692454504853584,
-   "pIndep": 0.47782812310329603,
-   "breakEven": 129,
+   "pJoint": 0.606,
+   "pLower": 0.5787336098849942,
+   "pIndep": 0.593947722901248,
+   "breakEven": -137,
    "status": "LOST",
    "legs": [
     {
-     "text": "M. Pettersson 1+ blocked shot",
-     "p": 0.80604,
+     "text": "J. McCabe 1+ blocked shot",
+     "p": 0.87442,
+     "result": "WON",
+     "value": 2
+    },
+    {
+     "text": "J. Hughes 2+ SOG",
+     "p": 0.86888,
+     "result": "WON",
+     "value": 2
+    },
+    {
+     "text": "J. Hughes 1+ point",
+     "p": 0.77724,
      "result": "LOST",
      "value": 0
-    },
-    {
-     "text": "T. Sanheim 1+ blocked shot",
-     "p": 0.79906,
-     "result": "WON",
-     "value": 3
-    },
-    {
-     "text": "C. York 1+ blocked shot",
-     "p": 0.75442,
-     "result": "WON",
-     "value": 1
     }
    ]
   },
   {
-   "game_id": 2026020547,
-   "game": "NYR@PHI",
+   "game_id": 2026020553,
+   "game": "TOR@NJD",
    "state": "OFF",
    "size": 3,
    "pick": "C",
-   "family": "3C Goalie workload structure",
-   "pJoint": 0.3422732178891548,
-   "pLower": 0.3165597860062045,
-   "pIndep": 0.28642426791301134,
-   "breakEven": 216,
+   "family": "3B Team offensive scenario",
+   "pJoint": 0.45148,
+   "pLower": 0.42408972193476613,
+   "pIndep": 0.429282801851904,
+   "breakEven": 136,
    "status": "LOST",
    "legs": [
     {
-     "text": "T. Konecny 2+ SOG",
-     "p": 0.6823,
+     "text": "J. Hughes 1+ point",
+     "p": 0.77724,
      "result": "LOST",
-     "value": 1
+     "value": 0
     },
     {
-     "text": "D. Garand 23+ saves",
-     "p": 0.6453887374259659,
+     "text": "T. Meier 2+ SOG",
+     "p": 0.76764,
      "result": "WON",
-     "value": 26
+     "value": 2
     },
     {
-     "text": "O. Tippett 2+ SOG",
-     "p": 0.64842,
-     "result": "WON",
-     "value": 3
+     "text": "J. Hughes 3+ SOG",
+     "p": 0.70738,
+     "result": "LOST",
+     "value": 2
     }
    ]
   },
   {
-   "game_id": 2026020547,
-   "game": "NYR@PHI",
+   "game_id": 2026020553,
+   "game": "TOR@NJD",
    "state": "OFF",
    "size": 5,
    "pick": "A",
-   "family": "5A Five-on-five offensive environment",
-   "pJoint": 0.12594,
-   "pLower": 0.10593309306170375,
-   "pIndep": 0.08766050553094541,
-   "breakEven": 844,
+   "family": "5F Game script",
+   "pJoint": 0.47558,
+   "pLower": 0.450151997284063,
+   "pIndep": 0.36190512076588005,
+   "breakEven": 122,
    "status": "LOST",
    "legs": [
     {
-     "text": "T. Konecny 2+ SOG",
-     "p": 0.6823,
+     "text": "J. Hughes 2+ SOG",
+     "p": 0.86888,
+     "result": "WON",
+     "value": 2
+    },
+    {
+     "text": "NJD +1.5 puck line",
+     "p": 0.80226,
+     "result": "WON",
+     "value": 1
+    },
+    {
+     "text": "NJD team total over 2.5",
+     "p": 0.7585,
+     "result": "LOST",
+     "value": 2
+    },
+    {
+     "text": "J. Hughes 1+ point",
+     "p": 0.77724,
+     "result": "LOST",
+     "value": 0
+    },
+    {
+     "text": "J. McCabe 1+ blocked shot",
+     "p": 0.87442,
+     "result": "WON",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "game_id": 2026020553,
+   "game": "TOR@NJD",
+   "state": "OFF",
+   "size": 5,
+   "pick": "B",
+   "family": "5F Game script",
+   "pJoint": 0.3105,
+   "pLower": 0.2676976673702255,
+   "pIndep": 0.2653505869769119,
+   "breakEven": 274,
+   "status": "LOST",
+   "legs": [
+    {
+     "text": "NJD +1.5 puck line",
+     "p": 0.80226,
+     "result": "WON",
+     "value": 1
+    },
+    {
+     "text": "NJD team total over 2.5",
+     "p": 0.7585,
+     "result": "LOST",
+     "value": 2
+    },
+    {
+     "text": "T. Meier 2+ SOG",
+     "p": 0.76764,
+     "result": "WON",
+     "value": 2
+    },
+    {
+     "text": "M. Rielly 1+ blocked shot",
+     "p": 0.74842,
+     "result": "WON",
+     "value": 1
+    },
+    {
+     "text": "T. Stecher 1+ blocked shot",
+     "p": 0.73584,
+     "result": "WON",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "game_id": 2026020553,
+   "game": "TOR@NJD",
+   "state": "OFF",
+   "size": 5,
+   "pick": "C",
+   "family": "5E Balanced cross-team structure",
+   "pJoint": 0.24338,
+   "pLower": 0.2200920977281403,
+   "pIndep": 0.239863426112263,
+   "breakEven": 354,
+   "status": "LOST",
+   "legs": [
+    {
+     "text": "T. Meier 2+ SOG",
+     "p": 0.76764,
+     "result": "WON",
+     "value": 2
+    },
+    {
+     "text": "A. Matthews 2+ SOG",
+     "p": 0.74934,
      "result": "LOST",
      "value": 1
     },
     {
-     "text": "O. Tippett 2+ SOG",
-     "p": 0.64842,
+     "text": "M. Rielly 1+ blocked shot",
+     "p": 0.74842,
+     "result": "WON",
+     "value": 1
+    },
+    {
+     "text": "J. Siegenthaler 1+ blocked shot",
+     "p": 0.74396,
      "result": "WON",
      "value": 3
     },
     {
-     "text": "M. Michkov 2+ SOG",
-     "p": 0.63316,
+     "text": "T. Stecher 1+ blocked shot",
+     "p": 0.73584,
      "result": "WON",
      "value": 2
-    },
-    {
-     "text": "M. Michkov 1+ point",
-     "p": 0.56964,
-     "result": "WON",
-     "value": 1
-    },
-    {
-     "text": "T. Konecny 1+ point",
-     "p": 0.5299,
-     "result": "LOST",
-     "value": 0
     }
    ]
   },
   {
-   "game_id": 2026020547,
-   "game": "NYR@PHI",
-   "state": "OFF",
-   "size": 5,
-   "pick": "B",
-   "family": "5A Five-on-five offensive environment",
-   "pJoint": 0.10968,
-   "pLower": 0.08940881012198232,
-   "pIndep": 0.052415862547867224,
-   "breakEven": 1018,
-   "status": "WON",
-   "legs": [
-    {
-     "text": "M. Zibanejad 1+ point",
-     "p": 0.57596,
-     "result": "WON",
-     "value": 1
-    },
-    {
-     "text": "J. Miller 1+ point",
-     "p": 0.5696,
-     "result": "WON",
-     "value": 1
-    },
-    {
-     "text": "A. Fox 1+ point",
-     "p": 0.53452,
-     "result": "WON",
-     "value": 2
-    },
-    {
-     "text": "A. Lafreni\u00e8re 1+ point",
-     "p": 0.5093,
-     "result": "WON",
-     "value": 2
-    },
-    {
-     "text": "A. Lafreni\u00e8re 2+ SOG",
-     "p": 0.5846,
-     "result": "WON",
-     "value": 5
-    }
-   ]
-  },
-  {
-   "game_id": 2026020547,
-   "game": "NYR@PHI",
-   "state": "OFF",
-   "size": 5,
-   "pick": "C",
-   "family": "5A Five-on-five offensive environment",
-   "pJoint": 0.10448,
-   "pLower": 0.08420881012198232,
-   "pIndep": 0.050444469487438595,
-   "breakEven": 1088,
-   "status": "WON",
-   "legs": [
-    {
-     "text": "M. Zibanejad 1+ point",
-     "p": 0.57596,
-     "result": "WON",
-     "value": 1
-    },
-    {
-     "text": "J. Miller 1+ point",
-     "p": 0.5696,
-     "result": "WON",
-     "value": 1
-    },
-    {
-     "text": "A. Fox 1+ point",
-     "p": 0.53452,
-     "result": "WON",
-     "value": 2
-    },
-    {
-     "text": "A. Lafreni\u00e8re 1+ point",
-     "p": 0.5093,
-     "result": "WON",
-     "value": 2
-    },
-    {
-     "text": "M. Zibanejad 2+ SOG",
-     "p": 0.56536,
-     "result": "WON",
-     "value": 4
-    }
-   ]
-  },
-  {
-   "game_id": 2026020547,
-   "game": "NYR@PHI",
+   "game_id": 2026020553,
+   "game": "TOR@NJD",
    "state": "OFF",
    "size": 8,
    "pick": "A",
-   "family": "8G Game script",
-   "pJoint": 0.11806,
-   "pLower": 0.10473910383622854,
-   "pIndep": 0.0965102532957927,
-   "breakEven": 855,
+   "family": "8D Multi-line production",
+   "pJoint": 0.07872,
+   "pLower": 0.06539910383622854,
+   "pIndep": 0.07477797376926276,
+   "breakEven": 1429,
    "status": "LOST",
    "legs": [
     {
-     "text": "M. Pettersson 1+ blocked shot",
-     "p": 0.80604,
+     "text": "A. Matthews 2+ SOG",
+     "p": 0.74934,
      "result": "LOST",
-     "value": 0
+     "value": 1
     },
     {
-     "text": "T. Sanheim 1+ blocked shot",
-     "p": 0.79906,
+     "text": "M. Rielly 1+ blocked shot",
+     "p": 0.74842,
+     "result": "WON",
+     "value": 1
+    },
+    {
+     "text": "J. Siegenthaler 1+ blocked shot",
+     "p": 0.74396,
      "result": "WON",
      "value": 3
     },
     {
-     "text": "PHI +1.5 puck line",
-     "p": 0.7618,
+     "text": "T. Stecher 1+ blocked shot",
+     "p": 0.73584,
      "result": "WON",
      "value": 2
     },
     {
-     "text": "PHI team total over 2.5",
-     "p": 0.66234,
-     "result": "WON",
-     "value": 4
-    },
-    {
-     "text": "C. York 1+ blocked shot",
-     "p": 0.75442,
-     "result": "WON",
-     "value": 1
-    },
-    {
-     "text": "A. Fox 1+ blocked shot",
-     "p": 0.73972,
-     "result": "WON",
-     "value": 1
-    },
-    {
-     "text": "V. Gavrikov 1+ blocked shot",
-     "p": 0.73592,
+     "text": "J. Hughes 3+ SOG",
+     "p": 0.70738,
      "result": "LOST",
-     "value": 0
+     "value": 2
     },
     {
-     "text": "S. Durzi 1+ blocked shot",
-     "p": 0.73156,
+     "text": "D. Raddysh 2+ SOG",
+     "p": 0.71252,
      "result": "WON",
+     "value": 2
+    },
+    {
+     "text": "A. Silaev 1+ blocked shot",
+     "p": 0.69272,
+     "result": "WON",
+     "value": 3
+    },
+    {
+     "text": "N. Hischier 2+ SOG",
+     "p": 0.68506,
+     "result": "LOST",
      "value": 1
     }
    ]
   },
   {
-   "game_id": 2026020547,
-   "game": "NYR@PHI",
+   "game_id": 2026020553,
+   "game": "TOR@NJD",
    "state": "OFF",
    "size": 8,
    "pick": "B",
-   "family": "8A Shot-dominant game",
-   "pJoint": 0.03306114787179126,
-   "pLower": 0.021464305062677443,
-   "pIndep": 0.0202019312703105,
-   "breakEven": 4559,
+   "family": "8F Cross-team high-event scenario",
+   "pJoint": 0.0585,
+   "pLower": 0.04692195177535315,
+   "pIndep": 0.049076580273761224,
+   "breakEven": 2031,
    "status": "LOST",
    "legs": [
     {
-     "text": "T. Konecny 2+ SOG",
-     "p": 0.6823,
+     "text": "A. Matthews 2+ SOG",
+     "p": 0.74934,
      "result": "LOST",
      "value": 1
     },
     {
-     "text": "D. Garand 23+ saves",
-     "p": 0.6453887374259659,
-     "result": "WON",
-     "value": 26
-    },
-    {
-     "text": "O. Tippett 2+ SOG",
-     "p": 0.64842,
-     "result": "WON",
-     "value": 3
-    },
-    {
-     "text": "M. Michkov 2+ SOG",
-     "p": 0.63316,
+     "text": "D. Raddysh 2+ SOG",
+     "p": 0.71252,
      "result": "WON",
      "value": 2
     },
     {
-     "text": "T. Foerster 2+ SOG",
-     "p": 0.61804,
+     "text": "J. Hughes 3+ SOG",
+     "p": 0.70738,
      "result": "LOST",
-     "value": 0
+     "value": 2
     },
     {
-     "text": "T. Zegras 2+ SOG",
-     "p": 0.55602,
+     "text": "N. Hischier 2+ SOG",
+     "p": 0.68506,
      "result": "LOST",
      "value": 1
     },
     {
-     "text": "A. Lafreni\u00e8re 2+ SOG",
-     "p": 0.5846,
+     "text": "D. Hamilton 2+ SOG",
+     "p": 0.6789,
      "result": "WON",
-     "value": 5
+     "value": 2
     },
     {
-     "text": "C. Dvorak 2+ SOG",
-     "p": 0.55376,
+     "text": "N. Hischier 1+ point",
+     "p": 0.61866,
+     "result": "WON",
+     "value": 1
+    },
+    {
+     "text": "A. Gritsyuk 2+ SOG",
+     "p": 0.67062,
      "result": "LOST",
      "value": 1
+    },
+    {
+     "text": "K. Marchenko 2+ SOG",
+     "p": 0.65052,
+     "result": "WON",
+     "value": 2
     }
    ]
   },
   {
-   "game_id": 2026020547,
-   "game": "NYR@PHI",
+   "game_id": 2026020553,
+   "game": "TOR@NJD",
    "state": "OFF",
    "size": 8,
    "pick": "C",
    "family": "8G Game script",
-   "pJoint": 0.09996,
-   "pLower": 0.08663910383622854,
-   "pIndep": 0.06615510645711291,
-   "breakEven": 1054,
+   "pJoint": 0.10088,
+   "pLower": 0.08755910383622854,
+   "pIndep": 0.05098690752561195,
+   "breakEven": 1042,
    "status": "LOST",
    "legs": [
     {
-     "text": "PHI +1.5 puck line",
-     "p": 0.7618,
+     "text": "NJD team total over 2.5",
+     "p": 0.7585,
+     "result": "LOST",
+     "value": 2
+    },
+    {
+     "text": "Game total over 5.5",
+     "p": 0.68602,
+     "result": "LOST",
+     "value": 3
+    },
+    {
+     "text": "J. Hughes 1+ assist",
+     "p": 0.63576,
+     "result": "LOST",
+     "value": 0
+    },
+    {
+     "text": "N. Hischier 1+ point",
+     "p": 0.61866,
+     "result": "WON",
+     "value": 1
+    },
+    {
+     "text": "N. Hischier 2+ SOG",
+     "p": 0.68506,
+     "result": "LOST",
+     "value": 1
+    },
+    {
+     "text": "J. Siegenthaler 1+ blocked shot",
+     "p": 0.74396,
+     "result": "WON",
+     "value": 3
+    },
+    {
+     "text": "D. Raddysh 2+ SOG",
+     "p": 0.71252,
      "result": "WON",
      "value": 2
     },
     {
-     "text": "PHI team total over 2.5",
-     "p": 0.66234,
+     "text": "D. Hamilton 2+ SOG",
+     "p": 0.6789,
      "result": "WON",
-     "value": 4
-    },
-    {
-     "text": "C. York 1+ blocked shot",
-     "p": 0.75442,
-     "result": "WON",
-     "value": 1
-    },
-    {
-     "text": "A. Fox 1+ blocked shot",
-     "p": 0.73972,
-     "result": "WON",
-     "value": 1
-    },
-    {
-     "text": "V. Gavrikov 1+ blocked shot",
-     "p": 0.73592,
-     "result": "LOST",
-     "value": 0
-    },
-    {
-     "text": "S. Durzi 1+ blocked shot",
-     "p": 0.73156,
-     "result": "WON",
-     "value": 1
-    },
-    {
-     "text": "R. Ristolainen 1+ blocked shot",
-     "p": 0.72786,
-     "result": "LOST",
-     "value": 0
-    },
-    {
-     "text": "M. Michkov 1+ point",
-     "p": 0.56964,
-     "result": "WON",
-     "value": 1
+     "value": 2
     }
    ]
   }

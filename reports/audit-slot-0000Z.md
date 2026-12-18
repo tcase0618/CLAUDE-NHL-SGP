@@ -1,350 +1,350 @@
 # Parlay audit — slot-0000Z.json
-Audited 2026-12-16T10:52:18.090163+00:00 against official NHL data · model v20261106-224110
+Audited 2026-12-18T10:52:21.204081+00:00 against official NHL data · model v20261106-224110
 
-**Parlays:** 12 won · 30 lost · 0 pending · 3 void/reprice (of 45)
+**Parlays:** 15 won · 28 lost · 0 pending · 2 void/reprice (of 45)
 
 | Size | Settled | Won | Expected wins (model) | Hit rate | Mean model P | Brier joint | Brier indep |
 |---|---|---|---|---|---|---|---|
-| 3 | 14 | 6 | 6.63 | 43% | 47.3% | 0.267 | 0.265 |
-| 5 | 13 | 4 | 3.41 | 31% | 26.3% | 0.217 | 0.226 |
-| 8 | 15 | 2 | 0.94 | 13% | 6.3% | 0.116 | 0.122 |
+| 3 | 15 | 8 | 7.10 | 53% | 47.3% | 0.262 | 0.266 |
+| 5 | 15 | 6 | 3.39 | 40% | 22.6% | 0.248 | 0.291 |
+| 8 | 13 | 1 | 1.06 | 8% | 8.2% | 0.072 | 0.073 |
 
-**Settled legs:** 177/234 won vs 166.8 expected by the model.
+**Settled legs:** 183/236 won vs 170.0 expected by the model.
 
 _Small samples: a single night cannot validate or refute the model — compare against the 24,535-combination historical validation._
 
-## FLA @ BOS — FLA 3 @ BOS 4 · OFF (OT)
-**3-leg A · 3E Game script** — model 49.9% · break-even +118 → **LOST**
-- ✅ C. Clifton 1+ blocked shot (model 82%) — actual: 3
-- ❌ C. McAvoy 1+ blocked shot (model 81%) — actual: 0
-- ✅ FLA +1.5 puck line (model 75%) — actual: -1
+## STL @ BOS — STL 5 @ BOS 3 · OFF (REG)
+**3-leg A · 3E Game script** — model 50.7% · break-even +115 → **LOST**
+- ✅ C. Parayko 1+ blocked shot (model 86%) — actual: 4
+- ✅ C. Clifton 1+ blocked shot (model 79%) — actual: 3
+- ❌ BOS +1.5 puck line (model 74%) — actual: -2
 
-**3-leg B · 3D Cross-team scenario** — model 52.8% · break-even -100 → **LOST**
-- ✅ C. Clifton 1+ blocked shot (model 82%) — actual: 3
-- ❌ C. McAvoy 1+ blocked shot (model 81%) — actual: 0
-- ✅ B. Tkachuk 2+ SOG (model 80%) — actual: 3
+**3-leg B · 3D Cross-team scenario** — model 53.6% · break-even -104 → **LOST**
+- ✅ C. Parayko 1+ blocked shot (model 86%) — actual: 4
+- ✅ C. Clifton 1+ blocked shot (model 79%) — actual: 3
+- ❌ B. Carlo 1+ blocked shot (model 79%) — actual: 0
 
-**3-leg C · 3B Team offensive scenario** — model 38.5% · break-even +179 → **WON**
-- ✅ B. Tkachuk 2+ SOG (model 80%) — actual: 3
-- ✅ S. Reinhart 2+ SOG (model 72%) — actual: 4
-- ✅ S. Reinhart 1+ point (model 61%) — actual: 1
+**3-leg C · 3A Shot-volume structure** — model 32.4% · break-even +235 → **LOST**
+- ❌ D. Holloway 2+ SOG (model 71%) — actual: 1
+- ✅ J. Snuggerud 2+ SOG (model 69%) — actual: 2
+- ✅ M. Geekie 2+ SOG (model 67%) — actual: 6
 
-**5-leg A · 5F Game script** — model 32.2% · break-even +259 → **LOST**
-- ✅ C. Clifton 1+ blocked shot (model 82%) — actual: 3
-- ❌ C. McAvoy 1+ blocked shot (model 81%) — actual: 0
-- ✅ B. Tkachuk 2+ SOG (model 80%) — actual: 3
-- ✅ FLA +1.5 puck line (model 75%) — actual: -1
-- ✅ FLA team total over 2.5 (model 65%) — actual: 3
+**5-leg A · 5A Five-on-five offensive environment** — model 13.7% · break-even +756 → **LOST**
+- ✅ M. Geekie 2+ SOG (model 67%) — actual: 6
+- ✅ M. Geekie 1+ point (model 58%) — actual: 1
+- ❌ C. McAvoy 1+ point (model 58%) — actual: 0
+- ✅ P. Zacha 1+ point (model 58%) — actual: 1
+- ❌ P. Zacha 2+ SOG (model 61%) — actual: 0
 
-**5-leg B · 5F Game script** — model 28.0% · break-even +322 → **LOST**
-- ✅ W. Borgen 1+ blocked shot (model 80%) — actual: 1
-- ✅ FLA +1.5 puck line (model 75%) — actual: -1
-- ✅ FLA team total over 2.5 (model 65%) — actual: 3
-- ❌ F. Brunet 1+ blocked shot (model 77%) — actual: 0
-- ✅ J. Aspirot 1+ blocked shot (model 77%) — actual: 1
+**5-leg B · 5D High-tempo matchup** — model 11.1% · break-even +1000 → **LOST**
+- ❌ D. Holloway 2+ SOG (model 71%) — actual: 1
+- ✅ J. Snuggerud 2+ SOG (model 69%) — actual: 2
+- ✅ J. Peterka 2+ SOG (model 66%) — actual: 2
+- ❌ P. Zacha 2+ SOG (model 61%) — actual: 0
+- ❌ C. McAvoy 2+ SOG (model 55%) — actual: 0
 
-**5-leg C · 5E Balanced cross-team structure** — model 25.9% · break-even +324 → **LOST**
-- ✅ W. Borgen 1+ blocked shot (model 80%) — actual: 1
-- ❌ F. Brunet 1+ blocked shot (model 77%) — actual: 0
-- ✅ J. Aspirot 1+ blocked shot (model 77%) — actual: 1
-- ✅ A. Ekblad 1+ blocked shot (model 74%) — actual: 1
-- ✅ G. Forsling 1+ blocked shot (model 73%) — actual: 1
+**5-leg C · 5F Game script** — model 31.6% · break-even +266 → **LOST**
+- ✅ C. Parayko 1+ blocked shot (model 86%) — actual: 4
+- ❌ BOS +1.5 puck line (model 74%) — actual: -2
+- ❌ STL team total under 3.5 (model 65%) — actual: 5
+- ❌ B. Carlo 1+ blocked shot (model 79%) — actual: 0
+- ✅ C. Clifton 1+ blocked shot (model 79%) — actual: 3
 
-**8-leg A · 8D Multi-line production** — model 10.4% · break-even +999 → **LOST**
-- ✅ W. Borgen 1+ blocked shot (model 80%) — actual: 1
-- ❌ F. Brunet 1+ blocked shot (model 77%) — actual: 0
-- ✅ J. Aspirot 1+ blocked shot (model 77%) — actual: 1
-- ✅ S. Jones 1+ blocked shot (model 76%) — actual: 2
-- ✅ A. Ekblad 1+ blocked shot (model 74%) — actual: 1
-- ✅ M. Lohrei 1+ blocked shot (model 74%) — actual: 1
-- ✅ G. Forsling 1+ blocked shot (model 73%) — actual: 1
-- ✅ S. Reinhart 2+ SOG (model 72%) — actual: 4
+**8-leg A · 8G Game script** — model 10.7% · break-even +969 → **LOST**
+- ❌ BOS +1.5 puck line (model 74%) — actual: -2
+- ❌ STL team total under 3.5 (model 65%) — actual: 5
+- ❌ B. Carlo 1+ blocked shot (model 79%) — actual: 0
+- ✅ W. Borgen 1+ blocked shot (model 76%) — actual: 2
+- ✅ C. McAvoy 1+ blocked shot (model 75%) — actual: 5
+- ✅ J. Aspirot 1+ blocked shot (model 75%) — actual: 3
+- ✅ F. Brunet 1+ blocked shot (model 74%) — actual: 1
+- ✅ M. Lohrei 1+ blocked shot (model 71%) — actual: 2
 
-**8-leg B · 8F Cross-team high-event scenario** — model 3.8% · break-even +3670 → **LOST**
-- ✅ S. Reinhart 2+ SOG (model 72%) — actual: 4
-- ❌ S. Bennett 2+ SOG (model 66%) — actual: 0
-- ✅ M. Geekie 2+ SOG (model 63%) — actual: 4
-- ❌ M. Geekie 1+ point (model 56%) — actual: 0
-- ✅ P. Zacha 1+ point (model 57%) — actual: 1
-- ✅ S. Reinhart 1+ point (model 61%) — actual: 1
-- ✅ A. Barkov 1+ point (model 58%) — actual: 1
-- ❌ A. Barkov 2+ SOG (model 60%) — actual: 1
+**8-leg B · 8G Game script** — model 8.8% · break-even +1237 → **LOST**
+- ✅ STL +1.5 puck line (model 68%) — actual: 2
+- ✅ BOS team total under 3.5 (model 61%) — actual: 3
+- ✅ W. Borgen 1+ blocked shot (model 76%) — actual: 2
+- ✅ C. McAvoy 1+ blocked shot (model 75%) — actual: 5
+- ✅ J. Aspirot 1+ blocked shot (model 75%) — actual: 3
+- ✅ F. Brunet 1+ blocked shot (model 74%) — actual: 1
+- ❌ D. Holloway 2+ SOG (model 71%) — actual: 1
+- ✅ M. Lohrei 1+ blocked shot (model 71%) — actual: 2
 
-**8-leg C · 8G Game script** — model 8.7% · break-even +1254 → **WON**
-- ✅ FLA team total over 2.5 (model 65%) — actual: 3
-- ✅ S. Reinhart 1+ point (model 61%) — actual: 1
-- ✅ Game total over 5.5 (model 58%) — actual: 7
-- ✅ S. Jones 1+ blocked shot (model 76%) — actual: 2
-- ✅ A. Barkov 1+ point (model 58%) — actual: 1
-- ✅ A. Ekblad 1+ blocked shot (model 74%) — actual: 1
-- ✅ M. Lohrei 1+ blocked shot (model 74%) — actual: 1
-- ✅ G. Forsling 1+ blocked shot (model 73%) — actual: 1
+**8-leg C · 8G Game script** — model 8.6% · break-even +1285 → **WON**
+- ✅ STL +1.5 puck line (model 68%) — actual: 2
+- ✅ BOS team total under 3.5 (model 61%) — actual: 3
+- ✅ W. Borgen 1+ blocked shot (model 76%) — actual: 2
+- ✅ C. McAvoy 1+ blocked shot (model 75%) — actual: 5
+- ✅ J. Aspirot 1+ blocked shot (model 75%) — actual: 3
+- ✅ F. Brunet 1+ blocked shot (model 74%) — actual: 1
+- ✅ M. Lohrei 1+ blocked shot (model 71%) — actual: 2
+- ✅ J. Snuggerud 2+ SOG (model 69%) — actual: 2
 
-## CGY @ BUF — CGY 3 @ BUF 4 · OFF (OT)
-**3-leg A · 3E Game script** — model 52.8% · break-even -100 → **WON**
-- ✅ Z. Whitecloud 1+ blocked shot (model 83%) — actual: 4
-- ✅ C. Timmins 1+ blocked shot (model 83%) — actual: 7
-- ✅ BUF +1.5 puck line (model 77%) — actual: 1
+## CGY @ TBL — CGY 3 @ TBL 4 · OFF (OT)
+**3-leg A · 3E Game script** — model 52.0% · break-even +103 → **WON**
+- ✅ Z. Whitecloud 1+ blocked shot (model 88%) — actual: 2
+- ✅ J. Middleton 1+ blocked shot (model 78%) — actual: 1
+- ✅ TBL +1.5 puck line (model 76%) — actual: 1
 
-**3-leg B · 3D Cross-team scenario** — model 54.2% · break-even -106 → **WON**
-- ✅ Z. Whitecloud 1+ blocked shot (model 83%) — actual: 4
-- ✅ C. Timmins 1+ blocked shot (model 83%) — actual: 7
-- ✅ B. Schneider 1+ blocked shot (model 79%) — actual: 1
+**3-leg B · 3D Cross-team scenario** — model 51.9% · break-even +109 → **WON**
+- ✅ Z. Whitecloud 1+ blocked shot (model 88%) — actual: 2
+- ✅ J. Middleton 1+ blocked shot (model 78%) — actual: 1
+- ✅ J. Guentzel 2+ SOG (model 75%) — actual: 5
 
-**3-leg C · 3B Team offensive scenario** — model 43.7% · break-even +144 → **WON**
-- ✅ J. Quinn 2+ SOG (model 79%) — actual: 2
-- ✅ T. Thompson 2+ SOG (model 79%) — actual: 4
-- ✅ T. Thompson 1+ point (model 67%) — actual: 1
+**3-leg C · 3B Team offensive scenario** — model 37.3% · break-even +188 → **WON**
+- ✅ J. Guentzel 2+ SOG (model 75%) — actual: 5
+- ✅ J. Guentzel 1+ point (model 69%) — actual: 1
+- ✅ B. Point 2+ SOG (model 68%) — actual: 3
 
-**5-leg A · 5B Top-6 usage cluster** — model 25.1% · break-even +338 → **WON**
-- ✅ B. Schneider 1+ blocked shot (model 79%) — actual: 1
-- ✅ J. Quinn 2+ SOG (model 79%) — actual: 2
-- ✅ T. Thompson 2+ SOG (model 79%) — actual: 4
-- ✅ T. Thompson 1+ point (model 67%) — actual: 1
-- ✅ J. Quinn 1+ point (model 62%) — actual: 1
+**5-leg A · 5A Five-on-five offensive environment** — model 15.2% · break-even +659 → **LOST**
+- ✅ J. Guentzel 1+ point (model 69%) — actual: 1
+- ✅ B. Point 2+ SOG (model 68%) — actual: 3
+- ✅ B. Point 1+ point (model 58%) — actual: 1
+- ✅ J. Carlson 2+ SOG (model 66%) — actual: 6
+- ❌ J. Carlson 1+ point (model 52%) — actual: 0
 
-**5-leg B · 5F Game script** — model 33.7% · break-even +221 → **WON**
-- ✅ BUF +1.5 puck line (model 77%) — actual: 1
-- ✅ BUF team total over 2.5 (model 66%) — actual: 4
-- ✅ T. Thompson 1+ point (model 67%) — actual: 1
-- ✅ T. Thompson 2+ SOG (model 79%) — actual: 4
-- ✅ Z. Whitecloud 1+ blocked shot (model 83%) — actual: 4
+**5-leg B · 5F Game script** — model 33.3% · break-even +225 → **WON**
+- ✅ Z. Whitecloud 1+ blocked shot (model 88%) — actual: 2
+- ✅ TBL +1.5 puck line (model 76%) — actual: 1
+- ✅ J. Guentzel 1+ point (model 69%) — actual: 1
+- ✅ TBL team total over 2.5 (model 60%) — actual: 4
+- ✅ J. Guentzel 2+ SOG (model 75%) — actual: 5
 
-**5-leg C · 5F Game script** — model 31.8% · break-even +263 → **WON**
-- ✅ C. Timmins 1+ blocked shot (model 83%) — actual: 7
-- ✅ J. Quinn 2+ SOG (model 79%) — actual: 2
-- ✅ BUF +1.5 puck line (model 77%) — actual: 1
-- ✅ BUF team total over 2.5 (model 66%) — actual: 4
-- ✅ B. Schneider 1+ blocked shot (model 79%) — actual: 1
+**5-leg C · 5D High-tempo matchup** — model 10.7% · break-even +1056 → **LOST**
+- ✅ B. Point 2+ SOG (model 68%) — actual: 3
+- ✅ J. Carlson 2+ SOG (model 66%) — actual: 6
+- ❌ M. Coronato 2+ SOG (model 63%) — actual: 1
+- ✅ M. Backlund 2+ SOG (model 61%) — actual: 3
+- ✅ J. Farabee 2+ SOG (model 60%) — actual: 2
 
-**8-leg A · 8D Multi-line production** — model 6.1% · break-even +1939 → **LOST**
-- ✅ Y. Kuznetsov 1+ blocked shot (model 73%) — actual: 1
-- ✅ J. Middleton 1+ blocked shot (model 73%) — actual: 1
-- ✅ S. Nemec 1+ blocked shot (model 70%) — actual: 1
-- ❌ R. Dahlin 2+ SOG (model 69%) — actual: 1
-- ❌ Z. Benson 2+ SOG (model 67%) — actual: 1
-- ✅ R. Dahlin 1+ point (model 62%) — actual: 2
-- ❌ Z. Benson 1+ point (model 59%) — actual: 0
-- ⚪ A. Englund 1+ blocked shot (model 67%) — actual: n/a
+**8-leg A · 8G Game script** — model 11.7% · break-even +863 → **VOID-REPRICE**
+- ✅ TBL +1.5 puck line (model 76%) — actual: 1
+- ✅ CGY team total under 3.5 (model 69%) — actual: 3
+- ⚪ J. Hanley 1+ blocked shot (model 78%) — actual: n/a
+- ✅ Y. Kuznetsov 1+ blocked shot (model 78%) — actual: 1
+- ✅ J. Middleton 1+ blocked shot (model 78%) — actual: 1
+- ✅ S. Nemec 1+ blocked shot (model 75%) — actual: 2
+- ✅ E. Cernak 1+ blocked shot (model 74%) — actual: 1
+- ✅ Z. Parekh 1+ blocked shot (model 72%) — actual: 2
 
-**8-leg B · 8D Multi-line production** — model 6.0% · break-even +1955 → **LOST**
-- ✅ Y. Kuznetsov 1+ blocked shot (model 73%) — actual: 1
-- ✅ J. Middleton 1+ blocked shot (model 73%) — actual: 1
-- ✅ O. Power 1+ blocked shot (model 70%) — actual: 3
-- ✅ S. Nemec 1+ blocked shot (model 70%) — actual: 1
-- ❌ R. Dahlin 2+ SOG (model 69%) — actual: 1
-- ✅ R. Dahlin 1+ point (model 62%) — actual: 2
-- ✅ J. Quinn 1+ point (model 62%) — actual: 1
-- ⚪ A. Englund 1+ blocked shot (model 67%) — actual: n/a
+**8-leg B · 8D Multi-line production** — model 9.2% · break-even +1170 → **VOID-REPRICE**
+- ⚪ J. Hanley 1+ blocked shot (model 78%) — actual: n/a
+- ✅ Y. Kuznetsov 1+ blocked shot (model 78%) — actual: 1
+- ✅ S. Nemec 1+ blocked shot (model 75%) — actual: 2
+- ✅ E. Cernak 1+ blocked shot (model 74%) — actual: 1
+- ✅ M. Crozier 1+ blocked shot (model 73%) — actual: 2
+- ✅ J. Moser 1+ blocked shot (model 72%) — actual: 2
+- ✅ Z. Parekh 1+ blocked shot (model 72%) — actual: 2
+- ✅ R. McDonagh 1+ blocked shot (model 73%) — actual: 1
 
-**8-leg C · 8D Multi-line production** — model 5.9% · break-even +2013 → **LOST**
-- ✅ Y. Kuznetsov 1+ blocked shot (model 73%) — actual: 1
-- ✅ J. Middleton 1+ blocked shot (model 73%) — actual: 1
-- ✅ O. Power 1+ blocked shot (model 70%) — actual: 3
-- ✅ S. Nemec 1+ blocked shot (model 70%) — actual: 1
-- ❌ R. Dahlin 2+ SOG (model 69%) — actual: 1
-- ❌ Z. Benson 2+ SOG (model 67%) — actual: 1
-- ⚪ A. Englund 1+ blocked shot (model 67%) — actual: n/a
-- ✅ R. Dahlin 1+ point (model 62%) — actual: 2
+**8-leg C · 8D Multi-line production** — model 9.0% · break-even +1201 → **LOST**
+- ⚪ J. Hanley 1+ blocked shot (model 78%) — actual: n/a
+- ✅ Y. Kuznetsov 1+ blocked shot (model 78%) — actual: 1
+- ✅ S. Nemec 1+ blocked shot (model 75%) — actual: 2
+- ✅ E. Cernak 1+ blocked shot (model 74%) — actual: 1
+- ✅ J. Moser 1+ blocked shot (model 72%) — actual: 2
+- ✅ R. McDonagh 1+ blocked shot (model 73%) — actual: 1
+- ✅ Z. Parekh 1+ blocked shot (model 72%) — actual: 2
+- ❌ J. Carlson 1+ blocked shot (model 70%) — actual: 0
 
-## NYR @ NJD — NYR 3 @ NJD 2 · OFF (REG)
-**3-leg A · 3E Game script** — model 58.4% · break-even -126 → **LOST**
-- ✅ J. Hughes 2+ SOG (model 85%) — actual: 3
-- ✅ NJD +1.5 puck line (model 82%) — actual: -1
-- ❌ J. Hughes 1+ point (model 76%) — actual: 0
+## LAK @ PIT — LAK 3 @ PIT 2 · OFF (OT)
+**3-leg A · 3E Game script** — model 47.2% · break-even +132 → **WON**
+- ✅ B. Clarke 1+ blocked shot (model 82%) — actual: 3
+- ✅ M. Anderson 1+ blocked shot (model 82%) — actual: 1
+- ✅ LAK +1.5 puck line (model 71%) — actual: 1
 
-**3-leg B · 3D Cross-team scenario** — model 55.2% · break-even -110 → **LOST**
-- ✅ J. Hughes 2+ SOG (model 85%) — actual: 3
-- ✅ M. Pettersson 1+ blocked shot (model 82%) — actual: 1
-- ❌ J. Hughes 1+ point (model 76%) — actual: 0
+**3-leg B · 3D Cross-team scenario** — model 49.5% · break-even +120 → **WON**
+- ✅ B. Clarke 1+ blocked shot (model 82%) — actual: 3
+- ✅ M. Anderson 1+ blocked shot (model 82%) — actual: 1
+- ✅ S. Girard 1+ blocked shot (model 73%) — actual: 1
 
-**3-leg C · 3E Game script** — model 52.8% · break-even -100 → **LOST**
-- ✅ M. Pettersson 1+ blocked shot (model 82%) — actual: 1
-- ✅ NJD +1.5 puck line (model 82%) — actual: -1
-- ❌ T. Meier 2+ SOG (model 78%) — actual: 0
+**3-leg C · 3B Team offensive scenario** — model 40.5% · break-even +165 → **WON**
+- ✅ A. Laferriere 2+ SOG (model 77%) — actual: 3
+- ✅ A. Panarin 2+ SOG (model 73%) — actual: 4
+- ✅ A. Panarin 1+ point (model 68%) — actual: 1
 
-**5-leg A · 5F Game script** — model 42.5% · break-even +150 → **LOST**
-- ✅ J. Hughes 2+ SOG (model 85%) — actual: 3
-- ✅ NJD +1.5 puck line (model 82%) — actual: -1
-- ❌ J. Hughes 1+ point (model 76%) — actual: 0
-- ❌ NJD team total over 2.5 (model 71%) — actual: 2
-- ✅ M. Pettersson 1+ blocked shot (model 82%) — actual: 1
+**5-leg A · 5D High-tempo matchup** — model 20.3% · break-even +456 → **LOST**
+- ✅ A. Laferriere 2+ SOG (model 77%) — actual: 3
+- ✅ A. Panarin 2+ SOG (model 73%) — actual: 4
+- ✅ A. Kempe 2+ SOG (model 71%) — actual: 4
+- ❌ R. Rakell 2+ SOG (model 71%) — actual: 0
+- ❌ E. Malkin 2+ SOG (model 70%) — actual: 1
 
-**5-leg B · 5F Game script** — model 26.0% · break-even +322 → **LOST**
-- ❌ NJD team total over 2.5 (model 71%) — actual: 2
-- ❌ NJD moneyline (model 64%) — actual: -1
-- ❌ T. Meier 2+ SOG (model 78%) — actual: 0
-- ✅ J. Siegenthaler 1+ blocked shot (model 76%) — actual: 2
-- ❌ N. Hischier 1+ point (model 59%) — actual: 0
+**5-leg B · 5F Game script** — model 31.0% · break-even +274 → **WON**
+- ✅ LAK +1.5 puck line (model 71%) — actual: 1
+- ✅ LAK team total over 2.5 (model 64%) — actual: 3
+- ✅ A. Panarin 1+ point (model 68%) — actual: 1
+- ✅ B. Clarke 1+ blocked shot (model 82%) — actual: 3
+- ✅ M. Anderson 1+ blocked shot (model 82%) — actual: 1
 
-**5-leg C · 5F Game script** — model 25.9% · break-even +325 → **LOST**
-- ❌ NJD team total over 2.5 (model 71%) — actual: 2
-- ❌ NJD moneyline (model 64%) — actual: -1
-- ❌ T. Meier 2+ SOG (model 78%) — actual: 0
-- ✅ J. Siegenthaler 1+ blocked shot (model 76%) — actual: 2
-- ❌ V. Gavrikov 1+ blocked shot (model 74%) — actual: 0
+**5-leg C · 5A Five-on-five offensive environment** — model 19.9% · break-even +471 → **WON**
+- ✅ A. Laferriere 2+ SOG (model 77%) — actual: 3
+- ✅ A. Panarin 2+ SOG (model 73%) — actual: 4
+- ✅ A. Panarin 1+ point (model 68%) — actual: 1
+- ✅ A. Kempe 2+ SOG (model 71%) — actual: 4
+- ✅ K. Fiala 2+ SOG (model 67%) — actual: 3
 
-**8-leg A · 8G Game script** — model 8.4% · break-even +1321 → **LOST**
-- ✅ NYR team total under 3.5 (model 70%) — actual: 3
-- ❌ NJD moneyline (model 64%) — actual: -1
-- ✅ J. Siegenthaler 1+ blocked shot (model 76%) — actual: 2
-- ✅ A. Fox 1+ blocked shot (model 74%) — actual: 1
-- ❌ V. Gavrikov 1+ blocked shot (model 74%) — actual: 0
-- ✅ S. Durzi 1+ blocked shot (model 72%) — actual: 2
-- ✅ N. Hischier 2+ SOG (model 66%) — actual: 3
-- ❌ N. Hischier 1+ point (model 59%) — actual: 0
+**8-leg A · 8D Multi-line production** — model 7.4% · break-even +1535 → **LOST**
+- ✅ S. Girard 1+ blocked shot (model 73%) — actual: 1
+- ✅ D. Doughty 1+ blocked shot (model 73%) — actual: 1
+- ✅ J. Edmundson 1+ blocked shot (model 72%) — actual: 1
+- ❌ R. Rakell 2+ SOG (model 71%) — actual: 0
+- ✅ A. Kempe 2+ SOG (model 71%) — actual: 4
+- ❌ E. Malkin 2+ SOG (model 70%) — actual: 1
+- ✅ D. Carlile 1+ blocked shot (model 71%) — actual: 4
+- ✅ K. Letang 1+ blocked shot (model 70%) — actual: 2
 
-**8-leg B · 8A Shot-dominant game** — model 3.3% · break-even +4538 → **LOST**
-- ✅ J. Hughes 3+ SOG (model 67%) — actual: 3
-- ✅ N. Hischier 2+ SOG (model 66%) — actual: 3
-- ✅ A. Gritsyuk 2+ SOG (model 66%) — actual: 2
-- ❌ D. Hamilton 2+ SOG (model 66%) — actual: 0
-- ✅ L. Hughes 2+ SOG (model 64%) — actual: 3
-- ✅ L. Evangelista 2+ SOG (model 63%) — actual: 2
-- ❌ C. Brown 2+ SOG (model 60%) — actual: 0
-- ✅ J. Miller 2+ SOG (model 61%) — actual: 2
+**8-leg B · 8D Multi-line production** — model 7.2% · break-even +1601 → **LOST**
+- ✅ S. Girard 1+ blocked shot (model 73%) — actual: 1
+- ✅ D. Doughty 1+ blocked shot (model 73%) — actual: 1
+- ✅ J. Edmundson 1+ blocked shot (model 72%) — actual: 1
+- ❌ R. Rakell 2+ SOG (model 71%) — actual: 0
+- ✅ K. Korczak 1+ blocked shot (model 71%) — actual: 2
+- ❌ E. Malkin 2+ SOG (model 70%) — actual: 1
+- ✅ K. Letang 1+ blocked shot (model 70%) — actual: 2
+- ✅ D. Carlile 1+ blocked shot (model 71%) — actual: 4
 
-**8-leg C · 8A Shot-dominant game** — model 3.3% · break-even +4546 → **LOST**
-- ✅ J. Hughes 3+ SOG (model 67%) — actual: 3
-- ✅ N. Hischier 2+ SOG (model 66%) — actual: 3
-- ✅ A. Gritsyuk 2+ SOG (model 66%) — actual: 2
-- ❌ D. Hamilton 2+ SOG (model 66%) — actual: 0
-- ✅ L. Hughes 2+ SOG (model 64%) — actual: 3
-- ✅ L. Evangelista 2+ SOG (model 63%) — actual: 2
-- ✅ J. Miller 2+ SOG (model 61%) — actual: 2
-- ✅ A. Lafrenière 2+ SOG (model 60%) — actual: 5
+**8-leg C · 8D Multi-line production** — model 6.2% · break-even +1899 → **LOST**
+- ✅ D. Doughty 1+ blocked shot (model 73%) — actual: 1
+- ✅ J. Edmundson 1+ blocked shot (model 72%) — actual: 1
+- ✅ K. Korczak 1+ blocked shot (model 71%) — actual: 2
+- ✅ D. Carlile 1+ blocked shot (model 71%) — actual: 4
+- ✅ K. Letang 1+ blocked shot (model 70%) — actual: 2
+- ❌ B. Dumoulin 1+ blocked shot (model 69%) — actual: 0
+- ✅ S. Stastney 1+ blocked shot (model 67%) — actual: 1
+- ✅ K. Fiala 2+ SOG (model 67%) — actual: 3
 
-## TBL @ PIT — TBL 2 @ PIT 6 · OFF (REG)
-**3-leg A · 3E Game script** — model 45.0% · break-even +137 → **LOST**
-- ✅ PIT +1.5 puck line (model 77%) — actual: 4
-- ❌ E. Cernak 1+ blocked shot (model 76%) — actual: 0
-- ✅ S. Girard 1+ blocked shot (model 76%) — actual: 2
+## DET @ WSH — DET 4 @ WSH 1 · OFF (REG)
+**3-leg A · 3E Game script** — model 55.1% · break-even -110 → **LOST**
+- ✅ M. Seider 1+ blocked shot (model 87%) — actual: 4
+- ✅ S. Edvinsson 1+ blocked shot (model 85%) — actual: 2
+- ❌ WSH +1.5 puck line (model 74%) — actual: -3
 
-**3-leg B · 3D Cross-team scenario** — model 43.2% · break-even +147 → **LOST**
-- ❌ E. Cernak 1+ blocked shot (model 76%) — actual: 0
-- ✅ S. Girard 1+ blocked shot (model 76%) — actual: 2
-- ✅ J. Moser 1+ blocked shot (model 74%) — actual: 2
+**3-leg B · 3D Cross-team scenario** — model 61.1% · break-even -140 → **LOST**
+- ✅ M. Seider 1+ blocked shot (model 87%) — actual: 4
+- ✅ S. Edvinsson 1+ blocked shot (model 85%) — actual: 2
+- ❌ M. Fehérváry 1+ blocked shot (model 82%) — actual: 0
 
-**3-leg C · 3C Goalie workload structure** — model 32.1% · break-even +239 → **LOST**
-- ❌ R. Rakell 2+ SOG (model 69%) — actual: 1
-- ✅ E. Malkin 2+ SOG (model 65%) — actual: 4
-- ❌ A. Vasilevskiy 23+ saves (model 58%) — actual: 4
+**3-leg C · 3A Shot-volume structure** — model 35.9% · break-even +200 → **LOST**
+- ✅ A. DeBrincat 2+ SOG (model 80%) — actual: 5
+- ✅ V. Arvidsson 2+ SOG (model 69%) — actual: 2
+- ❌ C. Hutson 2+ SOG (model 65%) — actual: 1
 
-**5-leg A · 5A Five-on-five offensive environment** — model 13.8% · break-even +750 → **LOST**
-- ✅ J. Guentzel 2+ SOG (model 71%) — actual: 2
-- ❌ J. Guentzel 1+ point (model 63%) — actual: 0
-- ✅ B. Point 2+ SOG (model 62%) — actual: 2
-- ❌ B. Point 1+ point (model 53%) — actual: 0
-- ✅ J. Carlson 2+ SOG (model 62%) — actual: 3
+**5-leg A · 5A Five-on-five offensive environment** — model 15.6% · break-even +637 → **WON**
+- ✅ A. DeBrincat 2+ SOG (model 80%) — actual: 5
+- ✅ V. Arvidsson 2+ SOG (model 69%) — actual: 2
+- ✅ L. Raymond 2+ SOG (model 63%) — actual: 2
+- ✅ L. Raymond 1+ point (model 59%) — actual: 2
+- ✅ A. DeBrincat 1+ point (model 56%) — actual: 1
 
-**5-leg B · 5D High-tempo matchup** — model 13.3% · break-even +786 → **LOST**
-- ✅ J. Guentzel 2+ SOG (model 71%) — actual: 2
-- ❌ R. Rakell 2+ SOG (model 69%) — actual: 1
-- ✅ E. Malkin 2+ SOG (model 65%) — actual: 4
-- ✅ E. Karlsson 2+ SOG (model 64%) — actual: 2
-- ✅ B. Point 2+ SOG (model 62%) — actual: 2
+**5-leg B · 5F Game script** — model 37.4% · break-even +187 → **LOST**
+- ✅ M. Seider 1+ blocked shot (model 87%) — actual: 4
+- ✅ S. Edvinsson 1+ blocked shot (model 85%) — actual: 2
+- ✅ B. Chiarot 1+ blocked shot (model 83%) — actual: 1
+- ✅ M. Roy 1+ blocked shot (model 81%) — actual: 1
+- ❌ WSH +1.5 puck line (model 74%) — actual: -3
 
-**5-leg C · 5F Game script** — model 26.0% · break-even +322 → **LOST**
-- ✅ PIT +1.5 puck line (model 77%) — actual: 4
-- ✅ TBL team total under 3.5 (model 71%) — actual: 2
-- ❌ E. Cernak 1+ blocked shot (model 76%) — actual: 0
-- ✅ J. Moser 1+ blocked shot (model 74%) — actual: 2
-- ✅ K. Korczak 1+ blocked shot (model 74%) — actual: 1
+**5-leg C · 5D High-tempo matchup** — model 14.8% · break-even +681 → **LOST**
+- ✅ A. DeBrincat 2+ SOG (model 80%) — actual: 5
+- ✅ V. Arvidsson 2+ SOG (model 69%) — actual: 2
+- ❌ C. Hutson 2+ SOG (model 65%) — actual: 1
+- ✅ L. Raymond 2+ SOG (model 63%) — actual: 2
+- ❌ A. Tuch 2+ SOG (model 63%) — actual: 1
 
-**8-leg A · 8A Shot-dominant game** — model 4.4% · break-even +2965 → **LOST**
-- ✅ J. Guentzel 2+ SOG (model 71%) — actual: 2
-- ❌ R. Rakell 2+ SOG (model 69%) — actual: 1
-- ✅ E. Malkin 2+ SOG (model 65%) — actual: 4
-- ❌ A. Vasilevskiy 23+ saves (model 58%) — actual: 4
-- ✅ E. Karlsson 2+ SOG (model 64%) — actual: 2
-- ✅ S. Crosby 2+ SOG (model 61%) — actual: 2
-- ✅ J. Carlson 2+ SOG (model 62%) — actual: 3
-- ✅ B. Point 2+ SOG (model 62%) — actual: 2
+**8-leg A · 8G Game script** — model 16.4% · break-even +731 → **LOST**
+- ✅ B. Chiarot 1+ blocked shot (model 83%) — actual: 1
+- ❌ M. Fehérváry 1+ blocked shot (model 82%) — actual: 0
+- ✅ M. Roy 1+ blocked shot (model 81%) — actual: 1
+- ✅ J. Faulk 1+ blocked shot (model 81%) — actual: 1
+- ✅ T. Liljegren 1+ blocked shot (model 80%) — actual: 1
+- ❌ WSH +1.5 puck line (model 74%) — actual: -3
+- ❌ WSH team total over 2.5 (model 65%) — actual: 1
+- ✅ R. Sandin 1+ blocked shot (model 79%) — actual: 1
 
-**8-leg B · 8G Game script** — model 10.2% · break-even +1025 → **LOST**
-- ✅ PIT +1.5 puck line (model 77%) — actual: 4
-- ✅ TBL team total under 3.5 (model 71%) — actual: 2
-- ✅ S. Girard 1+ blocked shot (model 76%) — actual: 2
-- ✅ J. Moser 1+ blocked shot (model 74%) — actual: 2
-- ❌ R. McDonagh 1+ blocked shot (model 73%) — actual: 0
-- ✅ K. Korczak 1+ blocked shot (model 74%) — actual: 1
-- ✅ D. Carlile 1+ blocked shot (model 73%) — actual: 3
-- ❌ M. Crozier 1+ blocked shot (model 72%) — actual: 0
+**8-leg B · 8D Multi-line production** — model 11.9% · break-even +843 → **LOST**
+- ✅ B. Chiarot 1+ blocked shot (model 83%) — actual: 1
+- ❌ M. Fehérváry 1+ blocked shot (model 82%) — actual: 0
+- ✅ M. Roy 1+ blocked shot (model 81%) — actual: 1
+- ✅ J. Faulk 1+ blocked shot (model 81%) — actual: 1
+- ✅ T. Liljegren 1+ blocked shot (model 80%) — actual: 1
+- ✅ R. Sandin 1+ blocked shot (model 79%) — actual: 1
+- ❌ A. Johansson 1+ blocked shot (model 68%) — actual: 0
+- ❌ A. Tuch 2+ SOG (model 63%) — actual: 1
 
-**8-leg C · 8D Multi-line production** — model 6.7% · break-even +1776 → **LOST**
-- ✅ K. Korczak 1+ blocked shot (model 74%) — actual: 1
-- ✅ D. Carlile 1+ blocked shot (model 73%) — actual: 3
-- ❌ R. McDonagh 1+ blocked shot (model 73%) — actual: 0
-- ❌ M. Crozier 1+ blocked shot (model 72%) — actual: 0
-- ✅ K. Letang 1+ blocked shot (model 71%) — actual: 1
-- ✅ J. Carlson 1+ blocked shot (model 69%) — actual: 1
-- ❌ S. Stastney 1+ blocked shot (model 69%) — actual: 0
-- ❌ C. D'Astous 1+ blocked shot (model 69%) — actual: 0
+**8-leg C · 8F Cross-team high-event scenario** — model 2.7% · break-even +6334 → **LOST**
+- ✅ L. Raymond 2+ SOG (model 63%) — actual: 2
+- ✅ L. Raymond 1+ point (model 59%) — actual: 2
+- ✅ A. DeBrincat 1+ point (model 56%) — actual: 1
+- ✅ A. DeBrincat 3+ SOG (model 59%) — actual: 5
+- ❌ C. Hutson 2+ SOG (model 65%) — actual: 1
+- ❌ A. Tuch 2+ SOG (model 63%) — actual: 1
+- ✅ R. Leonard 2+ SOG (model 63%) — actual: 2
+- ✅ M. Seider 2+ SOG (model 60%) — actual: 3
 
-## CAR @ CBJ — CAR 8 @ CBJ 2 · OFF (REG)
-**3-leg A · 3E Game script** — model 49.4% · break-even +121 → **VOID-REPRICE**
-- ✅ CAR +1.5 puck line (model 81%) — actual: 6
-- ✅ Z. Werenski 1+ blocked shot (model 79%) — actual: 1
-- ⚪ D. Fabbro 1+ blocked shot (model 78%) — actual: n/a
+## SEA @ CBJ — SEA 3 @ CBJ 4 · OFF (OT)
+**3-leg A · 3E Game script** — model 50.1% · break-even +117 → **WON**
+- ✅ CBJ +1.5 puck line (model 80%) — actual: 1
+- ✅ A. Larsson 1+ blocked shot (model 80%) — actual: 2
+- ✅ Z. Werenski 2+ SOG (model 77%) — actual: 7
 
-**3-leg B · 3D Cross-team scenario** — model 44.5% · break-even +139 → **WON**
-- ✅ Z. Werenski 1+ blocked shot (model 79%) — actual: 1
-- ✅ Z. Werenski 2+ SOG (model 78%) — actual: 2
-- ✅ S. Walker 1+ blocked shot (model 71%) — actual: 4
+**3-leg B · 3D Cross-team scenario** — model 47.2% · break-even +132 → **WON**
+- ✅ A. Larsson 1+ blocked shot (model 80%) — actual: 2
+- ✅ Z. Werenski 2+ SOG (model 77%) — actual: 7
+- ✅ B. Montour 1+ blocked shot (model 77%) — actual: 2
 
-**3-leg C · 3A Shot-volume structure** — model 39.6% · break-even +171 → **WON**
-- ✅ Z. Werenski 2+ SOG (model 78%) — actual: 2
-- ✅ S. Jarvis 2+ SOG (model 72%) — actual: 2
-- ✅ S. Aho 2+ SOG (model 70%) — actual: 4
+**3-leg C · 3E Game script** — model 45.7% · break-even +133 → **LOST**
+- ✅ CBJ +1.5 puck line (model 80%) — actual: 1
+- ❌ R. Evans 1+ blocked shot (model 76%) — actual: 0
+- ✅ A. Fantilli 2+ SOG (model 73%) — actual: 2
 
-**5-leg A · 5A Five-on-five offensive environment** — model 17.1% · break-even +562 → **WON**
-- ✅ S. Jarvis 2+ SOG (model 72%) — actual: 2
-- ✅ S. Aho 2+ SOG (model 70%) — actual: 4
-- ✅ S. Aho 1+ point (model 66%) — actual: 1
-- ✅ N. Ehlers 2+ SOG (model 68%) — actual: 4
-- ✅ A. Svechnikov 2+ SOG (model 67%) — actual: 2
+**5-leg A · 5F Game script** — model 32.7% · break-even +252 → **WON**
+- ✅ CBJ +1.5 puck line (model 80%) — actual: 1
+- ✅ Z. Werenski 2+ SOG (model 77%) — actual: 7
+- ✅ CBJ team total over 2.5 (model 67%) — actual: 4
+- ✅ Z. Werenski 1+ point (model 65%) — actual: 2
+- ✅ A. Larsson 1+ blocked shot (model 80%) — actual: 2
 
-**5-leg B · 5F Game script** — model 31.2% · break-even +272 → **VOID-REPRICE**
-- ✅ CAR +1.5 puck line (model 81%) — actual: 6
-- ✅ CAR team total over 2.5 (model 71%) — actual: 8
-- ✅ D. Severson 1+ blocked shot (model 79%) — actual: 2
-- ⚪ D. Fabbro 1+ blocked shot (model 78%) — actual: n/a
-- ✅ S. Aho 1+ point (model 66%) — actual: 1
+**5-leg B · 5F Game script** — model 25.9% · break-even +324 → **LOST**
+- ✅ CBJ team total over 2.5 (model 67%) — actual: 4
+- ✅ CBJ moneyline (model 62%) — actual: 1
+- ✅ Z. Werenski 1+ point (model 65%) — actual: 2
+- ✅ B. Montour 1+ blocked shot (model 77%) — actual: 2
+- ❌ R. Evans 1+ blocked shot (model 76%) — actual: 0
 
-**5-leg C · 5F Game script** — model 31.5% · break-even +267 → **VOID-REPRICE**
-- ✅ CAR +1.5 puck line (model 81%) — actual: 6
-- ✅ CAR team total over 2.5 (model 71%) — actual: 8
-- ✅ Z. Werenski 1+ blocked shot (model 79%) — actual: 1
-- ⚪ D. Fabbro 1+ blocked shot (model 78%) — actual: n/a
-- ✅ Z. Werenski 2+ SOG (model 78%) — actual: 2
+**5-leg C · 5F Game script** — model 25.9% · break-even +325 → **WON**
+- ✅ CBJ team total over 2.5 (model 67%) — actual: 4
+- ✅ CBJ moneyline (model 62%) — actual: 1
+- ✅ Z. Werenski 1+ point (model 65%) — actual: 2
+- ✅ B. Montour 1+ blocked shot (model 77%) — actual: 2
+- ✅ A. Fantilli 2+ SOG (model 73%) — actual: 2
 
-**8-leg A · 8D Multi-line production** — model 7.8% · break-even +1448 → **WON**
-- ✅ D. Severson 1+ blocked shot (model 79%) — actual: 2
-- ✅ I. Provorov 1+ blocked shot (model 75%) — actual: 1
-- ✅ S. Jarvis 2+ SOG (model 72%) — actual: 2
-- ✅ D. Mateychuk 1+ blocked shot (model 72%) — actual: 1
-- ✅ S. Aho 2+ SOG (model 70%) — actual: 4
-- ✅ S. Aho 1+ point (model 66%) — actual: 1
-- ✅ S. Walker 1+ blocked shot (model 71%) — actual: 4
-- ✅ N. Ehlers 2+ SOG (model 68%) — actual: 4
+**8-leg A · 8G Game script** — model 7.3% · break-even +1562 → **LOST**
+- ✅ SEA team total under 3.5 (model 71%) — actual: 3
+- ✅ CBJ moneyline (model 62%) — actual: 1
+- ❌ R. Evans 1+ blocked shot (model 76%) — actual: 0
+- ✅ A. Fantilli 2+ SOG (model 73%) — actual: 2
+- ❌ R. Lindgren 1+ blocked shot (model 73%) — actual: 0
+- ✅ V. Dunn 1+ blocked shot (model 70%) — actual: 2
+- ❌ I. Provorov 1+ blocked shot (model 67%) — actual: 0
+- ❌ Z. Werenski 1+ blocked shot (model 67%) — actual: 0
 
-**8-leg B · 8D Multi-line production** — model 6.9% · break-even +1699 → **LOST**
-- ✅ D. Severson 1+ blocked shot (model 79%) — actual: 2
-- ✅ I. Provorov 1+ blocked shot (model 75%) — actual: 1
-- ✅ D. Mateychuk 1+ blocked shot (model 72%) — actual: 1
-- ✅ S. Walker 1+ blocked shot (model 71%) — actual: 4
-- ❌ A. Fantilli 2+ SOG (model 69%) — actual: 1
-- ✅ N. Ehlers 2+ SOG (model 68%) — actual: 4
-- ❌ E. Gudbranson 1+ blocked shot (model 68%) — actual: 0
-- ✅ A. Svechnikov 2+ SOG (model 67%) — actual: 2
+**8-leg B · 8G Game script** — model 5.1% · break-even +2459 → **LOST**
+- ❌ R. Lindgren 1+ blocked shot (model 73%) — actual: 0
+- ✅ SEA team total under 3.5 (model 71%) — actual: 3
+- ❌ Game total under 6.5 (model 58%) — actual: 7
+- ✅ V. Dunn 1+ blocked shot (model 70%) — actual: 2
+- ❌ Z. Werenski 1+ blocked shot (model 67%) — actual: 0
+- ❌ I. Provorov 1+ blocked shot (model 67%) — actual: 0
+- ✅ D. Severson 1+ blocked shot (model 67%) — actual: 2
+- ⚪ E. Gudbranson 1+ blocked shot (model 61%) — actual: n/a
 
-**8-leg C · 8A Shot-dominant game** — model 2.6% · break-even +7001 → **LOST**
-- ❌ A. Fantilli 2+ SOG (model 69%) — actual: 1
-- ✅ A. Svechnikov 2+ SOG (model 67%) — actual: 2
-- ✅ J. Blake 2+ SOG (model 65%) — actual: 2
-- ✅ L. Stankoven 2+ SOG (model 64%) — actual: 2
-- ❌ T. Hall 2+ SOG (model 62%) — actual: 1
-- ❌ C. Coyle 2+ SOG (model 58%) — actual: 1
-- ❌ M. Knies 2+ SOG (model 58%) — actual: 0
-- ❌ Z. Werenski 3+ SOG (model 57%) — actual: 2
+**8-leg C · 8G Game script** — model 5.1% · break-even +2461 → **LOST**
+- ❌ R. Lindgren 1+ blocked shot (model 73%) — actual: 0
+- ✅ SEA team total under 3.5 (model 71%) — actual: 3
+- ❌ Game total under 6.5 (model 58%) — actual: 7
+- ✅ V. Dunn 1+ blocked shot (model 70%) — actual: 2
+- ❌ Z. Werenski 1+ blocked shot (model 67%) — actual: 0
+- ❌ I. Provorov 1+ blocked shot (model 67%) — actual: 0
+- ✅ D. Severson 1+ blocked shot (model 67%) — actual: 2
+- ✅ J. Mahura 1+ blocked shot (model 66%) — actual: 1
 
