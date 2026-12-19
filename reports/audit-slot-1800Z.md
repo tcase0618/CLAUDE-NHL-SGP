@@ -1,82 +1,82 @@
 # Parlay audit — slot-1800Z.json
-Audited 2026-12-14T10:52:12.741381+00:00 against official NHL data · model v20261106-224110
+Audited 2026-12-19T10:52:09.681336+00:00 against official NHL data · model v20261106-224110
 
-**Parlays:** 3 won · 6 lost · 0 pending · 0 void/reprice (of 9)
+**Parlays:** 1 won · 8 lost · 0 pending · 0 void/reprice (of 9)
 
 | Size | Settled | Won | Expected wins (model) | Hit rate | Mean model P | Brier joint | Brier indep |
 |---|---|---|---|---|---|---|---|
-| 3 | 3 | 3 | 1.56 | 100% | 52.0% | 0.231 | 0.254 |
-| 5 | 3 | 0 | 0.81 | 0% | 27.1% | 0.083 | 0.057 |
-| 8 | 3 | 0 | 0.23 | 0% | 7.5% | 0.006 | 0.004 |
+| 3 | 3 | 1 | 1.34 | 33% | 44.7% | 0.223 | 0.216 |
+| 5 | 3 | 0 | 0.58 | 0% | 19.4% | 0.047 | 0.026 |
+| 8 | 3 | 0 | 0.14 | 0% | 4.7% | 0.002 | 0.002 |
 
-**Settled legs:** 31/46 won vs 33.6 expected by the model.
+**Settled legs:** 31/48 won vs 33.3 expected by the model.
 
 _Small samples: a single night cannot validate or refute the model — compare against the 24,535-combination historical validation._
 
-## BOS @ CAR — BOS 1 @ CAR 4 · OFF (REG)
-**3-leg A · 3E Game script** — model 54.8% · break-even -109 → **WON**
-- ✅ CAR +1.5 puck line (model 83%) — actual: 3
-- ✅ C. Clifton 1+ blocked shot (model 81%) — actual: 3
-- ✅ C. McAvoy 1+ blocked shot (model 80%) — actual: 1
+## CHI @ OTT — CHI 5 @ OTT 1 · OFF (REG)
+**3-leg A · 3E Game script** — model 52.9% · break-even -101 → **LOST**
+- ✅ I. Cole 1+ blocked shot (model 82%) — actual: 1
+- ✅ A. Vlasic 1+ blocked shot (model 81%) — actual: 1
+- ❌ OTT +1.5 puck line (model 81%) — actual: -4
 
-**3-leg B · 3D Cross-team scenario** — model 53.1% · break-even -102 → **WON**
-- ✅ M. DiPietro 23+ saves (model 83%) — actual: 32
-- ✅ C. Clifton 1+ blocked shot (model 81%) — actual: 3
-- ✅ S. Jarvis 2+ SOG (model 75%) — actual: 3
+**3-leg B · 3D Cross-team scenario** — model 47.4% · break-even +131 → **WON**
+- ✅ I. Cole 1+ blocked shot (model 82%) — actual: 1
+- ✅ A. Vlasic 1+ blocked shot (model 81%) — actual: 1
+- ✅ T. Chabot 1+ blocked shot (model 74%) — actual: 2
 
-**3-leg C · 3C Goalie workload structure** — model 48.0% · break-even +128 → **WON**
-- ✅ M. DiPietro 23+ saves (model 83%) — actual: 32
-- ✅ S. Jarvis 2+ SOG (model 75%) — actual: 3
-- ✅ S. Aho 2+ SOG (model 71%) — actual: 3
+**3-leg C · 3B Team offensive scenario** — model 33.7% · break-even +221 → **LOST**
+- ✅ T. Stützle 2+ SOG (model 68%) — actual: 3
+- ❌ T. Stützle 1+ point (model 65%) — actual: 0
+- ❌ D. Cozens 2+ SOG (model 69%) — actual: 1
 
-**5-leg A · 5F Game script** — model 33.2% · break-even +226 → **LOST**
-- ✅ CAR +1.5 puck line (model 83%) — actual: 3
-- ✅ CAR team total over 2.5 (model 72%) — actual: 4
-- ✅ C. McAvoy 1+ blocked shot (model 80%) — actual: 1
-- ❌ W. Borgen 1+ blocked shot (model 79%) — actual: 0
-- ✅ S. Aho 1+ point (model 67%) — actual: 1
+**5-leg A · 5A Five-on-five offensive environment** — model 15.0% · break-even +671 → **LOST**
+- ✅ T. Stützle 2+ SOG (model 68%) — actual: 3
+- ❌ T. Stützle 1+ point (model 65%) — actual: 0
+- ❌ D. Cozens 2+ SOG (model 69%) — actual: 1
+- ✅ S. Pinto 2+ SOG (model 64%) — actual: 5
+- ❌ S. Pinto 1+ point (model 54%) — actual: 0
 
-**5-leg B · 5D High-tempo matchup** — model 13.3% · break-even +783 → **LOST**
-- ✅ S. Aho 2+ SOG (model 71%) — actual: 3
-- ❌ L. Stankoven 2+ SOG (model 69%) — actual: 1
-- ❌ A. Svechnikov 2+ SOG (model 69%) — actual: 1
-- ✅ J. Blake 2+ SOG (model 66%) — actual: 3
-- ✅ J. Peterka 2+ SOG (model 58%) — actual: 2
+**5-leg B · 5F Game script** — model 32.6% · break-even +253 → **LOST**
+- ✅ I. Cole 1+ blocked shot (model 82%) — actual: 1
+- ✅ A. Vlasic 1+ blocked shot (model 81%) — actual: 1
+- ❌ OTT +1.5 puck line (model 81%) — actual: -4
+- ❌ OTT team total over 2.5 (model 67%) — actual: 1
+- ❌ T. Stützle 1+ point (model 65%) — actual: 0
 
-**5-leg C · 5F Game script** — model 34.8% · break-even +210 → **LOST**
-- ✅ CAR +1.5 puck line (model 83%) — actual: 3
-- ✅ CAR team total over 2.5 (model 72%) — actual: 4
-- ✅ C. Clifton 1+ blocked shot (model 81%) — actual: 3
-- ✅ C. McAvoy 1+ blocked shot (model 80%) — actual: 1
-- ❌ W. Borgen 1+ blocked shot (model 79%) — actual: 0
+**5-leg C · 5D High-tempo matchup** — model 10.6% · break-even +1061 → **LOST**
+- ❌ D. Cozens 2+ SOG (model 69%) — actual: 1
+- ✅ T. Stützle 2+ SOG (model 68%) — actual: 3
+- ✅ D. Batherson 2+ SOG (model 64%) — actual: 2
+- ✅ S. Pinto 2+ SOG (model 64%) — actual: 5
+- ❌ T. Bertuzzi 2+ SOG (model 54%) — actual: 1
 
-**8-leg A · 8A Shot-dominant game** — model 6.7% · break-even +1775 → **LOST**
-- ✅ M. DiPietro 23+ saves (model 83%) — actual: 32
-- ✅ S. Jarvis 2+ SOG (model 75%) — actual: 3
-- ✅ S. Aho 2+ SOG (model 71%) — actual: 3
-- ❌ A. Svechnikov 2+ SOG (model 69%) — actual: 1
-- ❌ L. Stankoven 2+ SOG (model 69%) — actual: 1
-- ✅ J. Blake 2+ SOG (model 66%) — actual: 3
-- ❌ T. Hall 2+ SOG (model 62%) — actual: 0
-- ❌ S. Gostisbehere 2+ SOG (model 58%) — actual: 0
+**8-leg A · 8D Multi-line production** — model 5.1% · break-even +2447 → **LOST**
+- ✅ T. Chabot 1+ blocked shot (model 74%) — actual: 2
+- ❌ J. Sanderson 1+ blocked shot (model 73%) — actual: 0
+- ❌ W. Kaiser 1+ blocked shot (model 72%) — actual: 0
+- ✅ A. Levshunov 1+ blocked shot (model 69%) — actual: 1
+- ✅ S. Rinzel 1+ blocked shot (model 68%) — actual: 2
+- ✅ A. Zub 1+ blocked shot (model 66%) — actual: 2
+- ✅ S. Pinto 2+ SOG (model 64%) — actual: 5
+- ✅ D. Batherson 2+ SOG (model 64%) — actual: 2
 
-**8-leg B · 8E Goaltender workload game** — model 9.1% · break-even +1189 → **LOST**
-- ❌ W. Borgen 1+ blocked shot (model 79%) — actual: 0
-- ✅ F. Brunet 1+ blocked shot (model 77%) — actual: 4
-- ✅ M. DiPietro 25+ saves (model 73%) — actual: 32
-- ⚪ H. Lindholm 1+ blocked shot (model 74%) — actual: n/a
-- ❌ A. Svechnikov 2+ SOG (model 69%) — actual: 1
-- ❌ L. Stankoven 2+ SOG (model 69%) — actual: 1
-- ✅ M. Lohrei 1+ blocked shot (model 71%) — actual: 1
-- ❌ S. Walker 1+ blocked shot (model 69%) — actual: 0
+**8-leg B · 8D Multi-line production** — model 5.0% · break-even +2511 → **LOST**
+- ✅ T. Chabot 1+ blocked shot (model 74%) — actual: 2
+- ❌ J. Sanderson 1+ blocked shot (model 73%) — actual: 0
+- ❌ W. Kaiser 1+ blocked shot (model 72%) — actual: 0
+- ✅ A. Levshunov 1+ blocked shot (model 69%) — actual: 1
+- ✅ S. Rinzel 1+ blocked shot (model 68%) — actual: 2
+- ✅ A. Zub 1+ blocked shot (model 66%) — actual: 2
+- ✅ T. Kleven 1+ blocked shot (model 66%) — actual: 1
+- ✅ D. Batherson 2+ SOG (model 64%) — actual: 2
 
-**8-leg C · 8E Goaltender workload game** — model 6.9% · break-even +1706 → **LOST**
-- ✅ F. Brunet 1+ blocked shot (model 77%) — actual: 4
-- ✅ M. DiPietro 25+ saves (model 73%) — actual: 32
-- ⚪ H. Lindholm 1+ blocked shot (model 74%) — actual: n/a
-- ✅ J. Blake 2+ SOG (model 66%) — actual: 3
-- ✅ M. Lohrei 1+ blocked shot (model 71%) — actual: 1
-- ❌ S. Walker 1+ blocked shot (model 69%) — actual: 0
-- ❌ T. Hall 2+ SOG (model 62%) — actual: 0
-- ❌ J. Slavin 1+ blocked shot (model 65%) — actual: 0
+**8-leg C · 8D Multi-line production** — model 4.1% · break-even +3260 → **LOST**
+- ❌ J. Sanderson 1+ blocked shot (model 73%) — actual: 0
+- ❌ W. Kaiser 1+ blocked shot (model 72%) — actual: 0
+- ✅ A. Levshunov 1+ blocked shot (model 69%) — actual: 1
+- ✅ S. Rinzel 1+ blocked shot (model 68%) — actual: 2
+- ✅ T. Kleven 1+ blocked shot (model 66%) — actual: 1
+- ✅ A. Zub 1+ blocked shot (model 66%) — actual: 2
+- ✅ J. Sanderson 2+ SOG (model 61%) — actual: 3
+- ✅ L. Glendening 1+ blocked shot (model 60%) — actual: 3
 

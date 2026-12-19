@@ -1,82 +1,82 @@
 # Parlay audit — slot-0100Z.json
-Audited 2026-12-18T10:52:23.323485+00:00 against official NHL data · model v20261106-224110
+Audited 2026-12-19T10:52:11.408682+00:00 against official NHL data · model v20261106-224110
 
 **Parlays:** 4 won · 5 lost · 0 pending · 0 void/reprice (of 9)
 
 | Size | Settled | Won | Expected wins (model) | Hit rate | Mean model P | Brier joint | Brier indep |
 |---|---|---|---|---|---|---|---|
-| 3 | 3 | 1 | 1.55 | 33% | 51.5% | 0.280 | 0.280 |
-| 5 | 3 | 3 | 0.99 | 100% | 33.1% | 0.449 | 0.641 |
-| 8 | 3 | 0 | 0.19 | 0% | 6.4% | 0.006 | 0.002 |
+| 3 | 3 | 2 | 1.46 | 67% | 48.8% | 0.194 | 0.196 |
+| 5 | 3 | 2 | 0.72 | 67% | 24.0% | 0.382 | 0.419 |
+| 8 | 3 | 0 | 0.27 | 0% | 9.1% | 0.010 | 0.006 |
 
-**Settled legs:** 37/48 won vs 34.3 expected by the model.
+**Settled legs:** 43/48 won vs 34.7 expected by the model.
 
 _Small samples: a single night cannot validate or refute the model — compare against the 24,535-combination historical validation._
 
-## DAL @ EDM — DAL 1 @ EDM 5 · OFF (REG)
-**3-leg A · 3E Game script** — model 50.6% · break-even +115 → **LOST**
-- ✅ C. Murphy 1+ blocked shot (model 84%) — actual: 2
-- ❌ E. Lindell 1+ blocked shot (model 82%) — actual: 0
-- ✅ EDM +1.5 puck line (model 73%) — actual: 4
+## ANA @ MIN — ANA 2 @ MIN 3 · OFF (REG)
+**3-leg A · 3E Game script** — model 51.2% · break-even +113 → **WON**
+- ✅ J. Brodin 1+ blocked shot (model 86%) — actual: 1
+- ✅ C. Gauthier 2+ SOG (model 81%) — actual: 2
+- ✅ ANA +1.5 puck line (model 72%) — actual: -1
 
-**3-leg B · 3D Cross-team scenario** — model 55.9% · break-even -114 → **LOST**
-- ✅ C. Murphy 1+ blocked shot (model 84%) — actual: 2
-- ❌ E. Lindell 1+ blocked shot (model 82%) — actual: 0
-- ✅ T. Harley 1+ blocked shot (model 81%) — actual: 1
+**3-leg B · 3D Cross-team scenario** — model 56.3% · break-even -115 → **WON**
+- ✅ J. Brodin 1+ blocked shot (model 86%) — actual: 1
+- ✅ C. Gauthier 2+ SOG (model 81%) — actual: 2
+- ✅ J. LaCombe 1+ blocked shot (model 81%) — actual: 5
 
-**3-leg C · 3A Shot-volume structure** — model 48.1% · break-even +127 → **WON**
-- ✅ L. Draisaitl 2+ SOG (model 80%) — actual: 6
-- ✅ J. Robertson 2+ SOG (model 79%) — actual: 3
-- ✅ C. McDavid 2+ SOG (model 76%) — actual: 4
+**3-leg C · 3B Team offensive scenario** — model 39.0% · break-even +176 → **LOST**
+- ✅ M. Boldy 2+ SOG (model 77%) — actual: 2
+- ✅ J. Eriksson Ek 2+ SOG (model 72%) — actual: 2
+- ❌ Q. Hughes 2+ SOG (model 69%) — actual: 1
 
-**5-leg A · 5A Five-on-five offensive environment** — model 28.4% · break-even +315 → **WON**
-- ✅ L. Draisaitl 2+ SOG (model 80%) — actual: 6
-- ✅ L. Draisaitl 1+ point (model 74%) — actual: 4
-- ✅ C. McDavid 1+ point (model 72%) — actual: 3
-- ✅ C. McDavid 2+ SOG (model 76%) — actual: 4
-- ✅ E. Bouchard 1+ point (model 64%) — actual: 2
+**5-leg A · 5A Five-on-five offensive environment** — model 20.2% · break-even +458 → **LOST**
+- ✅ M. Boldy 2+ SOG (model 77%) — actual: 2
+- ✅ J. Eriksson Ek 2+ SOG (model 72%) — actual: 2
+- ✅ M. Boldy 1+ point (model 65%) — actual: 2
+- ❌ Q. Hughes 2+ SOG (model 69%) — actual: 1
+- ✅ Q. Hughes 1+ point (model 61%) — actual: 1
 
-**5-leg B · 5F Game script** — model 34.8% · break-even +210 → **WON**
-- ✅ L. Draisaitl 1+ point (model 74%) — actual: 4
-- ✅ EDM +1.5 puck line (model 73%) — actual: 4
-- ✅ EDM team total over 2.5 (model 62%) — actual: 5
-- ✅ C. McDavid 1+ point (model 72%) — actual: 3
-- ✅ T. Harley 1+ blocked shot (model 81%) — actual: 1
+**5-leg B · 5F Game script** — model 31.7% · break-even +264 → **WON**
+- ✅ J. Brodin 1+ blocked shot (model 86%) — actual: 1
+- ✅ C. Gauthier 2+ SOG (model 81%) — actual: 2
+- ✅ J. LaCombe 1+ blocked shot (model 81%) — actual: 5
+- ✅ I. Moore 1+ blocked shot (model 77%) — actual: 1
+- ✅ ANA +1.5 puck line (model 72%) — actual: -1
 
-**5-leg C · 5F Game script** — model 36.0% · break-even +199 → **WON**
-- ✅ L. Draisaitl 1+ point (model 74%) — actual: 4
-- ✅ EDM +1.5 puck line (model 73%) — actual: 4
-- ✅ EDM team total over 2.5 (model 62%) — actual: 5
-- ✅ C. McDavid 1+ point (model 72%) — actual: 3
-- ✅ C. Murphy 1+ blocked shot (model 84%) — actual: 2
+**5-leg C · 5A Five-on-five offensive environment** — model 20.0% · break-even +466 → **WON**
+- ✅ M. Boldy 2+ SOG (model 77%) — actual: 2
+- ✅ J. Eriksson Ek 2+ SOG (model 72%) — actual: 2
+- ✅ M. Boldy 1+ point (model 65%) — actual: 2
+- ✅ Q. Hughes 1+ point (model 61%) — actual: 1
+- ✅ J. Eriksson Ek 1+ point (model 57%) — actual: 1
 
-**8-leg A · 8A Shot-dominant game** — model 5.2% · break-even +2365 → **LOST**
-- ✅ L. Draisaitl 2+ SOG (model 80%) — actual: 6
-- ✅ J. Robertson 2+ SOG (model 79%) — actual: 3
-- ✅ C. McDavid 2+ SOG (model 76%) — actual: 4
-- ✅ W. Johnston 2+ SOG (model 72%) — actual: 3
-- ❌ E. Bouchard 2+ SOG (model 69%) — actual: 1
-- ✅ M. Rantanen 2+ SOG (model 63%) — actual: 4
-- ✅ V. Podkolzin 2+ SOG (model 57%) — actual: 2
-- ❌ M. Heiskanen 2+ SOG (model 57%) — actual: 0
+**8-leg A · 8G Game script** — model 12.0% · break-even +840 → **LOST**
+- ✅ J. LaCombe 1+ blocked shot (model 81%) — actual: 5
+- ❌ J. Spurgeon 1+ blocked shot (model 79%) — actual: 0
+- ✅ P. Mintyukov 1+ blocked shot (model 77%) — actual: 2
+- ✅ B. Faber 1+ blocked shot (model 77%) — actual: 3
+- ✅ I. Moore 1+ blocked shot (model 77%) — actual: 1
+- ✅ ANA +1.5 puck line (model 72%) — actual: -1
+- ✅ MIN team total under 3.5 (model 62%) — actual: 3
+- ✅ D. Helleson 1+ blocked shot (model 76%) — actual: 1
 
-**8-leg B · 8G Game script** — model 11.9% · break-even +844 → **LOST**
-- ❌ E. Lindell 1+ blocked shot (model 82%) — actual: 0
-- ✅ J. Robertson 2+ SOG (model 79%) — actual: 3
-- ❌ DAL +1.5 puck line (model 69%) — actual: -4
-- ❌ DAL team total over 2.5 (model 58%) — actual: 1
-- ✅ J. Robertson 1+ point (model 62%) — actual: 1
-- ✅ T. Harley 1+ blocked shot (model 81%) — actual: 1
-- ✅ W. Johnston 2+ SOG (model 72%) — actual: 3
-- ❌ M. Ekholm 1+ blocked shot (model 73%) — actual: 0
+**8-leg B · 8F Cross-team high-event scenario** — model 4.4% · break-even +3015 → **LOST**
+- ❌ Q. Hughes 2+ SOG (model 69%) — actual: 1
+- ✅ M. Boldy 1+ point (model 65%) — actual: 2
+- ✅ Q. Hughes 1+ point (model 61%) — actual: 1
+- ✅ B. Sennecke 2+ SOG (model 68%) — actual: 7
+- ✅ J. Eriksson Ek 1+ point (model 57%) — actual: 1
+- ✅ L. Carlsson 2+ SOG (model 64%) — actual: 2
+- ✅ L. Carlsson 1+ point (model 57%) — actual: 1
+- ✅ B. Sennecke 1+ point (model 56%) — actual: 1
 
-**8-leg C · 8A Shot-dominant game** — model 2.0% · break-even +11417 → **LOST**
-- ✅ W. Johnston 2+ SOG (model 72%) — actual: 3
-- ❌ E. Bouchard 2+ SOG (model 69%) — actual: 1
-- ✅ M. Rantanen 2+ SOG (model 63%) — actual: 4
-- ✅ L. Draisaitl 3+ SOG (model 59%) — actual: 6
-- ❌ M. Heiskanen 2+ SOG (model 57%) — actual: 0
-- ✅ V. Podkolzin 2+ SOG (model 57%) — actual: 2
-- ❌ R. Nugent-Hopkins 2+ SOG (model 55%) — actual: 1
-- ✅ J. Robertson 3+ SOG (model 57%) — actual: 3
+**8-leg C · 8G Game script** — model 11.1% · break-even +924 → **LOST**
+- ❌ J. Spurgeon 1+ blocked shot (model 79%) — actual: 0
+- ✅ B. Faber 1+ blocked shot (model 77%) — actual: 3
+- ✅ P. Mintyukov 1+ blocked shot (model 77%) — actual: 2
+- ✅ I. Moore 1+ blocked shot (model 77%) — actual: 1
+- ✅ MIN +1.5 puck line (model 70%) — actual: 1
+- ✅ ANA team total under 3.5 (model 61%) — actual: 2
+- ✅ S. Solberg 1+ blocked shot (model 76%) — actual: 2
+- ✅ D. Helleson 1+ blocked shot (model 76%) — actual: 1
 
