@@ -1,82 +1,82 @@
 # Parlay audit — slot-0300Z.json
-Audited 2026-12-19T10:52:12.089086+00:00 against official NHL data · model v20261106-224110
+Audited 2026-12-20T10:52:25.266782+00:00 against official NHL data · model v20261106-224110
 
 **Parlays:** 3 won · 6 lost · 0 pending · 0 void/reprice (of 9)
 
 | Size | Settled | Won | Expected wins (model) | Hit rate | Mean model P | Brier joint | Brier indep |
 |---|---|---|---|---|---|---|---|
-| 3 | 3 | 2 | 1.47 | 67% | 48.9% | 0.206 | 0.204 |
-| 5 | 3 | 0 | 0.89 | 0% | 29.6% | 0.093 | 0.034 |
-| 8 | 3 | 1 | 0.28 | 33% | 9.3% | 0.263 | 0.267 |
+| 3 | 3 | 3 | 1.59 | 100% | 53.2% | 0.219 | 0.241 |
+| 5 | 3 | 0 | 0.99 | 0% | 33.2% | 0.112 | 0.069 |
+| 8 | 3 | 0 | 0.16 | 0% | 5.2% | 0.003 | 0.001 |
 
-**Settled legs:** 37/48 won vs 35.0 expected by the model.
+**Settled legs:** 36/46 won vs 32.6 expected by the model.
 
 _Small samples: a single night cannot validate or refute the model — compare against the 24,535-combination historical validation._
 
-## NYI @ VGK — NYI 3 @ VGK 2 · OFF (OT)
-**3-leg A · 3E Game script** — model 52.3% · break-even +102 → **WON**
-- ✅ B. McNabb 1+ blocked shot (model 82%) — actual: 3
-- ✅ J. Eichel 2+ SOG (model 80%) — actual: 5
-- ✅ VGK +1.5 puck line (model 79%) — actual: -1
+## SJS @ VAN — SJS 2 @ VAN 1 · OFF (REG)
+**3-leg A · 3E Game script** — model 52.9% · break-even -101 → **WON**
+- ✅ M. Celebrini 2+ SOG (model 82%) — actual: 3
+- ✅ SJS +1.5 puck line (model 77%) — actual: 1
+- ✅ M. Celebrini 1+ point (model 75%) — actual: 1
 
-**3-leg B · 3D Cross-team scenario** — model 53.1% · break-even -102 → **WON**
-- ✅ B. McNabb 1+ blocked shot (model 82%) — actual: 3
-- ✅ J. Eichel 2+ SOG (model 80%) — actual: 5
-- ✅ I. Sorokin 23+ saves (model 77%) — actual: 36
+**3-leg B · 3D Cross-team scenario** — model 54.3% · break-even -106 → **WON**
+- ✅ M. Celebrini 2+ SOG (model 82%) — actual: 3
+- ✅ E. Pettersson 1+ blocked shot (model 82%) — actual: 4
+- ✅ F. Hronek 1+ blocked shot (model 82%) — actual: 3
 
-**3-leg C · 3C Goalie workload structure** — model 41.5% · break-even +158 → **LOST**
-- ✅ I. Sorokin 23+ saves (model 77%) — actual: 36
-- ✅ M. Marner 2+ SOG (model 71%) — actual: 7
-- ❌ T. Connelly 2+ SOG (model 68%) — actual: 1
+**3-leg C · 3D Cross-team scenario** — model 52.2% · break-even +102 → **WON**
+- ✅ E. Pettersson 1+ blocked shot (model 82%) — actual: 4
+- ✅ F. Hronek 1+ blocked shot (model 82%) — actual: 3
+- ✅ D. Nurse 1+ blocked shot (model 80%) — actual: 1
 
-**5-leg A · 5F Game script** — model 33.7% · break-even +221 → **LOST**
-- ✅ VGK +1.5 puck line (model 79%) — actual: -1
-- ❌ VGK team total over 2.5 (model 68%) — actual: 2
-- ✅ M. Marner 1+ point (model 69%) — actual: 2
-- ✅ J. Eichel 1+ point (model 69%) — actual: 1
-- ✅ A. Pelech 1+ blocked shot (model 79%) — actual: 3
+**5-leg A · 5F Game script** — model 33.6% · break-even +222 → **LOST**
+- ✅ SJS +1.5 puck line (model 77%) — actual: 1
+- ✅ M. Celebrini 1+ point (model 75%) — actual: 1
+- ❌ SJS team total over 2.5 (model 68%) — actual: 2
+- ✅ D. Nurse 1+ blocked shot (model 80%) — actual: 1
+- ✅ J. Trouba 1+ blocked shot (model 78%) — actual: 1
 
-**5-leg B · 5A Five-on-five offensive environment** — model 19.0% · break-even +487 → **LOST**
-- ✅ M. Marner 1+ point (model 69%) — actual: 2
-- ✅ J. Eichel 1+ point (model 69%) — actual: 1
-- ✅ M. Marner 2+ SOG (model 71%) — actual: 7
-- ❌ M. Stone 1+ point (model 61%) — actual: 0
-- ❌ T. Connelly 2+ SOG (model 68%) — actual: 1
+**5-leg B · 5F Game script** — model 37.9% · break-even +183 → **LOST**
+- ✅ SJS +1.5 puck line (model 77%) — actual: 1
+- ✅ M. Celebrini 1+ point (model 75%) — actual: 1
+- ❌ SJS team total over 2.5 (model 68%) — actual: 2
+- ✅ M. Celebrini 2+ SOG (model 82%) — actual: 3
+- ✅ E. Pettersson 1+ blocked shot (model 82%) — actual: 4
 
-**5-leg C · 5F Game script** — model 36.0% · break-even +199 → **LOST**
-- ✅ J. Eichel 2+ SOG (model 80%) — actual: 5
-- ✅ VGK +1.5 puck line (model 79%) — actual: -1
-- ❌ VGK team total over 2.5 (model 68%) — actual: 2
-- ✅ J. Eichel 1+ point (model 69%) — actual: 1
-- ✅ M. Marner 1+ point (model 69%) — actual: 2
+**5-leg C · 5E Balanced cross-team structure** — model 28.0% · break-even +322 → **LOST**
+- ✅ F. Hronek 1+ blocked shot (model 82%) — actual: 3
+- ✅ D. Nurse 1+ blocked shot (model 80%) — actual: 1
+- ✅ J. Trouba 1+ blocked shot (model 78%) — actual: 1
+- ❌ K. Kudryavtsev 1+ blocked shot (model 75%) — actual: 0
+- ✅ J. Oleksiak 1+ blocked shot (model 75%) — actual: 3
 
-**8-leg A · 8D Multi-line production** — model 12.0% · break-even +835 → **LOST**
-- ✅ B. McNabb 1+ blocked shot (model 82%) — actual: 3
-- ✅ A. Pelech 1+ blocked shot (model 79%) — actual: 3
-- ✅ R. Andersson 1+ blocked shot (model 79%) — actual: 1
-- ✅ L. Stanley 1+ blocked shot (model 78%) — actual: 1
-- ✅ M. Schaefer 1+ blocked shot (model 78%) — actual: 1
-- ✅ N. Hanifin 1+ blocked shot (model 77%) — actual: 1
-- ❌ J. Lauzon 1+ blocked shot (model 71%) — actual: 0
-- ✅ M. Marner 2+ SOG (model 71%) — actual: 7
+**8-leg A · 8G Game script** — model 9.0% · break-even +1196 → **LOST**
+- ✅ J. Trouba 1+ blocked shot (model 78%) — actual: 1
+- ❌ SJS team total over 2.5 (model 68%) — actual: 2
+- ❌ Game total over 5.5 (model 61%) — actual: 3
+- ✅ M. Celebrini 1+ assist (model 62%) — actual: 1
+- ❌ K. Kudryavtsev 1+ blocked shot (model 75%) — actual: 0
+- ✅ J. Oleksiak 1+ blocked shot (model 75%) — actual: 3
+- ✅ I. Stenberg 1+ point (model 56%) — actual: 1
+- ✅ W. Smith 1+ point (model 55%) — actual: 1
 
-**8-leg B · 8F Cross-team high-event scenario** — model 4.0% · break-even +3408 → **LOST**
-- ✅ M. Schaefer 2+ SOG (model 71%) — actual: 5
-- ❌ B. Horvat 2+ SOG (model 69%) — actual: 0
-- ❌ T. Connelly 2+ SOG (model 68%) — actual: 1
-- ❌ M. Stone 1+ point (model 61%) — actual: 0
-- ✅ M. Stone 2+ SOG (model 61%) — actual: 3
-- ✅ T. Hertl 2+ SOG (model 65%) — actual: 4
-- ❌ W. Karlsson 2+ SOG (model 64%) — actual: 1
-- ❌ B. Horvat 1+ point (model 58%) — actual: 0
+**8-leg B · 8F Cross-team high-event scenario** — model 3.3% · break-even +4679 → **LOST**
+- ✅ W. Smith 2+ SOG (model 66%) — actual: 2
+- ❌ I. Stenberg 2+ SOG (model 62%) — actual: 1
+- ✅ I. Stenberg 1+ point (model 56%) — actual: 1
+- ✅ W. Smith 1+ point (model 55%) — actual: 1
+- ✅ B. Boeser 2+ SOG (model 63%) — actual: 2
+- ❌ B. Boeser 1+ point (model 62%) — actual: 0
+- ✅ K. Sherwood 2+ SOG (model 65%) — actual: 2
+- ⚪ E. Pettersson 1+ point (model 57%) — actual: n/a
 
-**8-leg C · 8E Goaltender workload game** — model 12.0% · break-even +837 → **WON**
-- ✅ A. Pelech 1+ blocked shot (model 79%) — actual: 3
-- ✅ R. Andersson 1+ blocked shot (model 79%) — actual: 1
-- ✅ M. Schaefer 1+ blocked shot (model 78%) — actual: 1
-- ✅ L. Stanley 1+ blocked shot (model 78%) — actual: 1
-- ✅ I. Sorokin 23+ saves (model 77%) — actual: 36
-- ✅ N. Hanifin 1+ blocked shot (model 77%) — actual: 1
-- ✅ M. Schaefer 2+ SOG (model 71%) — actual: 5
-- ✅ S. Theodore 1+ blocked shot (model 71%) — actual: 3
+**8-leg C · 8F Cross-team high-event scenario** — model 3.2% · break-even +4726 → **LOST**
+- ✅ W. Smith 2+ SOG (model 66%) — actual: 2
+- ❌ I. Stenberg 2+ SOG (model 62%) — actual: 1
+- ✅ I. Stenberg 1+ point (model 56%) — actual: 1
+- ✅ W. Smith 1+ point (model 55%) — actual: 1
+- ✅ B. Boeser 2+ SOG (model 63%) — actual: 2
+- ❌ B. Boeser 1+ point (model 62%) — actual: 0
+- ⚪ E. Pettersson 1+ point (model 57%) — actual: n/a
+- ✅ M. Celebrini 3+ SOG (model 63%) — actual: 3
 

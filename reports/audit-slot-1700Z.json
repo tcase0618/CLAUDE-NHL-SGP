@@ -1,0 +1,499 @@
+{
+ "audited_at": "2026-12-20T10:52:22.986897+00:00",
+ "source": "slot-1700Z.json",
+ "model_version": "v20261106-224110",
+ "counts": {
+  "WON": 1,
+  "LOST": 8,
+  "PENDING": 0,
+  "VOID-REPRICE": 0
+ },
+ "by_size": {
+  "3": {
+   "n": 3,
+   "won": 0,
+   "expected_wins": 1.61112,
+   "hit_rate": 0.0,
+   "mean_p": 0.5370400000000001,
+   "brier": 0.28871425200000006,
+   "logloss": 0.7708081791385325
+  },
+  "5": {
+   "n": 3,
+   "won": 0,
+   "expected_wins": 1.01196,
+   "hit_rate": 0.0,
+   "mean_p": 0.33732,
+   "brier": 0.11559899760000002,
+   "logloss": 0.41359643896769455
+  },
+  "8": {
+   "n": 3,
+   "won": 1,
+   "expected_wins": 0.26174,
+   "hit_rate": 0.3333333333333333,
+   "mean_p": 0.08724666666666665,
+   "brier": 0.31053989293333334,
+   "logloss": 1.096124149350912
+  }
+ },
+ "by_size_independence": {
+  "3": {
+   "n": 3,
+   "won": 0,
+   "expected_wins": 1.600178390540224,
+   "hit_rate": 0.0,
+   "mean_p": 0.5333927968467413,
+   "brier": 0.2848187611224448,
+   "logloss": 0.7629718301562157
+  },
+  "5": {
+   "n": 3,
+   "won": 0,
+   "expected_wins": 0.7014127662445004,
+   "hit_rate": 0.0,
+   "mean_p": 0.2338042554148335,
+   "brier": 0.05579070828208909,
+   "logloss": 0.26729782729271806
+  },
+  "8": {
+   "n": 3,
+   "won": 1,
+   "expected_wins": 0.15228672482113903,
+   "hit_rate": 0.3333333333333333,
+   "mean_p": 0.05076224160704634,
+   "brier": 0.31194414599763093,
+   "logloss": 1.146919785243613
+  }
+ },
+ "legs": {
+  "n": 46,
+  "won": 37,
+  "expected": 33.55836
+ },
+ "parlays": [
+  {
+   "game_id": 2026020567,
+   "game": "BOS@NJD",
+   "state": "OFF",
+   "size": 3,
+   "pick": "A",
+   "family": "3E Game script",
+   "pJoint": 0.5483,
+   "pLower": 0.5210336098849943,
+   "pIndep": 0.54115775644928,
+   "breakEven": -109,
+   "status": "LOST",
+   "legs": [
+    {
+     "text": "C. Clifton 1+ blocked shot",
+     "p": 0.83516,
+     "result": "LOST",
+     "value": 0
+    },
+    {
+     "text": "J. Hughes 2+ SOG",
+     "p": 0.81344,
+     "result": "WON",
+     "value": 3
+    },
+    {
+     "text": "NJD +1.5 puck line",
+     "p": 0.79482,
+     "result": "WON",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "game_id": 2026020567,
+   "game": "BOS@NJD",
+   "state": "OFF",
+   "size": 3,
+   "pick": "B",
+   "family": "3D Cross-team scenario",
+   "pJoint": 0.55034,
+   "pLower": 0.5230736098849943,
+   "pIndep": 0.5500312123344641,
+   "breakEven": -110,
+   "status": "LOST",
+   "legs": [
+    {
+     "text": "C. Clifton 1+ blocked shot",
+     "p": 0.83516,
+     "result": "LOST",
+     "value": 0
+    },
+    {
+     "text": "J. Hughes 2+ SOG",
+     "p": 0.81344,
+     "result": "WON",
+     "value": 3
+    },
+    {
+     "text": "C. McAvoy 1+ blocked shot",
+     "p": 0.80106,
+     "result": "WON",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "game_id": 2026020567,
+   "game": "BOS@NJD",
+   "state": "OFF",
+   "size": 3,
+   "pick": "C",
+   "family": "3E Game script",
+   "pJoint": 0.51248,
+   "pLower": 0.4713845450485359,
+   "pIndep": 0.50898942175648,
+   "breakEven": 112,
+   "status": "LOST",
+   "legs": [
+    {
+     "text": "F. Brunet 1+ blocked shot",
+     "p": 0.8018,
+     "result": "LOST",
+     "value": 0
+    },
+    {
+     "text": "C. McAvoy 1+ blocked shot",
+     "p": 0.80106,
+     "result": "WON",
+     "value": 1
+    },
+    {
+     "text": "NJD +1.5 puck line",
+     "p": 0.79482,
+     "result": "WON",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "game_id": 2026020567,
+   "game": "BOS@NJD",
+   "state": "OFF",
+   "size": 5,
+   "pick": "A",
+   "family": "5F Game script",
+   "pJoint": 0.39738,
+   "pLower": 0.37195199728406303,
+   "pIndep": 0.28119068917049567,
+   "breakEven": 169,
+   "status": "LOST",
+   "legs": [
+    {
+     "text": "NJD +1.5 puck line",
+     "p": 0.79482,
+     "result": "WON",
+     "value": 3
+    },
+    {
+     "text": "NJD team total over 2.5",
+     "p": 0.72188,
+     "result": "WON",
+     "value": 5
+    },
+    {
+     "text": "J. Hughes 2+ SOG",
+     "p": 0.81344,
+     "result": "WON",
+     "value": 3
+    },
+    {
+     "text": "J. Hughes 1+ point",
+     "p": 0.71448,
+     "result": "WON",
+     "value": 1
+    },
+    {
+     "text": "C. Clifton 1+ blocked shot",
+     "p": 0.83516,
+     "result": "LOST",
+     "value": 0
+    }
+   ]
+  },
+  {
+   "game_id": 2026020567,
+   "game": "BOS@NJD",
+   "state": "OFF",
+   "size": 5,
+   "pick": "B",
+   "family": "5F Game script",
+   "pJoint": 0.31128,
+   "pLower": 0.2684776673702255,
+   "pIndep": 0.21241583135779524,
+   "breakEven": 272,
+   "status": "LOST",
+   "legs": [
+    {
+     "text": "NJD team total over 2.5",
+     "p": 0.72188,
+     "result": "WON",
+     "value": 5
+    },
+    {
+     "text": "J. Hughes 1+ point",
+     "p": 0.71448,
+     "result": "WON",
+     "value": 1
+    },
+    {
+     "text": "C. McAvoy 1+ blocked shot",
+     "p": 0.80106,
+     "result": "WON",
+     "value": 1
+    },
+    {
+     "text": "F. Brunet 1+ blocked shot",
+     "p": 0.8018,
+     "result": "LOST",
+     "value": 0
+    },
+    {
+     "text": "Game total over 5.5",
+     "p": 0.63532,
+     "result": "WON",
+     "value": 7
+    }
+   ]
+  },
+  {
+   "game_id": 2026020567,
+   "game": "BOS@NJD",
+   "state": "OFF",
+   "size": 5,
+   "pick": "C",
+   "family": "5F Game script",
+   "pJoint": 0.3033,
+   "pLower": 0.2604976673702255,
+   "pIndep": 0.2078062457162095,
+   "breakEven": 284,
+   "status": "LOST",
+   "legs": [
+    {
+     "text": "NJD team total over 2.5",
+     "p": 0.72188,
+     "result": "WON",
+     "value": 5
+    },
+    {
+     "text": "J. Hughes 1+ point",
+     "p": 0.71448,
+     "result": "WON",
+     "value": 1
+    },
+    {
+     "text": "F. Brunet 1+ blocked shot",
+     "p": 0.8018,
+     "result": "LOST",
+     "value": 0
+    },
+    {
+     "text": "J. Aspirot 1+ blocked shot",
+     "p": 0.79734,
+     "result": "WON",
+     "value": 2
+    },
+    {
+     "text": "Game total over 5.5",
+     "p": 0.63532,
+     "result": "WON",
+     "value": 7
+    }
+   ]
+  },
+  {
+   "game_id": 2026020567,
+   "game": "BOS@NJD",
+   "state": "OFF",
+   "size": 8,
+   "pick": "A",
+   "family": "8G Game script",
+   "pJoint": 0.11016,
+   "pLower": 0.09683910383622854,
+   "pIndep": 0.06013696381534486,
+   "breakEven": 933,
+   "status": "LOST",
+   "legs": [
+    {
+     "text": "J. Aspirot 1+ blocked shot",
+     "p": 0.79734,
+     "result": "WON",
+     "value": 2
+    },
+    {
+     "text": "W. Borgen 1+ blocked shot",
+     "p": 0.77726,
+     "result": "VOID",
+     "value": null
+    },
+    {
+     "text": "J. Siegenthaler 1+ blocked shot",
+     "p": 0.76466,
+     "result": "WON",
+     "value": 3
+    },
+    {
+     "text": "D. Pastrnak 2+ SOG",
+     "p": 0.76074,
+     "result": "WON",
+     "value": 4
+    },
+    {
+     "text": "T. Meier 2+ SOG",
+     "p": 0.75062,
+     "result": "WON",
+     "value": 2
+    },
+    {
+     "text": "Game total over 5.5",
+     "p": 0.63532,
+     "result": "WON",
+     "value": 7
+    },
+    {
+     "text": "D. Pastrnak 1+ point",
+     "p": 0.62314,
+     "result": "WON",
+     "value": 1
+    },
+    {
+     "text": "BOS team total over 2.5",
+     "p": 0.56116,
+     "result": "LOST",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "game_id": 2026020567,
+   "game": "BOS@NJD",
+   "state": "OFF",
+   "size": 8,
+   "pick": "B",
+   "family": "8G Game script",
+   "pJoint": 0.10474,
+   "pLower": 0.09141910383622855,
+   "pIndep": 0.05603564142232627,
+   "breakEven": 994,
+   "status": "LOST",
+   "legs": [
+    {
+     "text": "J. Aspirot 1+ blocked shot",
+     "p": 0.79734,
+     "result": "WON",
+     "value": 2
+    },
+    {
+     "text": "W. Borgen 1+ blocked shot",
+     "p": 0.77726,
+     "result": "VOID",
+     "value": null
+    },
+    {
+     "text": "J. Siegenthaler 1+ blocked shot",
+     "p": 0.76466,
+     "result": "WON",
+     "value": 3
+    },
+    {
+     "text": "D. Pastrnak 2+ SOG",
+     "p": 0.76074,
+     "result": "WON",
+     "value": 4
+    },
+    {
+     "text": "T. Meier 2+ SOG",
+     "p": 0.75062,
+     "result": "WON",
+     "value": 2
+    },
+    {
+     "text": "D. Pastrnak 1+ point",
+     "p": 0.62314,
+     "result": "WON",
+     "value": 1
+    },
+    {
+     "text": "BOS team total over 2.5",
+     "p": 0.56116,
+     "result": "LOST",
+     "value": 2
+    },
+    {
+     "text": "BOS +1.5 puck line",
+     "p": 0.59106,
+     "result": "LOST",
+     "value": -3
+    }
+   ]
+  },
+  {
+   "game_id": 2026020567,
+   "game": "BOS@NJD",
+   "state": "OFF",
+   "size": 8,
+   "pick": "C",
+   "family": "8F Cross-team high-event scenario",
+   "pJoint": 0.04684,
+   "pLower": 0.03526195177535315,
+   "pIndep": 0.03611411958346791,
+   "breakEven": 2736,
+   "status": "WON",
+   "legs": [
+    {
+     "text": "D. Pastrnak 2+ SOG",
+     "p": 0.76074,
+     "result": "WON",
+     "value": 4
+    },
+    {
+     "text": "T. Meier 2+ SOG",
+     "p": 0.75062,
+     "result": "WON",
+     "value": 2
+    },
+    {
+     "text": "N. Hischier 2+ SOG",
+     "p": 0.66174,
+     "result": "WON",
+     "value": 4
+    },
+    {
+     "text": "D. Pastrnak 1+ point",
+     "p": 0.62314,
+     "result": "WON",
+     "value": 1
+    },
+    {
+     "text": "L. Evangelista 2+ SOG",
+     "p": 0.64054,
+     "result": "WON",
+     "value": 3
+    },
+    {
+     "text": "N. Hischier 1+ point",
+     "p": 0.58582,
+     "result": "WON",
+     "value": 1
+    },
+    {
+     "text": "D. Hamilton 2+ SOG",
+     "p": 0.64738,
+     "result": "WON",
+     "value": 4
+    },
+    {
+     "text": "M. Geekie 2+ SOG",
+     "p": 0.63078,
+     "result": "WON",
+     "value": 3
+    }
+   ]
+  }
+ ]
+}
