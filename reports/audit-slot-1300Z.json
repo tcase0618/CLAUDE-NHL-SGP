@@ -1,0 +1,499 @@
+{
+ "audited_at": "2026-12-21T10:52:11.378282+00:00",
+ "source": "slot-1300Z.json",
+ "model_version": "v20261106-224110",
+ "counts": {
+  "WON": 0,
+  "LOST": 9,
+  "PENDING": 0,
+  "VOID-REPRICE": 0
+ },
+ "by_size": {
+  "3": {
+   "n": 3,
+   "won": 0,
+   "expected_wins": 1.28614,
+   "hit_rate": 0.0,
+   "mean_p": 0.42871333333333334,
+   "brier": 0.1904819852,
+   "logloss": 0.5697829537910543
+  },
+  "5": {
+   "n": 3,
+   "won": 0,
+   "expected_wins": 0.55524,
+   "hit_rate": 0.0,
+   "mean_p": 0.18508,
+   "brier": 0.041873170666666674,
+   "logloss": 0.2107223634952449
+  },
+  "8": {
+   "n": 3,
+   "won": 0,
+   "expected_wins": 0.12854,
+   "hit_rate": 0.0,
+   "mean_p": 0.042846666666666665,
+   "brier": 0.0018552609333333332,
+   "logloss": 0.043802255825722204
+  }
+ },
+ "by_size_independence": {
+  "3": {
+   "n": 3,
+   "won": 0,
+   "expected_wins": 1.257021626225024,
+   "hit_rate": 0.0,
+   "mean_p": 0.4190072087416747,
+   "brier": 0.18455713948191968,
+   "logloss": 0.5558080111701473
+  },
+  "5": {
+   "n": 3,
+   "won": 0,
+   "expected_wins": 0.4175159550589108,
+   "hit_rate": 0.0,
+   "mean_p": 0.13917198501963693,
+   "brier": 0.022228591897591646,
+   "logloss": 0.15185160967508085
+  },
+  "8": {
+   "n": 3,
+   "won": 0,
+   "expected_wins": 0.12137153779382989,
+   "hit_rate": 0.0,
+   "mean_p": 0.04045717926460996,
+   "brier": 0.0016480813208965223,
+   "logloss": 0.04130446169971577
+  }
+ },
+ "legs": {
+  "n": 48,
+  "won": 31,
+  "expected": 32.89174
+ },
+ "parlays": [
+  {
+   "game_id": 2026020577,
+   "game": "OTT@CHI",
+   "state": "OFF",
+   "size": 3,
+   "pick": "A",
+   "family": "3E Game script",
+   "pJoint": 0.51142,
+   "pLower": 0.4703245450485358,
+   "pIndep": 0.511847767187136,
+   "breakEven": 113,
+   "status": "LOST",
+   "legs": [
+    {
+     "text": "I. Cole 1+ blocked shot",
+     "p": 0.8008,
+     "result": "WON",
+     "value": 1
+    },
+    {
+     "text": "A. Vlasic 1+ blocked shot",
+     "p": 0.79864,
+     "result": "LOST",
+     "value": 0
+    },
+    {
+     "text": "OTT +1.5 puck line",
+     "p": 0.79724,
+     "result": "WON",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "game_id": 2026020577,
+   "game": "OTT@CHI",
+   "state": "OFF",
+   "size": 3,
+   "pick": "B",
+   "family": "3D Cross-team scenario",
+   "pJoint": 0.45736,
+   "pLower": 0.4299697219347661,
+   "pIndep": 0.4563760743248,
+   "breakEven": 133,
+   "status": "LOST",
+   "legs": [
+    {
+     "text": "I. Cole 1+ blocked shot",
+     "p": 0.8008,
+     "result": "WON",
+     "value": 1
+    },
+    {
+     "text": "A. Vlasic 1+ blocked shot",
+     "p": 0.79864,
+     "result": "LOST",
+     "value": 0
+    },
+    {
+     "text": "J. Sanderson 1+ blocked shot",
+     "p": 0.7164,
+     "result": "WON",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "game_id": 2026020577,
+   "game": "OTT@CHI",
+   "state": "OFF",
+   "size": 3,
+   "pick": "C",
+   "family": "3B Team offensive scenario",
+   "pJoint": 0.31736,
+   "pLower": 0.29164656811704964,
+   "pIndep": 0.28879778471308803,
+   "breakEven": 243,
+   "status": "LOST",
+   "legs": [
+    {
+     "text": "T. St\u00fctzle 2+ SOG",
+     "p": 0.67068,
+     "result": "WON",
+     "value": 2
+    },
+    {
+     "text": "T. St\u00fctzle 1+ point",
+     "p": 0.64072,
+     "result": "WON",
+     "value": 2
+    },
+    {
+     "text": "D. Cozens 2+ SOG",
+     "p": 0.67108,
+     "result": "LOST",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "game_id": 2026020577,
+   "game": "OTT@CHI",
+   "state": "OFF",
+   "size": 5,
+   "pick": "A",
+   "family": "5A Five-on-five offensive environment",
+   "pJoint": 0.13828,
+   "pLower": 0.11827309306170374,
+   "pIndep": 0.09738452600177921,
+   "breakEven": 746,
+   "status": "LOST",
+   "legs": [
+    {
+     "text": "T. St\u00fctzle 2+ SOG",
+     "p": 0.67068,
+     "result": "WON",
+     "value": 2
+    },
+    {
+     "text": "T. St\u00fctzle 1+ point",
+     "p": 0.64072,
+     "result": "WON",
+     "value": 2
+    },
+    {
+     "text": "D. Cozens 2+ SOG",
+     "p": 0.67108,
+     "result": "LOST",
+     "value": 1
+    },
+    {
+     "text": "S. Pinto 2+ SOG",
+     "p": 0.63798,
+     "result": "WON",
+     "value": 2
+    },
+    {
+     "text": "S. Pinto 1+ point",
+     "p": 0.53264,
+     "result": "LOST",
+     "value": 0
+    }
+   ]
+  },
+  {
+   "game_id": 2026020577,
+   "game": "OTT@CHI",
+   "state": "OFF",
+   "size": 5,
+   "pick": "B",
+   "family": "5F Game script",
+   "pJoint": 0.3074,
+   "pLower": 0.2645976673702255,
+   "pIndep": 0.21465492524416,
+   "breakEven": 278,
+   "status": "LOST",
+   "legs": [
+    {
+     "text": "I. Cole 1+ blocked shot",
+     "p": 0.8008,
+     "result": "WON",
+     "value": 1
+    },
+    {
+     "text": "A. Vlasic 1+ blocked shot",
+     "p": 0.79864,
+     "result": "LOST",
+     "value": 0
+    },
+    {
+     "text": "OTT +1.5 puck line",
+     "p": 0.79724,
+     "result": "WON",
+     "value": 3
+    },
+    {
+     "text": "OTT team total over 2.5",
+     "p": 0.65742,
+     "result": "WON",
+     "value": 5
+    },
+    {
+     "text": "T. St\u00fctzle 1+ point",
+     "p": 0.64072,
+     "result": "WON",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "game_id": 2026020577,
+   "game": "OTT@CHI",
+   "state": "OFF",
+   "size": 5,
+   "pick": "C",
+   "family": "5D High-tempo matchup",
+   "pJoint": 0.10956,
+   "pLower": 0.08928881012198232,
+   "pIndep": 0.1054765038129716,
+   "breakEven": 1020,
+   "status": "LOST",
+   "legs": [
+    {
+     "text": "D. Cozens 2+ SOG",
+     "p": 0.67108,
+     "result": "LOST",
+     "value": 1
+    },
+    {
+     "text": "T. St\u00fctzle 2+ SOG",
+     "p": 0.67068,
+     "result": "WON",
+     "value": 2
+    },
+    {
+     "text": "S. Pinto 2+ SOG",
+     "p": 0.63798,
+     "result": "WON",
+     "value": 2
+    },
+    {
+     "text": "D. Batherson 2+ SOG",
+     "p": 0.62778,
+     "result": "WON",
+     "value": 4
+    },
+    {
+     "text": "F. Nazar 2+ SOG",
+     "p": 0.57724,
+     "result": "WON",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "game_id": 2026020577,
+   "game": "OTT@CHI",
+   "state": "OFF",
+   "size": 8,
+   "pick": "A",
+   "family": "8D Multi-line production",
+   "pJoint": 0.0462,
+   "pLower": 0.03462195177535315,
+   "pIndep": 0.04271151930297316,
+   "breakEven": 2788,
+   "status": "LOST",
+   "legs": [
+    {
+     "text": "J. Sanderson 1+ blocked shot",
+     "p": 0.7164,
+     "result": "WON",
+     "value": 2
+    },
+    {
+     "text": "W. Kaiser 1+ blocked shot",
+     "p": 0.71406,
+     "result": "LOST",
+     "value": 0
+    },
+    {
+     "text": "T. Chabot 1+ blocked shot",
+     "p": 0.71012,
+     "result": "WON",
+     "value": 2
+    },
+    {
+     "text": "A. Zub 1+ blocked shot",
+     "p": 0.6699,
+     "result": "LOST",
+     "value": 0
+    },
+    {
+     "text": "A. Levshunov 1+ blocked shot",
+     "p": 0.67878,
+     "result": "WON",
+     "value": 1
+    },
+    {
+     "text": "S. Rinzel 1+ blocked shot",
+     "p": 0.6698,
+     "result": "LOST",
+     "value": 0
+    },
+    {
+     "text": "D. Batherson 2+ SOG",
+     "p": 0.62778,
+     "result": "WON",
+     "value": 4
+    },
+    {
+     "text": "L. Glendening 1+ blocked shot",
+     "p": 0.63252,
+     "result": "WON",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "game_id": 2026020577,
+   "game": "OTT@CHI",
+   "state": "OFF",
+   "size": 8,
+   "pick": "B",
+   "family": "8D Multi-line production",
+   "pJoint": 0.04572,
+   "pLower": 0.034141951775353147,
+   "pIndep": 0.04295429034865129,
+   "breakEven": 2829,
+   "status": "LOST",
+   "legs": [
+    {
+     "text": "J. Sanderson 1+ blocked shot",
+     "p": 0.7164,
+     "result": "WON",
+     "value": 2
+    },
+    {
+     "text": "W. Kaiser 1+ blocked shot",
+     "p": 0.71406,
+     "result": "LOST",
+     "value": 0
+    },
+    {
+     "text": "T. Chabot 1+ blocked shot",
+     "p": 0.71012,
+     "result": "WON",
+     "value": 2
+    },
+    {
+     "text": "A. Zub 1+ blocked shot",
+     "p": 0.6699,
+     "result": "LOST",
+     "value": 0
+    },
+    {
+     "text": "A. Levshunov 1+ blocked shot",
+     "p": 0.67878,
+     "result": "WON",
+     "value": 1
+    },
+    {
+     "text": "S. Rinzel 1+ blocked shot",
+     "p": 0.6698,
+     "result": "LOST",
+     "value": 0
+    },
+    {
+     "text": "S. Pinto 2+ SOG",
+     "p": 0.63798,
+     "result": "WON",
+     "value": 2
+    },
+    {
+     "text": "D. Batherson 2+ SOG",
+     "p": 0.62778,
+     "result": "WON",
+     "value": 4
+    }
+   ]
+  },
+  {
+   "game_id": 2026020577,
+   "game": "OTT@CHI",
+   "state": "OFF",
+   "size": 8,
+   "pick": "C",
+   "family": "8D Multi-line production",
+   "pJoint": 0.03662,
+   "pLower": 0.02502315719088618,
+   "pIndep": 0.03570572814220544,
+   "breakEven": 3896,
+   "status": "LOST",
+   "legs": [
+    {
+     "text": "W. Kaiser 1+ blocked shot",
+     "p": 0.71406,
+     "result": "LOST",
+     "value": 0
+    },
+    {
+     "text": "T. Chabot 1+ blocked shot",
+     "p": 0.71012,
+     "result": "WON",
+     "value": 2
+    },
+    {
+     "text": "A. Levshunov 1+ blocked shot",
+     "p": 0.67878,
+     "result": "WON",
+     "value": 1
+    },
+    {
+     "text": "A. Zub 1+ blocked shot",
+     "p": 0.6699,
+     "result": "LOST",
+     "value": 0
+    },
+    {
+     "text": "S. Rinzel 1+ blocked shot",
+     "p": 0.6698,
+     "result": "LOST",
+     "value": 0
+    },
+    {
+     "text": "T. Kleven 1+ blocked shot",
+     "p": 0.64554,
+     "result": "WON",
+     "value": 1
+    },
+    {
+     "text": "L. Glendening 1+ blocked shot",
+     "p": 0.63252,
+     "result": "WON",
+     "value": 3
+    },
+    {
+     "text": "J. Sanderson 2+ SOG",
+     "p": 0.59916,
+     "result": "LOST",
+     "value": 1
+    }
+   ]
+  }
+ ]
+}
