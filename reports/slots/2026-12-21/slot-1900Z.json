@@ -1,0 +1,652 @@
+{
+ "generated_at": "2026-12-21T18:02:35.297Z",
+ "model_version": "v20261106-224110",
+ "data_through": "2026-12-21 01:00:00+00:00",
+ "sims": 50000,
+ "games": [
+  {
+   "game_id": 2026020585,
+   "start_utc": "2026-12-21 19:00:00+00:00",
+   "away": "WSH",
+   "home": "TOR",
+   "sizes": {
+    "3": {
+     "evaluated": 13903,
+     "verified": 96,
+     "finalists": 96,
+     "exposureCap": 2,
+     "picks": [
+      {
+       "family": "3E Game script",
+       "legs": [
+        {
+         "text": "J. McCabe 1+ blocked shot",
+         "p": 0.8462,
+         "player_id": 8476931,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "M. Fehérváry 1+ blocked shot",
+         "p": 0.80668,
+         "player_id": 8480796,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "TOR +1.5 puck line",
+         "p": 0.70938,
+         "player_id": "TEAM:TOR",
+         "stat": "PL",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        }
+       ],
+       "pJoint": 0.47812,
+       "pLower": 0.43702454504853583,
+       "verified": true,
+       "pIndep": 0.47810625955055996,
+       "lift": 1.0000287393213654,
+       "breakEven": 129,
+       "mcHits": 23906,
+       "scenario": {
+        "n": 23906,
+        "shots": 58.69819292227893,
+        "goals": 6.583284531080063,
+        "ppg": 1.3254413118045678,
+        "margin": 1.4163808248975154,
+        "pace": 1.000271461391054
+       }
+      },
+      {
+       "family": "3D Cross-team scenario",
+       "legs": [
+        {
+         "text": "J. McCabe 1+ blocked shot",
+         "p": 0.8462,
+         "player_id": 8476931,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "M. Fehérváry 1+ blocked shot",
+         "p": 0.80668,
+         "player_id": 8480796,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "A. Matthews 2+ SOG",
+         "p": 0.7811,
+         "player_id": 8479318,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        }
+       ],
+       "pJoint": 0.5279,
+       "pLower": 0.5006336098849943,
+       "verified": true,
+       "pIndep": 0.5269548678143999,
+       "lift": 1.0017935733083179,
+       "breakEven": -100,
+       "mcHits": 26395,
+       "scenario": {
+        "n": 26395,
+        "shots": 59.70752036370525,
+        "goals": 6.8002273157795035,
+        "ppg": 1.3741996590263308,
+        "margin": 0.19935593862473952,
+        "pace": 1.002493970862481
+       }
+      },
+      {
+       "family": "3A Shot-volume structure",
+       "legs": [
+        {
+         "text": "A. Matthews 2+ SOG",
+         "p": 0.7811,
+         "player_id": 8479318,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "D. Raddysh 2+ SOG",
+         "p": 0.74076,
+         "player_id": 8478178,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "R. Leonard 2+ SOG",
+         "p": 0.6949,
+         "player_id": 8484186,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        }
+       ],
+       "pJoint": 0.40502,
+       "pLower": 0.3776297219347661,
+       "verified": true,
+       "pIndep": 0.4019245267968,
+       "lift": 1.007701628034173,
+       "breakEven": 165,
+       "mcHits": 20251,
+       "scenario": {
+        "n": 20251,
+        "shots": 61.53231939163498,
+        "goals": 6.994716310305664,
+        "ppg": 1.435534047701348,
+        "margin": 0.16591773245765642,
+        "pace": 1.0073145714096243
+       }
+      }
+     ]
+    },
+    "5": {
+     "evaluated": 20850,
+     "verified": 103,
+     "finalists": 103,
+     "exposureCap": 3,
+     "picks": [
+      {
+       "family": "5F Game script",
+       "legs": [
+        {
+         "text": "J. McCabe 1+ blocked shot",
+         "p": 0.8462,
+         "player_id": 8476931,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "TOR +1.5 puck line",
+         "p": 0.70938,
+         "player_id": "TEAM:TOR",
+         "stat": "PL",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "TOR team total over 2.5",
+         "p": 0.67174,
+         "player_id": "TEAM:TOR",
+         "stat": "TT",
+         "line": 2.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "A. Matthews 2+ SOG",
+         "p": 0.7811,
+         "player_id": 8479318,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "A. Matthews 1+ point",
+         "p": 0.64588,
+         "player_id": 8479318,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        }
+       ],
+       "pJoint": 0.32228,
+       "pLower": 0.2794776673702255,
+       "verified": true,
+       "pIndep": 0.20161621388039716,
+       "lift": 1.5984825515629564,
+       "breakEven": 258,
+       "mcHits": 16114,
+       "scenario": {
+        "n": 16114,
+        "shots": 60.469343428074964,
+        "goals": 7.533325058954946,
+        "ppg": 1.5654710189896983,
+        "margin": 1.9062926647635596,
+        "pace": 1.0040349166313678
+       }
+      },
+      {
+       "family": "5F Game script",
+       "legs": [
+        {
+         "text": "TOR +1.5 puck line",
+         "p": 0.70938,
+         "player_id": "TEAM:TOR",
+         "stat": "PL",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "TOR team total over 2.5",
+         "p": 0.67174,
+         "player_id": "TEAM:TOR",
+         "stat": "TT",
+         "line": 2.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "M. Fehérváry 1+ blocked shot",
+         "p": 0.80668,
+         "player_id": 8480796,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "M. Roy 1+ blocked shot",
+         "p": 0.77842,
+         "player_id": 8478911,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "R. Sandin 1+ blocked shot",
+         "p": 0.77828,
+         "player_id": 8480873,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        }
+       ],
+       "pJoint": 0.28584,
+       "pLower": 0.24303766737022547,
+       "verified": true,
+       "pIndep": 0.23122845962776115,
+       "lift": 1.2361800120112991,
+       "breakEven": 311,
+       "mcHits": 14292,
+       "scenario": {
+        "n": 14292,
+        "shots": 59.750629722921914,
+        "goals": 7.283375314861461,
+        "ppg": 1.466484746711447,
+        "margin": 1.7426532325776658,
+        "pace": 1.0022186580998471
+       }
+      },
+      {
+       "family": "5E Balanced cross-team structure",
+       "legs": [
+        {
+         "text": "M. Roy 1+ blocked shot",
+         "p": 0.77842,
+         "player_id": 8478911,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "R. Sandin 1+ blocked shot",
+         "p": 0.77828,
+         "player_id": 8480873,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "M. Rielly 1+ blocked shot",
+         "p": 0.76266,
+         "player_id": 8476853,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "D. Raddysh 2+ SOG",
+         "p": 0.74076,
+         "player_id": 8478178,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "T. Stecher 1+ blocked shot",
+         "p": 0.72776,
+         "player_id": 8479442,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        }
+       ],
+       "pJoint": 0.24722,
+       "pLower": 0.2239320977281403,
+       "verified": true,
+       "pIndep": 0.24729633665410852,
+       "lift": 0.9996913150629672,
+       "breakEven": 347,
+       "mcHits": 12361,
+       "scenario": {
+        "n": 12361,
+        "shots": 60.087371571879295,
+        "goals": 6.811018526009223,
+        "ppg": 1.3840304182509506,
+        "margin": 0.2005501173044252,
+        "pace": 1.0036043726687156
+       }
+      }
+     ]
+    },
+    "8": {
+     "evaluated": 16884,
+     "verified": 96,
+     "finalists": 96,
+     "exposureCap": 3,
+     "picks": [
+      {
+       "family": "8G Game script",
+       "legs": [
+        {
+         "text": "TOR team total over 2.5",
+         "p": 0.67174,
+         "player_id": "TEAM:TOR",
+         "stat": "TT",
+         "line": 2.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "Game total over 5.5",
+         "p": 0.65816,
+         "player_id": "GAME",
+         "stat": "GT",
+         "line": 5.5,
+         "side": "over",
+         "team": -1
+        },
+        {
+         "text": "A. Matthews 1+ point",
+         "p": 0.64588,
+         "player_id": 8479318,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "D. Raddysh 2+ SOG",
+         "p": 0.74076,
+         "player_id": 8478178,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "D. Raddysh 1+ point",
+         "p": 0.61108,
+         "player_id": 8478178,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "M. Roy 1+ blocked shot",
+         "p": 0.77842,
+         "player_id": 8478911,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "R. Sandin 1+ blocked shot",
+         "p": 0.77828,
+         "player_id": 8480873,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "M. Rielly 1+ blocked shot",
+         "p": 0.76266,
+         "player_id": 8476853,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        }
+       ],
+       "pJoint": 0.1202,
+       "pLower": 0.10687910383622855,
+       "verified": true,
+       "pIndep": 0.059199584059101876,
+       "lift": 2.030419671192257,
+       "breakEven": 836,
+       "mcHits": 6010,
+       "scenario": {
+        "n": 6010,
+        "shots": 62.40648918469218,
+        "goals": 8.696006655574044,
+        "ppg": 1.853910149750416,
+        "margin": 1.4497504159733776,
+        "pace": 1.0071788508761148
+       }
+      },
+      {
+       "family": "8D Multi-line production",
+       "legs": [
+        {
+         "text": "M. Rielly 1+ blocked shot",
+         "p": 0.76266,
+         "player_id": 8476853,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "T. Stecher 1+ blocked shot",
+         "p": 0.72776,
+         "player_id": 8479442,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "V. Desharnais 1+ blocked shot",
+         "p": 0.7175,
+         "player_id": 8479576,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "B. Danford 1+ blocked shot",
+         "p": 0.7084,
+         "player_id": 8484805,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "R. Leonard 2+ SOG",
+         "p": 0.6949,
+         "player_id": 8484186,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "C. Hutson 2+ SOG",
+         "p": 0.68608,
+         "player_id": 8484873,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "K. Marchenko 2+ SOG",
+         "p": 0.68242,
+         "player_id": 8480893,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "W. Nylander 2+ SOG",
+         "p": 0.66268,
+         "player_id": 8477939,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        }
+       ],
+       "pJoint": 0.06236,
+       "pLower": 0.05078195177535315,
+       "verified": true,
+       "pIndep": 0.05939830483865376,
+       "lift": 1.049861610855583,
+       "breakEven": 1869,
+       "mcHits": 3118,
+       "scenario": {
+        "n": 3118,
+        "shots": 63.61128928800513,
+        "goals": 7.197883258499038,
+        "ppg": 1.4785118665811419,
+        "margin": 0.07408595253367543,
+        "pace": 1.0112564856039552
+       }
+      },
+      {
+       "family": "8F Cross-team high-event scenario",
+       "legs": [
+        {
+         "text": "K. Marchenko 2+ SOG",
+         "p": 0.68242,
+         "player_id": 8480893,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "A. Matthews 1+ point",
+         "p": 0.64588,
+         "player_id": 8479318,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "K. Marchenko 1+ point",
+         "p": 0.5805,
+         "player_id": 8480893,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "D. Raddysh 1+ point",
+         "p": 0.61108,
+         "player_id": 8478178,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "W. Nylander 1+ point",
+         "p": 0.57152,
+         "player_id": 8477939,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "C. Hutson 2+ SOG",
+         "p": 0.68608,
+         "player_id": 8484873,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "R. Leonard 2+ SOG",
+         "p": 0.6949,
+         "player_id": 8484186,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "A. Tuch 2+ SOG",
+         "p": 0.65032,
+         "player_id": 8477949,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        }
+       ],
+       "pJoint": 0.04662,
+       "pLower": 0.03504195177535315,
+       "verified": true,
+       "pIndep": 0.02769878572055026,
+       "lift": 1.6831062729732493,
+       "breakEven": 2754,
+       "mcHits": 2331,
+       "scenario": {
+        "n": 2331,
+        "shots": 65.37666237666238,
+        "goals": 8.97983697983698,
+        "ppg": 2.0699270699270698,
+        "margin": 1.6456456456456456,
+        "pace": 1.0157137686272437
+       }
+      }
+     ]
+    }
+   }
+  }
+ ]
+}
