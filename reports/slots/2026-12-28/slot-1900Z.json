@@ -1,0 +1,652 @@
+{
+ "generated_at": "2026-12-28T18:02:24.492Z",
+ "model_version": "v20261106-224110",
+ "data_through": "2026-12-28 01:00:00+00:00",
+ "sims": 50000,
+ "games": [
+  {
+   "game_id": 2026020619,
+   "start_utc": "2026-12-28 19:00:00+00:00",
+   "away": "VGK",
+   "home": "MIN",
+   "sizes": {
+    "3": {
+     "evaluated": 13603,
+     "verified": 120,
+     "finalists": 120,
+     "exposureCap": 2,
+     "picks": [
+      {
+       "family": "3E Game script",
+       "legs": [
+        {
+         "text": "J. Brodin 1+ blocked shot",
+         "p": 0.85988,
+         "player_id": 8476463,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "B. McNabb 1+ blocked shot",
+         "p": 0.83538,
+         "player_id": 8475188,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "MIN +1.5 puck line",
+         "p": 0.7216,
+         "player_id": "TEAM:MIN",
+         "stat": "PL",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        }
+       ],
+       "pJoint": 0.5165,
+       "pLower": 0.4754045450485358,
+       "verified": true,
+       "pIndep": 0.517080615234568,
+       "lift": 0.9988771282127745,
+       "breakEven": 110,
+       "mcHits": 25825,
+       "scenario": {
+        "n": 25825,
+        "shots": 54.91461761858664,
+        "goals": 6.208596321393998,
+        "ppg": 1.2054211035818005,
+        "margin": 1.3589545014520814,
+        "pace": 0.999956166395721
+       }
+      },
+      {
+       "family": "3D Cross-team scenario",
+       "legs": [
+        {
+         "text": "J. Brodin 1+ blocked shot",
+         "p": 0.85988,
+         "player_id": 8476463,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "B. McNabb 1+ blocked shot",
+         "p": 0.83538,
+         "player_id": 8475188,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "J. Spurgeon 1+ blocked shot",
+         "p": 0.80964,
+         "player_id": 8474716,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        }
+       ],
+       "pJoint": 0.58082,
+       "pLower": 0.5535536098849942,
+       "verified": true,
+       "pIndep": 0.579766599049176,
+       "lift": 1.0018169397004786,
+       "breakEven": -124,
+       "mcHits": 29041,
+       "scenario": {
+        "n": 29041,
+        "shots": 55.1502703074963,
+        "goals": 6.354980889087841,
+        "ppg": 1.2475121380117764,
+        "margin": 0.12695843807031437,
+        "pace": 1.0008434760070144
+       }
+      },
+      {
+       "family": "3C Goalie workload structure",
+       "legs": [
+        {
+         "text": "M. Boldy 2+ SOG",
+         "p": 0.77974,
+         "player_id": 8481557,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "J. Eriksson Ek 2+ SOG",
+         "p": 0.72974,
+         "player_id": 8478493,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "C. Hart 23+ saves",
+         "p": 0.6513485636535212,
+         "player_id": 8479394,
+         "stat": "SV",
+         "line": 22.5,
+         "side": "over",
+         "team": 1
+        }
+       ],
+       "pJoint": 0.4308293453922817,
+       "pLower": 0.4034390673270478,
+       "verified": true,
+       "pIndep": 0.3718551736561055,
+       "lift": 1.1585944634206327,
+       "breakEven": 148,
+       "mcHits": 19626,
+       "scenario": {
+        "n": 19626,
+        "shots": 59.239376337511466,
+        "goals": 6.5686334454295325,
+        "ppg": 1.308468358300214,
+        "margin": 0.35646591256496485,
+        "pace": 1.0099276307767944
+       }
+      }
+     ]
+    },
+    "5": {
+     "evaluated": 20912,
+     "verified": 108,
+     "finalists": 108,
+     "exposureCap": 3,
+     "picks": [
+      {
+       "family": "5A Five-on-five offensive environment",
+       "legs": [
+        {
+         "text": "M. Boldy 2+ SOG",
+         "p": 0.77974,
+         "player_id": 8481557,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "M. Boldy 1+ point",
+         "p": 0.65226,
+         "player_id": 8481557,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "K. Kaprizov 1+ point",
+         "p": 0.67734,
+         "player_id": 8478864,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "J. Eriksson Ek 2+ SOG",
+         "p": 0.72974,
+         "player_id": 8478493,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "Q. Hughes 1+ point",
+         "p": 0.61096,
+         "player_id": 8480800,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        }
+       ],
+       "pJoint": 0.21084,
+       "pLower": 0.1875520977281403,
+       "verified": true,
+       "pIndep": 0.15026550902893904,
+       "lift": 1.4031163995151752,
+       "breakEven": 433,
+       "mcHits": 10542,
+       "scenario": {
+        "n": 10542,
+        "shots": 58.3495541642952,
+        "goals": 7.816733067729084,
+        "ppg": 1.6514892809713526,
+        "margin": 1.6027319294251565,
+        "pace": 1.0070544861170851
+       }
+      },
+      {
+       "family": "5F Game script",
+       "legs": [
+        {
+         "text": "J. Brodin 1+ blocked shot",
+         "p": 0.85988,
+         "player_id": 8476463,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "B. McNabb 1+ blocked shot",
+         "p": 0.83538,
+         "player_id": 8475188,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "MIN +1.5 puck line",
+         "p": 0.7216,
+         "player_id": "TEAM:MIN",
+         "stat": "PL",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "MIN team total over 2.5",
+         "p": 0.6483,
+         "player_id": "TEAM:MIN",
+         "stat": "TT",
+         "line": 2.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "K. Kaprizov 1+ point",
+         "p": 0.67734,
+         "player_id": 8478864,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        }
+       ],
+       "pJoint": 0.33818,
+       "pLower": 0.312751997284063,
+       "verified": true,
+       "pIndep": 0.22690840978763474,
+       "lift": 1.4903810762964014,
+       "breakEven": 220,
+       "mcHits": 16909,
+       "scenario": {
+        "n": 16909,
+        "shots": 56.19628600153764,
+        "goals": 7.179135371695547,
+        "ppg": 1.4180613874268142,
+        "margin": 1.8266012182861198,
+        "pace": 1.0025770104053393
+       }
+      },
+      {
+       "family": "5D High-tempo matchup",
+       "legs": [
+        {
+         "text": "M. Boldy 2+ SOG",
+         "p": 0.77974,
+         "player_id": 8481557,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "J. Eichel 2+ SOG",
+         "p": 0.7404,
+         "player_id": 8478403,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "J. Eriksson Ek 2+ SOG",
+         "p": 0.72974,
+         "player_id": 8478493,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "Q. Hughes 2+ SOG",
+         "p": 0.68248,
+         "player_id": 8480800,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "K. Kaprizov 2+ SOG",
+         "p": 0.67532,
+         "player_id": 8478864,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        }
+       ],
+       "pJoint": 0.1995,
+       "pLower": 0.1762120977281403,
+       "verified": true,
+       "pIndep": 0.19539115498028248,
+       "lift": 1.0210288179121116,
+       "breakEven": 467,
+       "mcHits": 9975,
+       "scenario": {
+        "n": 9975,
+        "shots": 59.7603007518797,
+        "goals": 6.88250626566416,
+        "ppg": 1.3747368421052633,
+        "margin": 0.43238095238095237,
+        "pace": 1.0110130418213388
+       }
+      }
+     ]
+    },
+    "8": {
+     "evaluated": 20264,
+     "verified": 144,
+     "finalists": 144,
+     "exposureCap": 3,
+     "picks": [
+      {
+       "family": "8G Game script",
+       "legs": [
+        {
+         "text": "MIN +1.5 puck line",
+         "p": 0.7216,
+         "player_id": "TEAM:MIN",
+         "stat": "PL",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "MIN team total over 2.5",
+         "p": 0.6483,
+         "player_id": "TEAM:MIN",
+         "stat": "TT",
+         "line": 2.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "K. Kaprizov 1+ point",
+         "p": 0.67734,
+         "player_id": 8478864,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "J. Spurgeon 1+ blocked shot",
+         "p": 0.80964,
+         "player_id": 8474716,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "M. Boldy 1+ point",
+         "p": 0.65226,
+         "player_id": 8481557,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "B. Faber 1+ blocked shot",
+         "p": 0.79356,
+         "player_id": 8482122,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "N. Hanifin 1+ blocked shot",
+         "p": 0.76566,
+         "player_id": 8478396,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "Q. Hughes 1+ point",
+         "p": 0.61096,
+         "player_id": 8480800,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        }
+       ],
+       "pJoint": 0.14288,
+       "pLower": 0.09892957590262269,
+       "verified": true,
+       "pIndep": 0.06133957049924075,
+       "lift": 2.329328341185052,
+       "breakEven": 911,
+       "mcHits": 7144,
+       "scenario": {
+        "n": 7144,
+        "shots": 57.10288353863382,
+        "goals": 7.718924972004479,
+        "ppg": 1.6208006718924972,
+        "margin": 2.150895856662934,
+        "pace": 1.0051832072278286
+       }
+      },
+      {
+       "family": "8G Game script",
+       "legs": [
+        {
+         "text": "J. Spurgeon 1+ blocked shot",
+         "p": 0.80964,
+         "player_id": 8474716,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "VGK +1.5 puck line",
+         "p": 0.68142,
+         "player_id": "TEAM:VGK",
+         "stat": "PL",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "VGK team total over 2.5",
+         "p": 0.61784,
+         "player_id": "TEAM:VGK",
+         "stat": "TT",
+         "line": 2.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "J. Eichel 1+ point",
+         "p": 0.6536,
+         "player_id": 8478403,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "J. Eichel 2+ SOG",
+         "p": 0.7404,
+         "player_id": 8478403,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "M. Marner 1+ point",
+         "p": 0.63356,
+         "player_id": 8478483,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "B. Faber 1+ blocked shot",
+         "p": 0.79356,
+         "player_id": 8482122,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "N. Hanifin 1+ blocked shot",
+         "p": 0.76566,
+         "player_id": 8478396,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        }
+       ],
+       "pJoint": 0.13788,
+       "pLower": 0.09392957590262269,
+       "verified": true,
+       "pIndep": 0.0633489311869492,
+       "lift": 2.17651659493831,
+       "breakEven": 965,
+       "mcHits": 6894,
+       "scenario": {
+        "n": 6894,
+        "shots": 57.18160719466203,
+        "goals": 7.46634754859298,
+        "ppg": 1.558746736292428,
+        "margin": -1.821148825065274,
+        "pace": 1.0058167596588903
+       }
+      },
+      {
+       "family": "8B Concentrated offensive production",
+       "legs": [
+        {
+         "text": "J. Eichel 2+ SOG",
+         "p": 0.7404,
+         "player_id": 8478403,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "Q. Hughes 2+ SOG",
+         "p": 0.68248,
+         "player_id": 8480800,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "M. Boldy 1+ point",
+         "p": 0.65226,
+         "player_id": 8481557,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "Q. Hughes 1+ point",
+         "p": 0.61096,
+         "player_id": 8480800,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "J. Eichel 1+ point",
+         "p": 0.6536,
+         "player_id": 8478403,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "M. Marner 1+ point",
+         "p": 0.63356,
+         "player_id": 8478483,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "K. Kaprizov 2+ SOG",
+         "p": 0.67532,
+         "player_id": 8478864,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "M. Marner 2+ SOG",
+         "p": 0.64168,
+         "player_id": 8478483,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        }
+       ],
+       "pJoint": 0.056,
+       "pLower": 0.04442195177535315,
+       "verified": true,
+       "pIndep": 0.03554286997349601,
+       "lift": 1.5755621322014424,
+       "breakEven": 2151,
+       "mcHits": 2800,
+       "scenario": {
+        "n": 2800,
+        "shots": 61.253928571428574,
+        "goals": 8.726785714285715,
+        "ppg": 1.8539285714285714,
+        "margin": 0.23392857142857143,
+        "pace": 1.0147626222670079
+       }
+      }
+     ]
+    }
+   }
+  }
+ ]
+}
