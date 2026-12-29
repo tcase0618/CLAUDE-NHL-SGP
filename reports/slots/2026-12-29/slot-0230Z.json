@@ -1,0 +1,652 @@
+{
+ "generated_at": "2026-12-29T01:32:23.885Z",
+ "model_version": "v20261106-224110",
+ "data_through": "2026-12-28 19:00:00+00:00",
+ "sims": 50000,
+ "games": [
+  {
+   "game_id": 2026020625,
+   "start_utc": "2026-12-29 02:30:00+00:00",
+   "away": "LAK",
+   "home": "VAN",
+   "sizes": {
+    "3": {
+     "evaluated": 12446,
+     "verified": 96,
+     "finalists": 96,
+     "exposureCap": 2,
+     "picks": [
+      {
+       "family": "3E Game script",
+       "legs": [
+        {
+         "text": "A. Laferriere 2+ SOG",
+         "p": 0.816,
+         "player_id": 8482155,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "LAK +1.5 puck line",
+         "p": 0.81582,
+         "player_id": "TEAM:LAK",
+         "stat": "PL",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "E. Pettersson 1+ blocked shot",
+         "p": 0.81598,
+         "player_id": 8483678,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        }
+       ],
+       "pJoint": 0.54354,
+       "pLower": 0.5162736098849943,
+       "verified": true,
+       "pIndep": 0.53696745368048,
+       "lift": 1.0122401204662788,
+       "breakEven": -107,
+       "mcHits": 27177,
+       "scenario": {
+        "n": 27177,
+        "shots": 55.47790411009309,
+        "goals": 6.240276704566361,
+        "ppg": 1.3095264377966662,
+        "margin": -1.8337564852632742,
+        "pace": 1.0020346580459858
+       }
+      },
+      {
+       "family": "3D Cross-team scenario",
+       "legs": [
+        {
+         "text": "A. Laferriere 2+ SOG",
+         "p": 0.816,
+         "player_id": 8482155,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "E. Pettersson 1+ blocked shot",
+         "p": 0.81598,
+         "player_id": 8483678,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "F. Hronek 1+ blocked shot",
+         "p": 0.7901,
+         "player_id": 8479425,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        }
+       ],
+       "pJoint": 0.52576,
+       "pLower": 0.4984936098849943,
+       "verified": true,
+       "pIndep": 0.5236971450500401,
+       "lift": 1.00393902271467,
+       "breakEven": 101,
+       "mcHits": 26288,
+       "scenario": {
+        "n": 26288,
+        "shots": 55.621880706025564,
+        "goals": 6.284692635423006,
+        "ppg": 1.3023052343274497,
+        "margin": -1.0294430919050517,
+        "pace": 1.002173199748583
+       }
+      },
+      {
+       "family": "3A Shot-volume structure",
+       "legs": [
+        {
+         "text": "A. Kempe 2+ SOG",
+         "p": 0.78166,
+         "player_id": 8477960,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "A. Panarin 2+ SOG",
+         "p": 0.7541,
+         "player_id": 8478550,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "K. Fiala 2+ SOG",
+         "p": 0.71056,
+         "player_id": 8477942,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        }
+       ],
+       "pJoint": 0.42168,
+       "pLower": 0.39428972193476614,
+       "verified": true,
+       "pIndep": 0.418853344791456,
+       "lift": 1.0067485558935942,
+       "breakEven": 154,
+       "mcHits": 21084,
+       "scenario": {
+        "n": 21084,
+        "shots": 57.409979131094666,
+        "goals": 6.499241130715235,
+        "ppg": 1.3807626636311896,
+        "margin": -1.2131474103585658,
+        "pace": 1.006829328149461
+       }
+      }
+     ]
+    },
+    "5": {
+     "evaluated": 18942,
+     "verified": 104,
+     "finalists": 104,
+     "exposureCap": 3,
+     "picks": [
+      {
+       "family": "5F Game script",
+       "legs": [
+        {
+         "text": "LAK +1.5 puck line",
+         "p": 0.81582,
+         "player_id": "TEAM:LAK",
+         "stat": "PL",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "LAK team total over 2.5",
+         "p": 0.70638,
+         "player_id": "TEAM:LAK",
+         "stat": "TT",
+         "line": 2.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "A. Panarin 1+ point",
+         "p": 0.70502,
+         "player_id": 8478550,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "A. Kempe 2+ SOG",
+         "p": 0.78166,
+         "player_id": 8477960,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "F. Hronek 1+ blocked shot",
+         "p": 0.7901,
+         "player_id": 8479425,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        }
+       ],
+       "pJoint": 0.3534,
+       "pLower": 0.327971997284063,
+       "verified": true,
+       "pIndep": 0.25424110210058,
+       "lift": 1.3900191474948527,
+       "breakEven": 205,
+       "mcHits": 17670,
+       "scenario": {
+        "n": 17670,
+        "shots": 56.752065647990946,
+        "goals": 7.1220713073005095,
+        "ppg": 1.5269949066213921,
+        "margin": -2.3307866440294283,
+        "pace": 1.004935134705272
+       }
+      },
+      {
+       "family": "5F Game script",
+       "legs": [
+        {
+         "text": "A. Laferriere 2+ SOG",
+         "p": 0.816,
+         "player_id": 8482155,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "LAK +1.5 puck line",
+         "p": 0.81582,
+         "player_id": "TEAM:LAK",
+         "stat": "PL",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "LAK team total over 2.5",
+         "p": 0.70638,
+         "player_id": "TEAM:LAK",
+         "stat": "TT",
+         "line": 2.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "A. Panarin 1+ point",
+         "p": 0.70502,
+         "player_id": 8478550,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "E. Pettersson 1+ blocked shot",
+         "p": 0.81598,
+         "player_id": 8483678,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        }
+       ],
+       "pJoint": 0.36994,
+       "pLower": 0.344511997284063,
+       "verified": true,
+       "pIndep": 0.26836325582935,
+       "lift": 1.3785046647192334,
+       "breakEven": 190,
+       "mcHits": 18497,
+       "scenario": {
+        "n": 18497,
+        "shots": 56.67762339838893,
+        "goals": 7.122127912634482,
+        "ppg": 1.5270584419094988,
+        "margin": -2.340595772287398,
+        "pace": 1.0048403988955903
+       }
+      },
+      {
+       "family": "5A Five-on-five offensive environment",
+       "legs": [
+        {
+         "text": "A. Kempe 2+ SOG",
+         "p": 0.78166,
+         "player_id": 8477960,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "A. Panarin 2+ SOG",
+         "p": 0.7541,
+         "player_id": 8478550,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "A. Panarin 1+ point",
+         "p": 0.70502,
+         "player_id": 8478550,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "K. Fiala 2+ SOG",
+         "p": 0.71056,
+         "player_id": 8477942,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "A. Kempe 1+ point",
+         "p": 0.5974,
+         "player_id": 8477960,
+         "stat": "PTS",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        }
+       ],
+       "pJoint": 0.2204,
+       "pLower": 0.1971120977281403,
+       "verified": true,
+       "pIndep": 0.17454337730324435,
+       "lift": 1.262723360835893,
+       "breakEven": 407,
+       "mcHits": 11020,
+       "scenario": {
+        "n": 11020,
+        "shots": 58.36170598911071,
+        "goals": 7.384029038112523,
+        "ppg": 1.6811252268602541,
+        "margin": -2.0965517241379312,
+        "pace": 1.009195635561069
+       }
+      }
+     ]
+    },
+    "8": {
+     "evaluated": 14848,
+     "verified": 74,
+     "finalists": 74,
+     "exposureCap": 3,
+     "picks": [
+      {
+       "family": "8D Multi-line production",
+       "legs": [
+        {
+         "text": "F. Hronek 1+ blocked shot",
+         "p": 0.7901,
+         "player_id": 8479425,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "M. Anderson 1+ blocked shot",
+         "p": 0.78212,
+         "player_id": 8479998,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "B. Clarke 1+ blocked shot",
+         "p": 0.77646,
+         "player_id": 8482730,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "A. Panarin 2+ SOG",
+         "p": 0.7541,
+         "player_id": 8478550,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "J. Oleksiak 1+ blocked shot",
+         "p": 0.7391,
+         "player_id": 8476467,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "J. Edmundson 1+ blocked shot",
+         "p": 0.73768,
+         "player_id": 8476441,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "K. Kudryavtsev 1+ blocked shot",
+         "p": 0.71818,
+         "player_id": 8483467,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "K. Fiala 2+ SOG",
+         "p": 0.71056,
+         "player_id": 8477942,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        }
+       ],
+       "pJoint": 0.10068,
+       "pLower": 0.08735910383622855,
+       "verified": true,
+       "pIndep": 0.09827869455715016,
+       "lift": 1.0244336318636533,
+       "breakEven": 1045,
+       "mcHits": 5034,
+       "scenario": {
+        "n": 5034,
+        "shots": 57.159713945172825,
+        "goals": 6.435637663885578,
+        "ppg": 1.365911799761621,
+        "margin": -1.1881207787048074,
+        "pace": 1.005525206567562
+       }
+      },
+      {
+       "family": "8D Multi-line production",
+       "legs": [
+        {
+         "text": "M. Anderson 1+ blocked shot",
+         "p": 0.78212,
+         "player_id": 8479998,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "B. Clarke 1+ blocked shot",
+         "p": 0.77646,
+         "player_id": 8482730,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "J. Oleksiak 1+ blocked shot",
+         "p": 0.7391,
+         "player_id": 8476467,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "J. Edmundson 1+ blocked shot",
+         "p": 0.73768,
+         "player_id": 8476441,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "T. Willander 1+ blocked shot",
+         "p": 0.71626,
+         "player_id": 8484240,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "K. Kudryavtsev 1+ blocked shot",
+         "p": 0.71818,
+         "player_id": 8483467,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "L. Schenn 1+ blocked shot",
+         "p": 0.69012,
+         "player_id": 8474568,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "D. Doughty 1+ blocked shot",
+         "p": 0.6853,
+         "player_id": 8474563,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        }
+       ],
+       "pJoint": 0.07432,
+       "pLower": 0.060999103836228544,
+       "verified": true,
+       "pIndep": 0.07546262541251662,
+       "lift": 0.9848583930618573,
+       "breakEven": 1539,
+       "mcHits": 3716,
+       "scenario": {
+        "n": 3716,
+        "shots": 55.65177610333692,
+        "goals": 6.315392895586652,
+        "ppg": 1.2879440258342303,
+        "margin": -0.9790096878363832,
+        "pace": 1.0013464872271176
+       }
+      },
+      {
+       "family": "8D Multi-line production",
+       "legs": [
+        {
+         "text": "M. Anderson 1+ blocked shot",
+         "p": 0.78212,
+         "player_id": 8479998,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "B. Clarke 1+ blocked shot",
+         "p": 0.77646,
+         "player_id": 8482730,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "J. Oleksiak 1+ blocked shot",
+         "p": 0.7391,
+         "player_id": 8476467,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "J. Edmundson 1+ blocked shot",
+         "p": 0.73768,
+         "player_id": 8476441,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 1
+        },
+        {
+         "text": "T. Willander 1+ blocked shot",
+         "p": 0.71626,
+         "player_id": 8484240,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "K. Kudryavtsev 1+ blocked shot",
+         "p": 0.71818,
+         "player_id": 8483467,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "L. Schenn 1+ blocked shot",
+         "p": 0.69012,
+         "player_id": 8474568,
+         "stat": "BLK",
+         "line": 0.5,
+         "side": "over",
+         "team": 0
+        },
+        {
+         "text": "Q. Byfield 2+ SOG",
+         "p": 0.6328,
+         "player_id": 8482124,
+         "stat": "SOG",
+         "line": 1.5,
+         "side": "over",
+         "team": 1
+        }
+       ],
+       "pJoint": 0.07132,
+       "pLower": 0.05799910383622854,
+       "verified": true,
+       "pIndep": 0.07115440865575802,
+       "lift": 1.0023272113052488,
+       "breakEven": 1624,
+       "mcHits": 3566,
+       "scenario": {
+        "n": 3566,
+        "shots": 56.67021873247336,
+        "goals": 6.40437464946719,
+        "ppg": 1.3317442512619182,
+        "margin": -1.0510375771172182,
+        "pace": 1.0046213000962658
+       }
+      }
+     ]
+    }
+   }
+  }
+ ]
+}
