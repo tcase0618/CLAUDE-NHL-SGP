@@ -1,497 +1,920 @@
 {
- "audited_at": "2026-12-28T10:52:23.680738+00:00",
+ "audited_at": "2026-12-30T10:52:15.917940+00:00",
  "source": "slot-0100Z.json",
  "model_version": "v20261106-224110",
  "counts": {
-  "WON": 4,
-  "LOST": 5,
+  "WON": 2,
+  "LOST": 16,
   "PENDING": 0,
   "VOID-REPRICE": 0
  },
  "by_size": {
   "3": {
-   "n": 3,
+   "n": 6,
    "won": 1,
-   "expected_wins": 1.4552800000000001,
-   "hit_rate": 0.3333333333333333,
-   "mean_p": 0.4850933333333334,
-   "brier": 0.2429634066666667,
-   "logloss": 0.6790058628815077
+   "expected_wins": 2.94396,
+   "hit_rate": 0.16666666666666666,
+   "mean_p": 0.49066000000000004,
+   "brier": 0.22769327933333336,
+   "logloss": 0.6481546853283409
   },
   "5": {
-   "n": 3,
-   "won": 2,
-   "expected_wins": 0.88906,
-   "hit_rate": 0.6666666666666666,
-   "mean_p": 0.2963533333333333,
-   "brier": 0.3510829708,
-   "logloss": 0.9121096599204267
+   "n": 6,
+   "won": 1,
+   "expected_wins": 1.7555,
+   "hit_rate": 0.16666666666666666,
+   "mean_p": 0.29258333333333336,
+   "brier": 0.1466555634,
+   "logloss": 0.4716751830742363
   },
   "8": {
-   "n": 3,
-   "won": 1,
-   "expected_wins": 0.24794,
-   "hit_rate": 0.3333333333333333,
-   "mean_p": 0.08264666666666666,
-   "brier": 0.28309252626666664,
-   "logloss": 0.875710189363874
+   "n": 6,
+   "won": 0,
+   "expected_wins": 0.29762,
+   "hit_rate": 0.0,
+   "mean_p": 0.04960333333333333,
+   "brier": 0.0029438071333333336,
+   "logloss": 0.051148662244602565
   }
  },
  "by_size_independence": {
   "3": {
-   "n": 3,
+   "n": 6,
    "won": 1,
-   "expected_wins": 1.454828403978384,
-   "hit_rate": 0.3333333333333333,
-   "mean_p": 0.48494280132612805,
-   "brier": 0.24236186127762885,
-   "logloss": 0.6778002673083187
+   "expected_wins": 2.8294226279378565,
+   "hit_rate": 0.16666666666666666,
+   "mean_p": 0.47157043798964277,
+   "brier": 0.21185565721256075,
+   "logloss": 0.6152871149067537
   },
   "5": {
-   "n": 3,
-   "won": 2,
-   "expected_wins": 0.6040254853667787,
-   "hit_rate": 0.6666666666666666,
-   "mean_p": 0.2013418284555929,
-   "brier": 0.43186572517223887,
-   "logloss": 1.127316451288507
+   "n": 6,
+   "won": 1,
+   "expected_wins": 1.2733546601698986,
+   "hit_rate": 0.16666666666666666,
+   "mean_p": 0.2122257766949831,
+   "brier": 0.13551200713610934,
+   "logloss": 0.44019439523123555
   },
   "8": {
-   "n": 3,
-   "won": 1,
-   "expected_wins": 0.22340862444569193,
-   "hit_rate": 0.3333333333333333,
-   "mean_p": 0.07446954148189731,
-   "brier": 0.29652496083874746,
-   "logloss": 0.973760256912561
+   "n": 6,
+   "won": 0,
+   "expected_wins": 0.2636137117417721,
+   "hit_rate": 0.0,
+   "mean_p": 0.043935618623628686,
+   "brier": 0.002180295321490247,
+   "logloss": 0.045067559656559425
   }
  },
  "legs": {
-  "n": 48,
-  "won": 41,
-  "expected": 35.44268
+  "n": 93,
+  "won": 62,
+  "expected": 66.1036
  },
  "parlays": [
   {
-   "game_id": 2026020618,
-   "game": "COL@ANA",
+   "game_id": 2026020631,
+   "game": "VGK@CHI",
    "state": "OFF",
    "size": 3,
    "pick": "A",
    "family": "3E Game script",
-   "pJoint": 0.48926,
-   "pLower": 0.4481645450485358,
-   "pIndep": 0.48994273260000004,
-   "breakEven": 123,
-   "status": "WON",
+   "pJoint": 0.52248,
+   "pLower": 0.49521360988499435,
+   "pIndep": 0.52018279368624,
+   "breakEven": 102,
+   "status": "LOST",
    "legs": [
     {
-     "text": "C. Gauthier 2+ SOG",
-     "p": 0.83166,
-     "result": "WON",
-     "value": 4
+     "text": "A. Vlasic 1+ blocked shot",
+     "p": 0.82408,
+     "result": "LOST",
+     "value": 0
     },
     {
-     "text": "N. MacKinnon 2+ SOG",
-     "p": 0.7824,
+     "text": "I. Cole 1+ blocked shot",
+     "p": 0.8036,
      "result": "WON",
-     "value": 4
+     "value": 2
     },
     {
-     "text": "COL +1.5 puck line",
-     "p": 0.75032,
+     "text": "VGK +1.5 puck line",
+     "p": 0.77654,
      "result": "WON",
-     "value": -1
+     "value": 3
     }
    ]
   },
   {
-   "game_id": 2026020618,
-   "game": "COL@ANA",
+   "game_id": 2026020631,
+   "game": "VGK@CHI",
    "state": "OFF",
    "size": 3,
    "pick": "B",
    "family": "3D Cross-team scenario",
-   "pJoint": 0.50982,
-   "pLower": 0.4687245450485359,
-   "pIndep": 0.509135422578384,
-   "breakEven": 113,
+   "pJoint": 0.5316,
+   "pLower": 0.5043336098849942,
+   "pIndep": 0.530678825348832,
+   "breakEven": -102,
    "status": "LOST",
    "legs": [
     {
-     "text": "C. Gauthier 2+ SOG",
-     "p": 0.83166,
-     "result": "WON",
-     "value": 4
-    },
-    {
-     "text": "I. Moore 1+ blocked shot",
-     "p": 0.79072,
+     "text": "A. Vlasic 1+ blocked shot",
+     "p": 0.82408,
      "result": "LOST",
      "value": 0
     },
     {
-     "text": "N. MacKinnon 2+ SOG",
-     "p": 0.7824,
+     "text": "I. Cole 1+ blocked shot",
+     "p": 0.8036,
      "result": "WON",
-     "value": 4
+     "value": 2
+    },
+    {
+     "text": "B. McNabb 1+ blocked shot",
+     "p": 0.78754,
+     "result": "WON",
+     "value": 2
     }
    ]
   },
   {
-   "game_id": 2026020618,
-   "game": "COL@ANA",
+   "game_id": 2026020631,
+   "game": "VGK@CHI",
+   "state": "OFF",
+   "size": 3,
+   "pick": "C",
+   "family": "3B Team offensive scenario",
+   "pJoint": 0.4068,
+   "pLower": 0.37940972193476613,
+   "pIndep": 0.35001946408000006,
+   "breakEven": 164,
+   "status": "LOST",
+   "legs": [
+    {
+     "text": "J. Eichel 2+ SOG",
+     "p": 0.76886,
+     "result": "LOST",
+     "value": 0
+    },
+    {
+     "text": "J. Eichel 1+ point",
+     "p": 0.68822,
+     "result": "WON",
+     "value": 1
+    },
+    {
+     "text": "M. Marner 1+ point",
+     "p": 0.67398,
+     "result": "WON",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "game_id": 2026020631,
+   "game": "VGK@CHI",
+   "state": "OFF",
+   "size": 5,
+   "pick": "A",
+   "family": "5B Top-6 usage cluster",
+   "pJoint": 0.2377,
+   "pLower": 0.2144120977281403,
+   "pIndep": 0.19041811093783428,
+   "breakEven": 366,
+   "status": "LOST",
+   "legs": [
+    {
+     "text": "B. McNabb 1+ blocked shot",
+     "p": 0.78754,
+     "result": "WON",
+     "value": 2
+    },
+    {
+     "text": "J. Eichel 2+ SOG",
+     "p": 0.76886,
+     "result": "LOST",
+     "value": 0
+    },
+    {
+     "text": "J. Eichel 1+ point",
+     "p": 0.68822,
+     "result": "WON",
+     "value": 1
+    },
+    {
+     "text": "M. Marner 1+ point",
+     "p": 0.67398,
+     "result": "WON",
+     "value": 1
+    },
+    {
+     "text": "M. Marner 2+ SOG",
+     "p": 0.6842,
+     "result": "LOST",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "game_id": 2026020631,
+   "game": "VGK@CHI",
+   "state": "OFF",
+   "size": 5,
+   "pick": "B",
+   "family": "5F Game script",
+   "pJoint": 0.34542,
+   "pLower": 0.319991997284063,
+   "pIndep": 0.22931638074339464,
+   "breakEven": 213,
+   "status": "LOST",
+   "legs": [
+    {
+     "text": "A. Vlasic 1+ blocked shot",
+     "p": 0.82408,
+     "result": "LOST",
+     "value": 0
+    },
+    {
+     "text": "VGK +1.5 puck line",
+     "p": 0.77654,
+     "result": "WON",
+     "value": 3
+    },
+    {
+     "text": "VGK team total over 2.5",
+     "p": 0.68008,
+     "result": "WON",
+     "value": 5
+    },
+    {
+     "text": "J. Eichel 1+ point",
+     "p": 0.68822,
+     "result": "WON",
+     "value": 1
+    },
+    {
+     "text": "J. Eichel 2+ SOG",
+     "p": 0.76886,
+     "result": "LOST",
+     "value": 0
+    }
+   ]
+  },
+  {
+   "game_id": 2026020631,
+   "game": "VGK@CHI",
+   "state": "OFF",
+   "size": 5,
+   "pick": "C",
+   "family": "5F Game script",
+   "pJoint": 0.32262,
+   "pLower": 0.2798176673702255,
+   "pIndep": 0.23016552667659426,
+   "breakEven": 257,
+   "status": "WON",
+   "legs": [
+    {
+     "text": "I. Cole 1+ blocked shot",
+     "p": 0.8036,
+     "result": "WON",
+     "value": 2
+    },
+    {
+     "text": "VGK +1.5 puck line",
+     "p": 0.77654,
+     "result": "WON",
+     "value": 3
+    },
+    {
+     "text": "VGK team total over 2.5",
+     "p": 0.68008,
+     "result": "WON",
+     "value": 5
+    },
+    {
+     "text": "M. Marner 1+ point",
+     "p": 0.67398,
+     "result": "WON",
+     "value": 1
+    },
+    {
+     "text": "B. McNabb 1+ blocked shot",
+     "p": 0.78754,
+     "result": "WON",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "game_id": 2026020631,
+   "game": "VGK@CHI",
+   "state": "OFF",
+   "size": 8,
+   "pick": "A",
+   "family": "8D Multi-line production",
+   "pJoint": 0.0492,
+   "pLower": 0.03762195177535315,
+   "pIndep": 0.047077770043957495,
+   "breakEven": 2558,
+   "status": "LOST",
+   "legs": [
+    {
+     "text": "A. Levshunov 1+ blocked shot",
+     "p": 0.6943,
+     "result": "LOST",
+     "value": 0
+    },
+    {
+     "text": "M. Marner 2+ SOG",
+     "p": 0.6842,
+     "result": "LOST",
+     "value": 1
+    },
+    {
+     "text": "J. Lauzon 1+ blocked shot",
+     "p": 0.67912,
+     "result": "WON",
+     "value": 3
+    },
+    {
+     "text": "P. Kane 2+ SOG",
+     "p": 0.6771,
+     "result": "VOID",
+     "value": null
+    },
+    {
+     "text": "W. Kaiser 1+ blocked shot",
+     "p": 0.67146,
+     "result": "WON",
+     "value": 1
+    },
+    {
+     "text": "N. Hanifin 1+ blocked shot",
+     "p": 0.67224,
+     "result": "WON",
+     "value": 3
+    },
+    {
+     "text": "S. Rinzel 1+ blocked shot",
+     "p": 0.67002,
+     "result": "LOST",
+     "value": 0
+    },
+    {
+     "text": "P. Wotherspoon 1+ blocked shot",
+     "p": 0.64716,
+     "result": "LOST",
+     "value": 0
+    }
+   ]
+  },
+  {
+   "game_id": 2026020631,
+   "game": "VGK@CHI",
+   "state": "OFF",
+   "size": 8,
+   "pick": "B",
+   "family": "8D Multi-line production",
+   "pJoint": 0.0485,
+   "pLower": 0.03692195177535315,
+   "pIndep": 0.04681138567169974,
+   "breakEven": 2608,
+   "status": "LOST",
+   "legs": [
+    {
+     "text": "A. Levshunov 1+ blocked shot",
+     "p": 0.6943,
+     "result": "LOST",
+     "value": 0
+    },
+    {
+     "text": "M. Marner 2+ SOG",
+     "p": 0.6842,
+     "result": "LOST",
+     "value": 1
+    },
+    {
+     "text": "J. Lauzon 1+ blocked shot",
+     "p": 0.67912,
+     "result": "WON",
+     "value": 3
+    },
+    {
+     "text": "P. Kane 2+ SOG",
+     "p": 0.6771,
+     "result": "VOID",
+     "value": null
+    },
+    {
+     "text": "W. Kaiser 1+ blocked shot",
+     "p": 0.67146,
+     "result": "WON",
+     "value": 1
+    },
+    {
+     "text": "N. Hanifin 1+ blocked shot",
+     "p": 0.67224,
+     "result": "WON",
+     "value": 3
+    },
+    {
+     "text": "S. Rinzel 1+ blocked shot",
+     "p": 0.67002,
+     "result": "LOST",
+     "value": 0
+    },
+    {
+     "text": "S. Theodore 1+ blocked shot",
+     "p": 0.66304,
+     "result": "WON",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "game_id": 2026020631,
+   "game": "VGK@CHI",
+   "state": "OFF",
+   "size": 8,
+   "pick": "C",
+   "family": "8D Multi-line production",
+   "pJoint": 0.04592,
+   "pLower": 0.03434195177535315,
+   "pIndep": 0.04532972775326349,
+   "breakEven": 2812,
+   "status": "LOST",
+   "legs": [
+    {
+     "text": "A. Levshunov 1+ blocked shot",
+     "p": 0.6943,
+     "result": "LOST",
+     "value": 0
+    },
+    {
+     "text": "J. Lauzon 1+ blocked shot",
+     "p": 0.67912,
+     "result": "WON",
+     "value": 3
+    },
+    {
+     "text": "P. Kane 2+ SOG",
+     "p": 0.6771,
+     "result": "VOID",
+     "value": null
+    },
+    {
+     "text": "N. Hanifin 1+ blocked shot",
+     "p": 0.67224,
+     "result": "WON",
+     "value": 3
+    },
+    {
+     "text": "W. Kaiser 1+ blocked shot",
+     "p": 0.67146,
+     "result": "WON",
+     "value": 1
+    },
+    {
+     "text": "S. Rinzel 1+ blocked shot",
+     "p": 0.67002,
+     "result": "LOST",
+     "value": 0
+    },
+    {
+     "text": "S. Theodore 1+ blocked shot",
+     "p": 0.66304,
+     "result": "WON",
+     "value": 2
+    },
+    {
+     "text": "P. Wotherspoon 1+ blocked shot",
+     "p": 0.64716,
+     "result": "LOST",
+     "value": 0
+    }
+   ]
+  },
+  {
+   "game_id": 2026020632,
+   "game": "SJS@CGY",
+   "state": "OFF",
+   "size": 3,
+   "pick": "A",
+   "family": "3E Game script",
+   "pJoint": 0.48244,
+   "pLower": 0.4413445450485358,
+   "pIndep": 0.47454680400691207,
+   "breakEven": 127,
+   "status": "LOST",
+   "legs": [
+    {
+     "text": "M. Celebrini 2+ SOG",
+     "p": 0.82142,
+     "result": "WON",
+     "value": 2
+    },
+    {
+     "text": "D. Nurse 1+ blocked shot",
+     "p": 0.8183,
+     "result": "WON",
+     "value": 1
+    },
+    {
+     "text": "SJS +1.5 puck line",
+     "p": 0.70346,
+     "result": "LOST",
+     "value": -4
+    }
+   ]
+  },
+  {
+   "game_id": 2026020632,
+   "game": "SJS@CGY",
+   "state": "OFF",
+   "size": 3,
+   "pick": "B",
+   "family": "3D Cross-team scenario",
+   "pJoint": 0.54626,
+   "pLower": 0.5189936098849942,
+   "pIndep": 0.5467897156700161,
+   "breakEven": -108,
+   "status": "WON",
+   "legs": [
+    {
+     "text": "M. Celebrini 2+ SOG",
+     "p": 0.82142,
+     "result": "WON",
+     "value": 2
+    },
+    {
+     "text": "D. Nurse 1+ blocked shot",
+     "p": 0.8183,
+     "result": "WON",
+     "value": 1
+    },
+    {
+     "text": "Z. Whitecloud 1+ blocked shot",
+     "p": 0.81196,
+     "result": "WON",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "game_id": 2026020632,
+   "game": "SJS@CGY",
    "state": "OFF",
    "size": 3,
    "pick": "C",
    "family": "3E Game script",
-   "pJoint": 0.4562,
-   "pLower": 0.42880972193476613,
-   "pIndep": 0.45575024880000004,
-   "breakEven": 133,
+   "pJoint": 0.45438,
+   "pLower": 0.42698972193476614,
+   "pIndep": 0.407205025145856,
+   "breakEven": 134,
    "status": "LOST",
    "legs": [
     {
-     "text": "J. LaCombe 1+ blocked shot",
-     "p": 0.79146,
+     "text": "Z. Whitecloud 1+ blocked shot",
+     "p": 0.81196,
+     "result": "WON",
+     "value": 3
+    },
+    {
+     "text": "M. Celebrini 1+ point",
+     "p": 0.7103,
      "result": "WON",
      "value": 1
     },
     {
-     "text": "I. Moore 1+ blocked shot",
-     "p": 0.79072,
+     "text": "SJS +1.5 puck line",
+     "p": 0.70346,
      "result": "LOST",
-     "value": 0
-    },
-    {
-     "text": "COL +1.5 puck line",
-     "p": 0.75032,
-     "result": "WON",
-     "value": -1
+     "value": -4
     }
    ]
   },
   {
-   "game_id": 2026020618,
-   "game": "COL@ANA",
+   "game_id": 2026020632,
+   "game": "SJS@CGY",
    "state": "OFF",
    "size": 5,
    "pick": "A",
    "family": "5F Game script",
-   "pJoint": 0.34752,
-   "pLower": 0.322091997284063,
-   "pIndep": 0.23693330703583648,
-   "breakEven": 210,
-   "status": "WON",
-   "legs": [
-    {
-     "text": "COL +1.5 puck line",
-     "p": 0.75032,
-     "result": "WON",
-     "value": -1
-    },
-    {
-     "text": "COL team total over 2.5",
-     "p": 0.69126,
-     "result": "WON",
-     "value": 3
-    },
-    {
-     "text": "C. Gauthier 2+ SOG",
-     "p": 0.83166,
-     "result": "WON",
-     "value": 4
-    },
-    {
-     "text": "N. MacKinnon 1+ point",
-     "p": 0.68842,
-     "result": "WON",
-     "value": 2
-    },
-    {
-     "text": "N. MacKinnon 2+ SOG",
-     "p": 0.7824,
-     "result": "WON",
-     "value": 4
-    }
-   ]
-  },
-  {
-   "game_id": 2026020618,
-   "game": "COL@ANA",
-   "state": "OFF",
-   "size": 5,
-   "pick": "B",
-   "family": "5F Game script",
-   "pJoint": 0.28186,
-   "pLower": 0.2390576673702255,
-   "pIndep": 0.19002424379828226,
-   "breakEven": 318,
+   "pJoint": 0.33348,
+   "pLower": 0.308051997284063,
+   "pIndep": 0.21083133670728837,
+   "breakEven": 225,
    "status": "LOST",
    "legs": [
     {
-     "text": "COL team total over 2.5",
-     "p": 0.69126,
-     "result": "WON",
-     "value": 3
-    },
-    {
-     "text": "N. MacKinnon 1+ point",
-     "p": 0.68842,
+     "text": "M. Celebrini 2+ SOG",
+     "p": 0.82142,
      "result": "WON",
      "value": 2
     },
     {
-     "text": "Game total over 5.5",
-     "p": 0.64506,
-     "result": "WON",
-     "value": 7
-    },
-    {
-     "text": "J. LaCombe 1+ blocked shot",
-     "p": 0.79146,
+     "text": "M. Celebrini 1+ point",
+     "p": 0.7103,
      "result": "WON",
      "value": 1
     },
     {
-     "text": "I. Moore 1+ blocked shot",
-     "p": 0.79072,
+     "text": "SJS +1.5 puck line",
+     "p": 0.70346,
+     "result": "LOST",
+     "value": -4
+    },
+    {
+     "text": "SJS team total over 2.5",
+     "p": 0.62374,
+     "result": "LOST",
+     "value": 1
+    },
+    {
+     "text": "D. Nurse 1+ blocked shot",
+     "p": 0.8183,
+     "result": "WON",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "game_id": 2026020632,
+   "game": "SJS@CGY",
+   "state": "OFF",
+   "size": 5,
+   "pick": "B",
+   "family": "5F Game script",
+   "pJoint": 0.27804,
+   "pLower": 0.2352376673702255,
+   "pIndep": 0.17466502118690244,
+   "breakEven": 325,
+   "status": "LOST",
+   "legs": [
+    {
+     "text": "Z. Whitecloud 1+ blocked shot",
+     "p": 0.81196,
+     "result": "WON",
+     "value": 3
+    },
+    {
+     "text": "J. Trouba 1+ blocked shot",
+     "p": 0.79976,
+     "result": "WON",
+     "value": 1
+    },
+    {
+     "text": "M. Celebrini 1+ point",
+     "p": 0.7103,
+     "result": "WON",
+     "value": 1
+    },
+    {
+     "text": "SJS team total over 2.5",
+     "p": 0.62374,
+     "result": "LOST",
+     "value": 1
+    },
+    {
+     "text": "Game total over 5.5",
+     "p": 0.59908,
+     "result": "WON",
+     "value": 6
+    }
+   ]
+  },
+  {
+   "game_id": 2026020632,
+   "game": "SJS@CGY",
+   "state": "OFF",
+   "size": 5,
+   "pick": "C",
+   "family": "5E Balanced cross-team structure",
+   "pJoint": 0.23824,
+   "pLower": 0.2149520977281403,
+   "pIndep": 0.23795828391788462,
+   "breakEven": 365,
+   "status": "LOST",
+   "legs": [
+    {
+     "text": "J. Trouba 1+ blocked shot",
+     "p": 0.79976,
+     "result": "WON",
+     "value": 1
+    },
+    {
+     "text": "S. Nemec 1+ blocked shot",
+     "p": 0.74836,
+     "result": "WON",
+     "value": 1
+    },
+    {
+     "text": "J. Hanley 1+ blocked shot",
+     "p": 0.74562,
+     "result": "WON",
+     "value": 1
+    },
+    {
+     "text": "S. Dickinson 1+ blocked shot",
+     "p": 0.73858,
+     "result": "LOST",
+     "value": 0
+    },
+    {
+     "text": "J. Middleton 1+ blocked shot",
+     "p": 0.73564,
      "result": "LOST",
      "value": 0
     }
    ]
   },
   {
-   "game_id": 2026020618,
-   "game": "COL@ANA",
-   "state": "OFF",
-   "size": 5,
-   "pick": "C",
-   "family": "5F Game script",
-   "pJoint": 0.25968,
-   "pLower": 0.23639209772814032,
-   "pIndep": 0.17706793453265993,
-   "breakEven": 323,
-   "status": "WON",
-   "legs": [
-    {
-     "text": "COL team total over 2.5",
-     "p": 0.69126,
-     "result": "WON",
-     "value": 3
-    },
-    {
-     "text": "N. MacKinnon 1+ point",
-     "p": 0.68842,
-     "result": "WON",
-     "value": 2
-    },
-    {
-     "text": "Game total over 5.5",
-     "p": 0.64506,
-     "result": "WON",
-     "value": 7
-    },
-    {
-     "text": "J. LaCombe 1+ blocked shot",
-     "p": 0.79146,
-     "result": "WON",
-     "value": 1
-    },
-    {
-     "text": "D. Toews 1+ blocked shot",
-     "p": 0.73872,
-     "result": "WON",
-     "value": 2
-    }
-   ]
-  },
-  {
-   "game_id": 2026020618,
-   "game": "COL@ANA",
+   "game_id": 2026020632,
+   "game": "SJS@CGY",
    "state": "OFF",
    "size": 8,
    "pick": "A",
    "family": "8G Game script",
-   "pJoint": 0.08562,
-   "pLower": 0.07229910383622855,
-   "pIndep": 0.06362517757715368,
-   "breakEven": 1283,
-   "status": "WON",
+   "pJoint": 0.09512,
+   "pLower": 0.08179910383622854,
+   "pIndep": 0.07267661499231086,
+   "breakEven": 1123,
+   "status": "LOST",
    "legs": [
     {
-     "text": "P. Mintyukov 1+ blocked shot",
-     "p": 0.76798,
+     "text": "J. Trouba 1+ blocked shot",
+     "p": 0.79976,
      "result": "WON",
      "value": 1
     },
     {
-     "text": "D. Helleson 1+ blocked shot",
-     "p": 0.7548,
-     "result": "WON",
-     "value": 1
-    },
-    {
-     "text": "B. Sennecke 2+ SOG",
-     "p": 0.73576,
-     "result": "WON",
-     "value": 2
-    },
-    {
-     "text": "D. Toews 1+ blocked shot",
-     "p": 0.73872,
-     "result": "WON",
-     "value": 2
-    },
-    {
-     "text": "C. Makar 2+ SOG",
-     "p": 0.7214,
-     "result": "WON",
-     "value": 3
-    },
-    {
-     "text": "C. Makar 1+ blocked shot",
-     "p": 0.73156,
-     "result": "WON",
-     "value": 3
-    },
-    {
-     "text": "Game total over 5.5",
-     "p": 0.64506,
-     "result": "WON",
-     "value": 7
-    },
-    {
-     "text": "ANA team total over 2.5",
-     "p": 0.61392,
+     "text": "CGY +1.5 puck line",
+     "p": 0.70584,
      "result": "WON",
      "value": 4
+    },
+    {
+     "text": "CGY team total over 2.5",
+     "p": 0.62798,
+     "result": "WON",
+     "value": 5
+    },
+    {
+     "text": "S. Nemec 1+ blocked shot",
+     "p": 0.74836,
+     "result": "WON",
+     "value": 1
+    },
+    {
+     "text": "J. Hanley 1+ blocked shot",
+     "p": 0.74562,
+     "result": "WON",
+     "value": 1
+    },
+    {
+     "text": "S. Dickinson 1+ blocked shot",
+     "p": 0.73858,
+     "result": "LOST",
+     "value": 0
+    },
+    {
+     "text": "J. Middleton 1+ blocked shot",
+     "p": 0.73564,
+     "result": "LOST",
+     "value": 0
+    },
+    {
+     "text": "M. Coronato 2+ SOG",
+     "p": 0.69596,
+     "result": "WON",
+     "value": 5
     }
    ]
   },
   {
-   "game_id": 2026020618,
-   "game": "COL@ANA",
+   "game_id": 2026020632,
+   "game": "SJS@CGY",
    "state": "OFF",
    "size": 8,
    "pick": "B",
-   "family": "8D Multi-line production",
-   "pJoint": 0.0837,
-   "pLower": 0.07037910383622854,
-   "pIndep": 0.08231034930756649,
-   "breakEven": 1321,
+   "family": "8A Shot-dominant game",
+   "pJoint": 0.02962,
+   "pLower": 0.01802315719088618,
+   "pIndep": 0.02606921462895034,
+   "breakEven": 5448,
    "status": "LOST",
    "legs": [
     {
-     "text": "P. Mintyukov 1+ blocked shot",
-     "p": 0.76798,
+     "text": "M. Coronato 2+ SOG",
+     "p": 0.69596,
      "result": "WON",
-     "value": 1
+     "value": 5
     },
     {
-     "text": "D. Helleson 1+ blocked shot",
-     "p": 0.7548,
-     "result": "WON",
-     "value": 1
-    },
-    {
-     "text": "B. Sennecke 2+ SOG",
-     "p": 0.73576,
+     "text": "W. Smith 2+ SOG",
+     "p": 0.65738,
      "result": "WON",
      "value": 2
     },
     {
-     "text": "D. Toews 1+ blocked shot",
-     "p": 0.73872,
+     "text": "M. Backlund 2+ SOG",
+     "p": 0.64124,
      "result": "WON",
      "value": 2
     },
     {
-     "text": "C. Makar 2+ SOG",
-     "p": 0.7214,
+     "text": "J. Farabee 2+ SOG",
+     "p": 0.6218,
      "result": "WON",
      "value": 3
     },
     {
-     "text": "C. Makar 1+ blocked shot",
-     "p": 0.73156,
+     "text": "M. Celebrini 3+ SOG",
+     "p": 0.62526,
+     "result": "LOST",
+     "value": 2
+    },
+    {
+     "text": "K. Sherwood 2+ SOG",
+     "p": 0.6155,
      "result": "WON",
      "value": 3
     },
     {
-     "text": "S. Solberg 1+ blocked shot",
-     "p": 0.71692,
+     "text": "I. Stenberg 2+ SOG",
+     "p": 0.61648,
      "result": "LOST",
      "value": 0
     },
     {
-     "text": "B. Kulak 1+ blocked shot",
-     "p": 0.72128,
-     "result": "LOST",
-     "value": 0
+     "text": "M. Gridin 2+ SOG",
+     "p": 0.59948,
+     "result": "WON",
+     "value": 2
     }
    ]
   },
   {
-   "game_id": 2026020618,
-   "game": "COL@ANA",
+   "game_id": 2026020632,
+   "game": "SJS@CGY",
    "state": "OFF",
    "size": 8,
    "pick": "C",
-   "family": "8D Multi-line production",
-   "pJoint": 0.07862,
-   "pLower": 0.06529910383622854,
-   "pIndep": 0.07747309756097177,
-   "breakEven": 1431,
+   "family": "8A Shot-dominant game",
+   "pJoint": 0.02926,
+   "pLower": 0.01766315719088618,
+   "pIndep": 0.025648998651590177,
+   "breakEven": 5562,
    "status": "LOST",
    "legs": [
     {
-     "text": "P. Mintyukov 1+ blocked shot",
-     "p": 0.76798,
+     "text": "M. Coronato 2+ SOG",
+     "p": 0.69596,
      "result": "WON",
-     "value": 1
+     "value": 5
     },
     {
-     "text": "D. Helleson 1+ blocked shot",
-     "p": 0.7548,
-     "result": "WON",
-     "value": 1
-    },
-    {
-     "text": "B. Sennecke 2+ SOG",
-     "p": 0.73576,
+     "text": "W. Smith 2+ SOG",
+     "p": 0.65738,
      "result": "WON",
      "value": 2
     },
     {
-     "text": "C. Makar 1+ blocked shot",
-     "p": 0.73156,
+     "text": "M. Backlund 2+ SOG",
+     "p": 0.64124,
+     "result": "WON",
+     "value": 2
+    },
+    {
+     "text": "J. Farabee 2+ SOG",
+     "p": 0.6218,
      "result": "WON",
      "value": 3
     },
     {
-     "text": "C. Makar 2+ SOG",
-     "p": 0.7214,
+     "text": "M. Celebrini 3+ SOG",
+     "p": 0.62526,
+     "result": "LOST",
+     "value": 2
+    },
+    {
+     "text": "K. Sherwood 2+ SOG",
+     "p": 0.6155,
      "result": "WON",
      "value": 3
     },
     {
-     "text": "S. Solberg 1+ blocked shot",
-     "p": 0.71692,
+     "text": "I. Stenberg 2+ SOG",
+     "p": 0.61648,
      "result": "LOST",
      "value": 0
     },
     {
-     "text": "B. Kulak 1+ blocked shot",
-     "p": 0.72128,
+     "text": "J. Huberdeau 2+ SOG",
+     "p": 0.5855,
      "result": "LOST",
-     "value": 0
-    },
-    {
-     "text": "S. Malinski 1+ blocked shot",
-     "p": 0.6878,
-     "result": "WON",
-     "value": 4
+     "value": 1
     }
    ]
   }
