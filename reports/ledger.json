@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T23:36:25.695467+00:00",
+ "updated_at": "2026-12-31T01:36:31.702533+00:00",
  "nights": [
   "2026-11-07",
   "2026-11-08",
@@ -52,77 +52,77 @@
   "2026-12-30"
  ],
  "all": {
-  "n": 3066,
-  "won": 871,
-  "lost": 2195,
-  "win_pct": 0.28408349641226355,
-  "expected": 846.3820704510566,
-  "brier_joint": 0.1711972445108755,
-  "brier_indep": 0.17544692014778956,
-  "fair_pnl_2": 319.3981732252635
+  "n": 3075,
+  "won": 874,
+  "lost": 2201,
+  "win_pct": 0.2842276422764228,
+  "expected": 848.7109904510565,
+  "brier_joint": 0.17129929513884368,
+  "brier_indep": 0.17553864863901475,
+  "fair_pnl_2": 326.9036844764319
  },
  "by_size": {
   "3": {
-   "n": 1018,
-   "won": 504,
-   "lost": 514,
-   "win_pct": 0.4950884086444008,
-   "expected": 496.10481059857995,
-   "brier_joint": 0.24761242298854028,
-   "brier_indep": 0.24924839811721597,
-   "fair_pnl_2": 44.257973544090696
+   "n": 1021,
+   "won": 506,
+   "lost": 515,
+   "win_pct": 0.49559255631733595,
+   "expected": 497.4787705985799,
+   "brier_joint": 0.24775041230395103,
+   "brier_indep": 0.24939030803274628,
+   "fair_pnl_2": 47.6578317110265
   },
   "5": {
-   "n": 1021,
-   "won": 290,
-   "lost": 731,
-   "win_pct": 0.2840352595494613,
-   "expected": 267.1434,
-   "brier_joint": 0.19766812651204702,
-   "brier_indep": 0.20867765504220104,
-   "fair_pnl_2": 205.364197120777
+   "n": 1024,
+   "won": 291,
+   "lost": 733,
+   "win_pct": 0.2841796875,
+   "expected": 267.87546,
+   "brier_joint": 0.19801866537460938,
+   "brier_indep": 0.20900810665228667,
+   "fair_pnl_2": 215.46985020500958
   },
   "8": {
-   "n": 1027,
+   "n": 1030,
    "won": 77,
-   "lost": 950,
-   "win_pct": 0.07497565725413827,
-   "expected": 83.13385985247666,
-   "brier_joint": 0.06913548967790684,
-   "brier_indep": 0.06925560086826651,
-   "fair_pnl_2": 69.77600256039584
+   "lost": 953,
+   "win_pct": 0.07475728155339806,
+   "expected": 83.35675985247667,
+   "brier_joint": 0.06895247402525274,
+   "brier_indep": 0.06905780471028626,
+   "fair_pnl_2": 63.77600256039584
   }
  },
  "voids": 83,
  "legs": {
-  "n": 7438,
-  "won": 5246,
-  "expected": 5189.809931130073
+  "n": 7460,
+  "won": 5262,
+  "expected": 5204.955471130073
  },
  "bands": [
   {
    "band": "0\u201310%",
-   "n": 693,
-   "pred": 0.05931609894526624,
-   "actual": 0.06926406926406926
+   "n": 696,
+   "pred": 0.05938068472567457,
+   "actual": 0.06896551724137931
   },
   {
    "band": "10\u201325%",
-   "n": 772,
-   "pred": 0.15497971927902482,
-   "actual": 0.14766839378238342
+   "n": 773,
+   "pred": 0.15493987488150993,
+   "actual": 0.14877102199223805
   },
   {
    "band": "25\u201340%",
-   "n": 715,
-   "pred": 0.32689556727988817,
-   "actual": 0.365034965034965
+   "n": 718,
+   "pred": 0.32687789777871873,
+   "actual": 0.3649025069637883
   },
   {
    "band": "40\u201360%",
-   "n": 862,
-   "pred": 0.5066318561409047,
-   "actual": 0.5081206496519721
+   "n": 864,
+   "pred": 0.5066325231405786,
+   "actual": 0.5081018518518519
   },
   {
    "band": "60\u2013100%",
@@ -151265,6 +151265,438 @@
      "p": 0.65024,
      "result": "LOST",
      "value": 0
+    }
+   ]
+  },
+  {
+   "game_id": 2026020637,
+   "game": "WSH@NYI",
+   "date": "2026-12-30",
+   "source": "reports/slots/2026-12-30/slot-2100Z.json",
+   "size": 3,
+   "pick": "A",
+   "family": "3E Game script",
+   "pJoint": 0.49384,
+   "pIndep": 0.496424825292032,
+   "pLower": 0.45274454504853584,
+   "breakEven": 121,
+   "status": "LOST",
+   "legs": [
+    {
+     "text": "M. Feh\u00e9rv\u00e1ry 1+ blocked shot",
+     "p": 0.8111,
+     "result": "WON",
+     "value": 1
+    },
+    {
+     "text": "R. Sandin 1+ blocked shot",
+     "p": 0.80282,
+     "result": "LOST",
+     "value": 0
+    },
+    {
+     "text": "WSH +1.5 puck line",
+     "p": 0.75668,
+     "result": "WON",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "game_id": 2026020637,
+   "game": "WSH@NYI",
+   "date": "2026-12-30",
+   "source": "reports/slots/2026-12-30/slot-2100Z.json",
+   "size": 3,
+   "pick": "B",
+   "family": "3D Cross-team scenario",
+   "pJoint": 0.52,
+   "pIndep": 0.517468938145152,
+   "pLower": 0.4927336098849943,
+   "breakEven": 103,
+   "status": "WON",
+   "legs": [
+    {
+     "text": "M. Roy 1+ blocked shot",
+     "p": 0.81802,
+     "result": "WON",
+     "value": 3
+    },
+    {
+     "text": "M. Feh\u00e9rv\u00e1ry 1+ blocked shot",
+     "p": 0.8111,
+     "result": "WON",
+     "value": 1
+    },
+    {
+     "text": "M. Schaefer 2+ SOG",
+     "p": 0.78626,
+     "result": "WON",
+     "value": 4
+    }
+   ]
+  },
+  {
+   "game_id": 2026020637,
+   "game": "WSH@NYI",
+   "date": "2026-12-30",
+   "source": "reports/slots/2026-12-30/slot-2100Z.json",
+   "size": 3,
+   "pick": "C",
+   "family": "3A Shot-volume structure",
+   "pJoint": 0.36012,
+   "pIndep": 0.35706813324652803,
+   "pLower": 0.33440656811704966,
+   "breakEven": 199,
+   "status": "WON",
+   "legs": [
+    {
+     "text": "M. Schaefer 2+ SOG",
+     "p": 0.78626,
+     "result": "WON",
+     "value": 4
+    },
+    {
+     "text": "J. Chychrun 2+ SOG",
+     "p": 0.68362,
+     "result": "WON",
+     "value": 3
+    },
+    {
+     "text": "R. Leonard 2+ SOG",
+     "p": 0.66144,
+     "result": "WON",
+     "value": 4
+    }
+   ]
+  },
+  {
+   "game_id": 2026020637,
+   "game": "WSH@NYI",
+   "date": "2026-12-30",
+   "source": "reports/slots/2026-12-30/slot-2100Z.json",
+   "size": 5,
+   "pick": "A",
+   "family": "5A Five-on-five offensive environment",
+   "pJoint": 0.12418,
+   "pIndep": 0.10334294817058572,
+   "pLower": 0.10417309306170375,
+   "breakEven": 860,
+   "status": "WON",
+   "legs": [
+    {
+     "text": "J. Chychrun 2+ SOG",
+     "p": 0.68362,
+     "result": "WON",
+     "value": 3
+    },
+    {
+     "text": "R. Leonard 2+ SOG",
+     "p": 0.66144,
+     "result": "WON",
+     "value": 4
+    },
+    {
+     "text": "C. Hutson 2+ SOG",
+     "p": 0.65306,
+     "result": "WON",
+     "value": 3
+    },
+    {
+     "text": "A. Tuch 2+ SOG",
+     "p": 0.65336,
+     "result": "WON",
+     "value": 5
+    },
+    {
+     "text": "A. Tuch 1+ point",
+     "p": 0.52862,
+     "result": "WON",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "game_id": 2026020637,
+   "game": "WSH@NYI",
+   "date": "2026-12-30",
+   "source": "reports/slots/2026-12-30/slot-2100Z.json",
+   "size": 5,
+   "pick": "B",
+   "family": "5F Game script",
+   "pJoint": 0.29568,
+   "pIndep": 0.24695230873575647,
+   "pLower": 0.2528776673702255,
+   "breakEven": 295,
+   "status": "LOST",
+   "legs": [
+    {
+     "text": "M. Roy 1+ blocked shot",
+     "p": 0.81802,
+     "result": "WON",
+     "value": 3
+    },
+    {
+     "text": "R. Sandin 1+ blocked shot",
+     "p": 0.80282,
+     "result": "LOST",
+     "value": 0
+    },
+    {
+     "text": "J. Chychrun 1+ blocked shot",
+     "p": 0.77748,
+     "result": "WON",
+     "value": 2
+    },
+    {
+     "text": "WSH +1.5 puck line",
+     "p": 0.75668,
+     "result": "WON",
+     "value": 2
+    },
+    {
+     "text": "WSH team total over 2.5",
+     "p": 0.641,
+     "result": "WON",
+     "value": 4
+    }
+   ]
+  },
+  {
+   "game_id": 2026020637,
+   "game": "WSH@NYI",
+   "date": "2026-12-30",
+   "source": "reports/slots/2026-12-30/slot-2100Z.json",
+   "size": 5,
+   "pick": "C",
+   "family": "5F Game script",
+   "pJoint": 0.3122,
+   "pIndep": 0.3153349052498778,
+   "pLower": 0.26939766737022547,
+   "breakEven": 271,
+   "status": "LOST",
+   "legs": [
+    {
+     "text": "M. Roy 1+ blocked shot",
+     "p": 0.81802,
+     "result": "WON",
+     "value": 3
+    },
+    {
+     "text": "M. Feh\u00e9rv\u00e1ry 1+ blocked shot",
+     "p": 0.8111,
+     "result": "WON",
+     "value": 1
+    },
+    {
+     "text": "R. Sandin 1+ blocked shot",
+     "p": 0.80282,
+     "result": "LOST",
+     "value": 0
+    },
+    {
+     "text": "M. Schaefer 2+ SOG",
+     "p": 0.78626,
+     "result": "WON",
+     "value": 4
+    },
+    {
+     "text": "WSH +1.5 puck line",
+     "p": 0.75668,
+     "result": "WON",
+     "value": 2
+    }
+   ]
+  },
+  {
+   "game_id": 2026020637,
+   "game": "WSH@NYI",
+   "date": "2026-12-30",
+   "source": "reports/slots/2026-12-30/slot-2100Z.json",
+   "size": 8,
+   "pick": "A",
+   "family": "8G Game script",
+   "pJoint": 0.0947,
+   "pIndep": 0.04246910140796736,
+   "pLower": 0.08137910383622855,
+   "breakEven": 1129,
+   "status": "LOST",
+   "legs": [
+    {
+     "text": "J. Chychrun 1+ blocked shot",
+     "p": 0.77748,
+     "result": "WON",
+     "value": 2
+    },
+    {
+     "text": "A. Pelech 1+ blocked shot",
+     "p": 0.77142,
+     "result": "WON",
+     "value": 2
+    },
+    {
+     "text": "NYI +1.5 puck line",
+     "p": 0.65594,
+     "result": "LOST",
+     "value": -2
+    },
+    {
+     "text": "NYI team total over 2.5",
+     "p": 0.56268,
+     "result": "LOST",
+     "value": 2
+    },
+    {
+     "text": "M. Schaefer 1+ point",
+     "p": 0.59062,
+     "result": "WON",
+     "value": 1
+    },
+    {
+     "text": "M. Barzal 1+ point",
+     "p": 0.58308,
+     "result": "LOST",
+     "value": 0
+    },
+    {
+     "text": "L. Stanley 1+ blocked shot",
+     "p": 0.7565,
+     "result": "WON",
+     "value": 1
+    },
+    {
+     "text": "V. Desharnais 1+ blocked shot",
+     "p": 0.73936,
+     "result": "LOST",
+     "value": 0
+    }
+   ]
+  },
+  {
+   "game_id": 2026020637,
+   "game": "WSH@NYI",
+   "date": "2026-12-30",
+   "source": "reports/slots/2026-12-30/slot-2100Z.json",
+   "size": 8,
+   "pick": "B",
+   "family": "8G Game script",
+   "pJoint": 0.09338,
+   "pIndep": 0.04118999321786616,
+   "pLower": 0.08005910383622855,
+   "breakEven": 1149,
+   "status": "LOST",
+   "legs": [
+    {
+     "text": "J. Chychrun 1+ blocked shot",
+     "p": 0.77748,
+     "result": "WON",
+     "value": 2
+    },
+    {
+     "text": "A. Pelech 1+ blocked shot",
+     "p": 0.77142,
+     "result": "WON",
+     "value": 2
+    },
+    {
+     "text": "NYI +1.5 puck line",
+     "p": 0.65594,
+     "result": "LOST",
+     "value": -2
+    },
+    {
+     "text": "NYI team total over 2.5",
+     "p": 0.56268,
+     "result": "LOST",
+     "value": 2
+    },
+    {
+     "text": "M. Schaefer 1+ point",
+     "p": 0.59062,
+     "result": "WON",
+     "value": 1
+    },
+    {
+     "text": "M. Barzal 1+ point",
+     "p": 0.58308,
+     "result": "LOST",
+     "value": 0
+    },
+    {
+     "text": "V. Desharnais 1+ blocked shot",
+     "p": 0.73936,
+     "result": "LOST",
+     "value": 0
+    },
+    {
+     "text": "M. Schaefer 1+ blocked shot",
+     "p": 0.72862,
+     "result": "WON",
+     "value": 5
+    }
+   ]
+  },
+  {
+   "game_id": 2026020637,
+   "game": "WSH@NYI",
+   "date": "2026-12-30",
+   "source": "reports/slots/2026-12-30/slot-2100Z.json",
+   "size": 8,
+   "pick": "C",
+   "family": "8F Cross-team high-event scenario",
+   "pJoint": 0.03482,
+   "pIndep": 0.023162896396016444,
+   "pLower": 0.023223157190886176,
+   "breakEven": 4206,
+   "status": "LOST",
+   "legs": [
+    {
+     "text": "J. Chychrun 2+ SOG",
+     "p": 0.68362,
+     "result": "WON",
+     "value": 3
+    },
+    {
+     "text": "M. Schaefer 1+ point",
+     "p": 0.59062,
+     "result": "WON",
+     "value": 1
+    },
+    {
+     "text": "M. Barzal 1+ point",
+     "p": 0.58308,
+     "result": "LOST",
+     "value": 0
+    },
+    {
+     "text": "M. Barzal 2+ SOG",
+     "p": 0.61006,
+     "result": "LOST",
+     "value": 0
+    },
+    {
+     "text": "R. Leonard 2+ SOG",
+     "p": 0.66144,
+     "result": "WON",
+     "value": 4
+    },
+    {
+     "text": "C. Hutson 2+ SOG",
+     "p": 0.65306,
+     "result": "WON",
+     "value": 3
+    },
+    {
+     "text": "A. Tuch 2+ SOG",
+     "p": 0.65336,
+     "result": "WON",
+     "value": 5
+    },
+    {
+     "text": "M. Schaefer 3+ SOG",
+     "p": 0.5738,
+     "result": "WON",
+     "value": 4
     }
    ]
   }
